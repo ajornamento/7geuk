@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>《七克》 卷一 伏傲 강독</title>
+<style>
+:root{--bg:#faf8f3;--card:#fff;--ink:#222;--sub:#6b6458;--line:#e4ddcf;--accent:#8a3b2e;--soft:#f3eee2;--scale:1}
+@media (prefers-color-scheme:dark){:root{--bg:#171614;--card:#201e1b;--ink:#e8e4da;--sub:#a49d8f;--line:#37332c;--accent:#e0937f;--soft:#2a2722}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard","Malgun Gothic","Apple SD Gothic Neo",sans-serif;line-height:1.75;font-size:calc(16px * var(--scale))}
+nav{position:fixed;inset:0 auto 0 0;width:270px;overflow:auto;padding:20px 16px;border-right:1px solid var(--line);background:var(--card);font-size:14px}
+nav a{display:block;color:var(--ink);text-decoration:none;padding:4px 8px;border-radius:6px}
+nav a:hover{background:var(--soft)}
+nav .other{color:var(--accent);margin-bottom:10px;font-weight:600}
+main{margin-left:270px;padding:76px 24px 80px;max-width:calc(270px + 820px)}
+.bar{position:fixed;top:0;left:270px;right:0;display:flex;flex-wrap:wrap;gap:8px;padding:10px 24px;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+button{font:inherit;font-size:14px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);cursor:pointer}
+button[aria-pressed="true"]{background:var(--accent);color:var(--card);border-color:var(--accent)}
+h1{color:var(--accent);margin:0 0 12px}
+h2{margin:48px 0 16px;padding-bottom:8px;border-bottom:2px solid var(--accent);scroll-margin-top:70px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:18px 0}
+.card h3{margin:0;font-size:13px;color:var(--sub);font-weight:600}
+blockquote{margin:8px 0 12px;padding:6px 0 6px 16px;border-left:4px solid var(--accent);font-family:"Batang","Noto Serif CJK KR","Source Han Serif",serif;font-size:1.5em;line-height:1.9;word-break:keep-all;overflow-wrap:anywhere}
+.card blockquote strong{font-weight:500}
+ul{padding-left:20px;margin:6px 0}
+li.trans,li.read{list-style:none;margin-left:-20px}
+code{background:var(--soft);padding:1px 5px;border-radius:4px;font-family:"Batang","Noto Serif CJK KR",serif;font-size:1.05em}
+pre{background:var(--soft);padding:14px;border-radius:8px;overflow:auto}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;margin:10px 0;min-width:60%}
+th,td{border:1px solid var(--line);padding:4px 12px;text-align:left}
+th{background:var(--soft)}
+a{color:var(--accent)}
+hr{display:none}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 20px;margin-top:40px}
+summary{cursor:pointer;font-weight:700}
+body.no-read li.read,body.no-trans li.trans,body.no-gram .gram,body.no-voca table.voca{display:none}
+.card.open li.read,.card.open li.trans{display:list-item!important}
+.card.open .gram{display:list-item!important}
+.card.open table.voca{display:table!important}
+.hint{display:none;font-size:13px;color:var(--sub)}
+body[class*="no-"] .hint{display:block}
+@media (max-width:860px){nav{position:static;width:auto;max-height:230px;border-right:0;border-bottom:1px solid var(--line)}main{margin-left:0;padding:16px 14px 60px}.bar{position:sticky;left:0;margin:0 -14px;padding:8px 14px}}
+@media print{nav,.bar,.hint{display:none!important}main{margin:0;padding:0;max-width:none}.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<nav><a class="other" href="index.html">← 처음으로</a><a class="other" href="自序_강독.html">→ 自序 강독</a><a href="#s0">편머리와 伏傲小序 (최창의 서문)</a><a href="#s1">吳歷의 시</a><a href="#s2">1.1 교만의 뜻과 네 갈래</a><a href="#s3">1.2 교만은 모든 죄의 왕</a><a href="#s4">1.3 교만과 덕은 함께 살 수 없다</a><a href="#s5">1.4 다 이룰 때 무너뜨린다</a><a href="#s6">1.5 천주가 교만을 미워하는 까닭</a><a href="#s7">1.6 높이 오를수록 크게 떨어진다</a><a href="#s8">1.7 교만한 왕의 이야기</a><a href="#s9">1.8 교만은 마음의 눈을 가린다</a><a href="#s10">1.9 높은 값만 부르는 장사꾼</a><a href="#s11">克傲難 · 1.10 교만은 알아채기 어렵다</a><a href="#s12">1.11 교만은 선행 속에서 생긴다</a><a href="#s13">1.12 사방에서 오는 적</a><a href="#s14">1.13 얼굴을 바꾸는 교만</a><a href="#s15">1.14 죽어서도 끝나지 않는 교만</a><a href="#answers">정답</a></nav>
+<div class="bar"><button type="button" data-hide="read" aria-pressed="false">독음·현토 숨기기</button><button type="button" data-hide="trans" aria-pressed="false">번역 숨기기</button><button type="button" data-hide="gram" aria-pressed="false">구문 숨기기</button><button type="button" data-hide="voca" aria-pressed="false">어휘 숨기기</button><button type="button" data-size="-0.1">가−</button><button type="button" data-size="0.1">가+</button></div>
+<main>
+<h1>《七克》 卷一 伏傲 강독</h1>
+<p class="hint">숨긴 항목은 원문을 누르면 그 문장만 다시 보입니다.</p>
+<ul><li>원문: 기준본 (권1의 앞부분, 1.14까지)</li><li>독음·현토·번역·풀이는 Claude가 작성했으며 <strong>전문가 감수를 받지 않았습니다.</strong></li><li>⚠ 표시는 글자나 해석을 확인해야 하는 곳입니다.</li><li>뜻이 이어지는 짧은 문장은 묶었습니다. 번호는 문장 순서입니다.</li><li>小序는 崔淐, 시는 吳歷의 글이며 판토하의 본문은 1.1부터입니다.</li></ul>
+<h2 id="s0">편머리와 伏傲小序 (최창의 서문)</h2>
+<div class="card"><h3>1</h3>
+<blockquote><strong>傲如獅猛, 以謙伏之, 作伏傲.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 오여사맹, 이겸복지, 작복오.</li><li class="read"><strong>현토</strong>: 傲如獅猛하니 以謙伏之라 作伏傲라.</li><li class="trans"><strong>직역</strong>: 교만은 사자처럼 사나우니 겸손으로 그것을 굴복시킨다. 〈복오〉를 짓는다.</li><li class="trans"><strong>의역</strong>: 사자 같은 교만을 겸손으로 길들이고자 이 편을 쓴다.</li><li class="gram"><strong>구문</strong><ul><li><code>如獅猛</code>: "사자처럼 사납다".</li><li><code>以謙伏之</code>: "겸손으로써 그것을 엎드리게 하다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>傲</td><td>오</td><td>거만하다</td></tr><tr><td>猛</td><td>맹</td><td>사납다</td></tr><tr><td>伏</td><td>복</td><td>엎드리다, 굴복시키다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>2</h3>
+<blockquote><strong>伏傲小序</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 복오소서.</li><li class="read"><strong>현토</strong>: 伏傲小序라.</li><li class="trans"><strong>직역</strong>: 〈복오〉의 짧은 머리글.</li><li class="trans"><strong>의역</strong>: 복오 편의 서문.</li><li class="gram"><strong>구문</strong><ul><li>제목입니다. <code>小序</code>는 한 편 앞에 붙는 짧은 서문입니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>序</td><td>서</td><td>머리글, 차례</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>3~4</h3>
+<blockquote><strong>人心于行, 爲火. 火性上, 上則炎, 炎則炙, 炙則焚.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 인심우행, 위화. 화성상, 상즉염, 염즉자, 자즉분.</li><li class="read"><strong>현토</strong>: 人心于行에 爲火라. 火性上하니 上則炎하고 炎則炙하고 炙則焚이라.</li><li class="trans"><strong>직역</strong>: 사람의 마음은 오행에서 불이 된다. 불의 성질은 위로 오르니, 오르면 타오르고, 타오르면 굽고, 구우면 태워 버린다.</li><li class="trans"><strong>의역</strong>: 마음은 불과 같아 위로 치솟다가 마침내 모든 것을 태운다.</li><li class="gram"><strong>구문</strong><ul><li><code>行</code>: 여기서는 "오행(五行)"으로 읽었습니다.</li><li><code>A則B, B則C</code>: 말꼬리를 이어 점점 올라가는 <strong>연쇄법</strong>입니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>性</td><td>성</td><td>성질</td></tr><tr><td>炎</td><td>염</td><td>불타오르다</td></tr><tr><td>炙</td><td>자</td><td>굽다</td></tr><tr><td>焚</td><td>분</td><td>불사르다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>5~7</h3>
+<blockquote><strong>至于焚而烈焰焦灼, 勢難撲滅. 化爲灰燼, 一息而盡. 故火遇薪, 速盡也.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 지우분이렬염초작, 세난박멸. 화위회신, 일식이진. 고화우신, 속진야.</li><li class="read"><strong>현토</strong>: 至于焚而烈焰焦灼이면 勢難撲滅이라. 化爲灰燼하여 一息而盡이라. 故火遇薪에 速盡也라.</li><li class="trans"><strong>직역</strong>: 태우는 데 이르러 맹렬한 불꽃이 지지면 형세가 꺼 없애기 어렵다. 재로 변하여 숨 한 번 사이에 다한다. 그러므로 불이 땔감을 만나면 빨리 다한다.</li><li class="trans"><strong>의역</strong>: 불길이 거세지면 끄기 어렵고 순식간에 다 타 버린다.</li><li class="gram"><strong>구문</strong><ul><li><code>至于A</code>: "A에 이르러".</li><li><code>化爲A</code>: "변하여 A가 되다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>烈</td><td>렬</td><td>맹렬하다</td></tr><tr><td>撲</td><td>박</td><td>치다</td></tr><tr><td>燼</td><td>신</td><td>타고 남은 재</td></tr><tr><td>遇</td><td>우</td><td>만나다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>8~9</h3>
+<blockquote><strong>人心歧路甚多. 獨是好上人一心, 從少得壯, 從壯得老, 卽勉强調伏.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 인심기로심다. 독시호상인일심, 종소득장, 종장득로, 즉면강조복.</li><li class="read"><strong>현토</strong>: 人心歧路甚多라. 獨是好上人一心은 從少得壯하고 從壯得老토록 卽勉强調伏이나</li><li class="trans"><strong>직역</strong>: 사람 마음에는 갈림길이 매우 많다. 유독 남의 위에 서기 좋아하는 이 한 마음은, 어려서부터 장년이 되고 장년부터 늙도록, 애써 길들여 눌러도</li><li class="trans"><strong>의역</strong>: 마음의 갈래 가운데 남보다 앞서려는 마음은 평생 눌러도</li><li class="gram"><strong>구문</strong><ul><li><code>好上人</code>: "남의 위에 서기를 좋아하다".</li><li><code>從A得B</code>: "A에서부터 B가 되다".</li><li>뜻이 10번으로 이어집니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>歧</td><td>기</td><td>갈림길</td></tr><tr><td>壯</td><td>장</td><td>장년</td></tr><tr><td>勉强</td><td>면강</td><td>애써 힘씀</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>10~11</h3>
+<blockquote><strong>而幾微隱約, 情境相觸, 不覺忽萌. 自非內心眞實能謙者, 根株弗斷, 斧柯相尋, 星星弗滅, 焚林未已也.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 이기미은약, 정경상촉, 불각홀맹. 자비내심진실능겸자, 근주불단, 부가상심, 성성불멸, 분림미이야.</li><li class="read"><strong>현토</strong>: 而幾微隱約이 情境相觸하면 不覺忽萌이라. 自非內心眞實能謙者면 根株弗斷하여 斧柯相尋하고 星星弗滅하여 焚林未已也라.</li><li class="trans"><strong>직역</strong>: 아주 작고 숨은 것이 상황과 부딪치면 모르는 사이에 문득 싹튼다. 마음속이 참으로 겸손할 수 있는 이가 아니면, 뿌리와 그루가 끊어지지 않아 도끼질이 이어지고, 작은 불씨가 꺼지지 않아 숲을 태우기를 그치지 않는다.</li><li class="trans"><strong>의역</strong>: 숨은 교만은 계기만 있으면 다시 돋는다. 참된 겸손이 아니면 뿌리가 남고 불씨가 남는다.</li><li class="gram"><strong>구문</strong><ul><li><code>自非A</code>: "진실로 A가 아니라면".</li><li><code>弗</code> = <code>不</code>.</li><li>나무 뿌리와 불씨, 두 비유가 대구입니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>萌</td><td>맹</td><td>싹트다</td></tr><tr><td>株</td><td>주</td><td>그루터기</td></tr><tr><td>柯</td><td>가</td><td>자루</td></tr><tr><td>星星</td><td>성성</td><td>작은 불씨</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>12~15</h3>
+<blockquote><strong>是故謙者, 悅於人, 和於神, 享於天主. 傲者, 反是. 謙者, 信於友, 孝于親, 忠於君王. 傲者, 反是.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 시고겸자, 열어인, 화어신, 향어천주. 오자, 반시. 겸자, 신어우, 효우친, 충어군왕. 오자, 반시.</li><li class="read"><strong>현토</strong>: 是故謙者는 悅於人하고 和於神하고 享於天主라. 傲者는 反是라. 謙者는 信於友하고 孝于親하고 忠於君王이라. 傲者는 反是라.</li><li class="trans"><strong>직역</strong>: 그러므로 겸손한 이는 사람에게 기쁨이 되고, 천사와 화합하고, 천주께 받아들여진다. 교만한 이는 이와 반대다. 겸손한 이는 벗에게 미덥고, 어버이에게 효성스럽고, 임금에게 충성한다. 교만한 이는 이와 반대다.</li><li class="trans"><strong>의역</strong>: 겸손은 하늘과 사람 모두에게 통하고, 교만은 정반대다.</li><li class="gram"><strong>구문</strong><ul><li><code>反是</code>: "이와 반대다". <code>是</code>는 "이것".</li><li><code>於</code>·<code>于</code>: 대상 "~에게". 두 글자는 같게 씁니다.</li><li><code>享</code>: 제물을 즐겨 받는다는 뜻에서 "받아들여지다"로 풀었습니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>悅</td><td>열</td><td>기쁘다</td></tr><tr><td>享</td><td>향</td><td>누리다, 흠향하다</td></tr><tr><td>親</td><td>친</td><td>어버이</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>16~17</h3>
+<blockquote><strong>然則謙一也, 累言之而不盡, 大哉謙乎! 人全一謙德, 衆德賅而全矣.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 연즉겸일야, 루언지이부진, 대재겸호! 인전일겸덕, 중덕해이전의.</li><li class="read"><strong>현토</strong>: 然則謙一也나 累言之而不盡이니 大哉라 謙乎여! 人全一謙德이면 衆德賅而全矣라.</li><li class="trans"><strong>직역</strong>: 그렇다면 겸손은 하나이나 거듭 말해도 다하지 못하니, 크도다 겸손이여! 사람이 겸손 한 가지 덕을 온전히 하면 모든 덕이 갖추어져 온전해진다.</li><li class="trans"><strong>의역</strong>: 겸손 하나만 온전하면 모든 덕이 따라온다. 참으로 위대하다.</li><li class="gram"><strong>구문</strong><ul><li><code>然則</code>: "그렇다면".</li><li><code>大哉A乎</code>: "크도다 A여!" 서술어를 앞세운 <strong>감탄문</strong>입니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>累</td><td>루</td><td>거듭</td></tr><tr><td>賅</td><td>해</td><td>갖추다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>18~20</h3>
+<blockquote><strong>龐子伏傲演謙爲論也. 旨近而遠, 詞簡而嚴. 比物連類, 創爲一家言, 憬若啓重襲也, 而衆寶覘, 又若開重扃也.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 방자복오연겸위론야. 지근이원, 사간이엄. 비물련류, 창위일가언, 경약계중습야, 이중보점, 우약개중경야.</li><li class="read"><strong>현토</strong>: 龐子伏傲는 演謙爲論也라. 旨近而遠하고 詞簡而嚴이라. 比物連類하여 創爲一家言하니 憬若啓重襲也요 而衆寶覘하며 又若開重扃也요</li><li class="trans"><strong>직역</strong>: 방 선생의 〈복오〉는 겸손을 풀어 논한 것이다. 뜻은 가까우면서 멀고, 말은 간략하면서 엄정하다. 사물을 견주고 같은 부류를 이어 새로 일가의 말을 이루니, 환하기가 겹겹 싼 것을 열어 뭇 보배가 보이는 것 같고, 또 겹겹 빗장을 여는 것 같아</li><li class="trans"><strong>의역</strong>: 판토하의 이 글은 쉽고도 깊고 간결하면서 엄격하며, 풍부한 비유로 보물 상자를 열어 보이는 듯하다.</li><li class="gram"><strong>구문</strong><ul><li><code>龐子</code>: <code>子</code>는 높여 부르는 말, 곧 "방 선생(판토하)".</li><li><code>A而B</code>: <code>近而遠</code>, <code>簡而嚴</code>처럼 상반된 장점을 함께 말합니다.</li><li>⚠ <code>啓重襲也, 而衆寶覘</code>는 <code>也而</code>를 붙여 "겹겹이 싼 것을 열자 뭇 보배가 보이는 듯"으로 읽는 편이 자연스럽습니다. 끊어 읽기 확인이 필요합니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>演</td><td>연</td><td>풀어 펴다</td></tr><tr><td>憬</td><td>경</td><td>깨닫다</td></tr><tr><td>覘</td><td>점</td><td>엿보다</td></tr><tr><td>扃</td><td>경</td><td>빗장</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>21~22</h3>
+<blockquote><strong>而朗日暄, 誦其書, 知其人, 尙其友, 此非百家諸子之言, 而爲龐子之伏傲. 江東崔淐序</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 이랑일훤, 송기서, 지기인, 상기우, 차비백가제자지언, 이위방자지복오. 강동최창서.</li><li class="read"><strong>현토</strong>: 而朗日暄이라. 誦其書하고 知其人하여 尙其友하니 此非百家諸子之言이요 而爲龐子之伏傲라. 江東崔淐序라.</li><li class="trans"><strong>직역</strong>: 밝은 해가 따뜻이 비치는 듯하다. 그 책을 외고 그 사람을 알아 벗으로 높이니, 이는 제자백가의 말이 아니라 방 선생의 〈복오〉다. 강동 사람 최창이 쓴다.</li><li class="trans"><strong>의역</strong>: 글을 읽으면 사람을 알고 벗하게 된다. 흔한 학설과는 다른 책이다.</li><li class="gram"><strong>구문</strong><ul><li><code>誦其書, 知其人, 尙其友</code>는 《孟子》 〈萬章 下〉의 "그 글을 외고 읽으면서 그 사람을 몰라서야 되겠는가(尙友)"를 떠올리게 합니다.</li><li><code>非A而B</code>: "A가 아니라 B".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>暄</td><td>훤</td><td>따뜻하다</td></tr><tr><td>誦</td><td>송</td><td>외다</td></tr><tr><td>尙</td><td>상</td><td>높이다</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>흐름: 마음은 불과 같다(3~7) → 남 위에 서려는 마음은 뿌리 깊다(8~11) → 겸손과 교만의 대비(12~17) → 판토하의 글을 칭찬(18~22)</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>A則B</td><td>A하면 B</td><td>4</td></tr><tr><td>弗</td><td>~않다 (= 不)</td><td>11</td></tr><tr><td>反是</td><td>이와 반대다</td><td>13</td></tr><tr><td>大哉…乎</td><td>크도다 ~여</td><td>16</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li><code>大哉謙乎</code>의 어순은 왜 거꾸로인가요?</li><li>최창은 마음과 교만을 무엇에 비유했나요?</li></ol>
+<h2 id="s1">吳歷의 시</h2>
+<div class="card"><h3>1~2구</h3>
+<blockquote><strong>傲惡知何似, 驕獅不可馴.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 오악지하사, 교사불가순.</li><li class="read"><strong>현토</strong>: 傲惡知何似오 驕獅不可馴이라.</li><li class="trans"><strong>직역</strong>: 교만이라는 악은 무엇과 같은지 아는가? 교만한 사자는 길들일 수 없네.</li><li class="trans"><strong>의역</strong>: 기준본 번역: 교만이라는 악 그 무엇과 비슷하던가? / 교만한 사자 길들일 수 없음과 같네.</li><li class="gram"><strong>구문</strong><ul><li><code>何似</code>: "무엇과 같은가". 의문사가 앞에 옵니다.</li><li>첫 두 구(수련)에서 묻고 답합니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>似</td><td>사</td><td>같다</td></tr><tr><td>驕</td><td>교</td><td>교만하다</td></tr><tr><td>馴</td><td>순</td><td>길들이다 (압운)</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>3~4구</h3>
+<blockquote><strong>雄心誇有物, 俯目視無人.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 웅심과유물, 부목시무인.</li><li class="read"><strong>현토</strong>: 雄心誇有物하고 俯目視無人이라.</li><li class="trans"><strong>직역</strong>: 뽐내는 마음은 가진 것이 있음을 자랑하고, 내려다보는 눈은 보기에 사람이 없네.</li><li class="trans"><strong>의역</strong>: 기준본 번역: 웅장한 맘 재물 있음 자랑하면서 / 내려보아 눈에 뵈는 사람 없는 듯.</li><li class="gram"><strong>구문</strong><ul><li><code>雄心</code>↔<code>俯目</code>, <code>誇</code>↔<code>視</code>, <code>有物</code>↔<code>無人</code>: 글자끼리 짝을 맞춘 <strong>대구</strong>(함련)입니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>誇</td><td>과</td><td>자랑하다</td></tr><tr><td>俯</td><td>부</td><td>굽어보다</td></tr><tr><td>人</td><td>인</td><td>사람 (압운)</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>5~6구</h3>
+<blockquote><strong>幾日凌雲氣, 千秋委地塵.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 기일릉운기, 천추위지진.</li><li class="read"><strong>현토</strong>: 幾日凌雲氣가 千秋委地塵이라.</li><li class="trans"><strong>직역</strong>: 며칠이나 구름을 뚫던 기세인가, 천년토록 땅에 버려진 먼지라네.</li><li class="trans"><strong>의역</strong>: 기준본 번역: 고작 며칠 구름 위로 솟던 기세는 / 천년간 땅 먼지로 내던져지리.</li><li class="gram"><strong>구문</strong><ul><li><code>幾日</code>↔<code>千秋</code>: 짧은 영광과 긴 몰락의 대비(경련)입니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>凌</td><td>릉</td><td>넘다, 뚫다</td></tr><tr><td>委</td><td>위</td><td>버리다</td></tr><tr><td>塵</td><td>진</td><td>티끌 (압운)</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>7~8구</h3>
+<blockquote><strong>爭如勤自克, 萬德一謙眞.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 쟁여근자극, 만덕일겸진.</li><li class="read"><strong>현토</strong>: 爭如勤自克하여 萬德一謙眞이리오.</li><li class="trans"><strong>직역</strong>: 부지런히 자기를 이겨, 만 가지 덕을 하나의 참된 겸손으로 함만 어찌 같으랴.</li><li class="trans"><strong>의역</strong>: 기준본 번역: 어이해야 부지런히 자신을 이겨 / 모든 덕 겸손하고 참되게 할까?</li><li class="gram"><strong>구문</strong><ul><li><code>爭如</code>: 시에서 <code>怎如</code>(어찌 ~만 하랴)의 뜻으로 자주 씁니다. "차라리 ~하는 것이 낫다"는 권유입니다.</li><li>⚠ 기준본 번역("어이해야 …할까")과는 <code>爭如</code>의 해석이 다릅니다. 감수자에게 확인해 보세요.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>爭</td><td>쟁</td><td>어찌, 다투다</td></tr><tr><td>勤</td><td>근</td><td>부지런하다</td></tr><tr><td>眞</td><td>진</td><td>참되다 (압운)</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>흐름: 교만은 사자다(1~2구) → 그 모습(3~4구) → 그 끝(5~6구) → 겸손의 권유(7~8구). 다섯 글자 여덟 줄의 <strong>오언율시</strong> 형식이며, 짝수 구 끝의 <code>馴·人·塵·眞</code>이 운을 맞춥니다.</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>何似</td><td>무엇과 같은가</td><td>1구</td></tr><tr><td>爭如</td><td>어찌 ~만 하랴</td><td>7구</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li>3구와 4구에서 짝이 되는 글자를 찾아보세요.</li><li>운을 맞춘 글자 네 개는?</li></ol>
+<h2 id="s2">1.1 교만의 뜻과 네 갈래</h2>
+<div class="card"><h3>23~24</h3>
+<blockquote><strong>傲者, 過分之榮願也. 其端甚多, 綜統有四.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 오자, 과분지영원야. 기단심다, 종통유사.</li><li class="read"><strong>현토</strong>: 傲者는 過分之榮願也라. 其端甚多나 綜統有四라.</li><li class="trans"><strong>직역</strong>: 교만이란 분수에 넘치는 영예를 바라는 것이다. 그 갈래가 매우 많으나 묶으면 네 가지가 있다.</li><li class="trans"><strong>의역</strong>: 교만은 분에 넘치는 영예욕이며 크게 네 가지다.</li><li class="gram"><strong>구문</strong><ul><li><code>A者, B也</code>: "A란 B이다". <strong>정의</strong>를 내리는 틀입니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>願</td><td>원</td><td>바라다</td></tr><tr><td>綜</td><td>종</td><td>모으다</td></tr><tr><td>統</td><td>통</td><td>묶다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>25~28</h3>
+<blockquote><strong>以爲善從己出, 不歸天主, 一. 知善從天主出, 而因己功, 二. 伐有所實無, 三. 輕人, 自以爲異於衆人, 四.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 이위선종기출, 불귀천주, 일. 지선종천주출, 이인기공, 이. 벌유소실무, 삼. 경인, 자이위이어중인, 사.</li><li class="read"><strong>현토</strong>: 以爲善從己出하여 不歸天主가 一이라. 知善從天主出이나 而因己功이 二라. 伐有所實無가 三이라. 輕人하고 自以爲異於衆人이 四라.</li><li class="trans"><strong>직역</strong>: 좋은 것이 자기에게서 나왔다 여겨 천주께 돌리지 않음이 첫째, 좋은 것이 천주에게서 나옴은 알되 자기 공로 때문이라 함이 둘째, 실제로 없는 것을 있다고 자랑함이 셋째, 남을 업신여기고 스스로 남다르다 여김이 넷째다.</li><li class="trans"><strong>의역</strong>: 제 것이라 하기, 제 공 덕이라 하기, 없는 것을 자랑하기, 남을 깔보기.</li><li class="gram"><strong>구문</strong><ul><li><code>以爲A</code>: "A라고 여기다".</li><li><code>異於A</code>: "A와 다르다".</li><li>이 네 갈래는 교황 그레고리오 1세의 교만 분류와 같은 내용입니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>歸</td><td>귀</td><td>돌리다</td></tr><tr><td>伐</td><td>벌</td><td>자랑하다, 치다</td></tr><tr><td>輕</td><td>경</td><td>가벼이 여기다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>29</h3>
+<blockquote><strong>自滿自用, 自騁自誇, 好勝人, 好異好名, 戲侮人, 争闘不恭敬, 不孝順, 飾罪, 詐善, 皆傲之屬也.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 자만자용, 자빙자과, 호승인, 호이호명, 희모인, 쟁투불공경, 불효순, 식죄, 사선, 개오지속야.</li><li class="read"><strong>현토</strong>: 自滿自用하고 自騁自誇하며 好勝人하고 好異好名하며 戲侮人하고 爭鬪不恭敬하며 不孝順하고 飾罪詐善이 皆傲之屬也라.</li><li class="trans"><strong>직역</strong>: 스스로 만족하고 제 뜻대로 하며, 제멋대로 달리고 스스로 자랑하며, 남 이기기를 좋아하고, 별남과 이름을 좋아하며, 남을 놀리고 업신여기며, 다투고 공경하지 않으며, 효순하지 않고, 죄를 꾸며 감추고 선한 척함이 모두 교만의 무리다.</li><li class="trans"><strong>의역</strong>: 자만, 독단, 과시, 승부욕, 명예욕, 모욕, 불손, 위선이 다 교만에서 나온다.</li><li class="gram"><strong>구문</strong><ul><li><code>皆A之屬也</code>: "모두 A의 부류이다".</li><li><code>好A</code>: "A를 좋아하다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>騁</td><td>빙</td><td>달리다</td></tr><tr><td>戲侮</td><td>희모</td><td>놀리고 업신여김</td></tr><tr><td>飾</td><td>식</td><td>꾸미다</td></tr><tr><td>詐</td><td>사</td><td>속이다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>30</h3>
+<blockquote><strong>天主聖經云: “一傲之子萬罪宗, 蓄之者必滿其禍災.”</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 천주성경운: "일오지자만죄종, 축지자필만기화재."</li><li class="read"><strong>현토</strong>: 天主聖經云 一傲之子는 萬罪宗이니 蓄之者는 必滿其禍災라.</li><li class="trans"><strong>직역</strong>: 천주의 성경에 이른다. "교만 하나가 만 가지 죄의 근원이니, 그것을 품는 자는 반드시 재앙이 가득 찬다."</li><li class="trans"><strong>의역</strong>: 성경은 교만이 모든 죄의 뿌리라고 한다.</li><li class="gram"><strong>구문</strong><ul><li><code>云</code>: 인용할 때의 "이르기를".</li><li>불가타 성경 집회서 10장 15절의 내용과 통합니다.</li><li>⚠ <code>一傲之子</code>의 <code>之子</code>는 뜻이 잘 통하지 않습니다. 글자 확인이 필요합니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>蓄</td><td>축</td><td>쌓다, 품다</td></tr><tr><td>禍災</td><td>화재</td><td>재앙</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>흐름: 정의(23) → 네 갈래(24~28) → 딸린 허물들(29) → 성경의 증언(30)</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>A者…也</td><td>A란 ~이다</td><td>23</td></tr><tr><td>以爲</td><td>~라고 여기다</td><td>25</td></tr><tr><td>皆…之屬也</td><td>모두 ~의 부류다</td><td>29</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li><code>傲者, 過分之榮願也</code>를 풀이해 보세요.</li><li>둘째 갈래와 첫째 갈래의 차이는?</li></ol>
+<h2 id="s3">1.2 교만은 모든 죄의 왕</h2>
+<div class="card"><h3>31~32</h3>
+<blockquote><strong>聖厄勒卧略曰: “傲爲百罪之王, 一入於心, 罪惡萬端羣從之, 一不獨至. 善德萬端俱去之, 一不並立.”</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 성액륵와략왈: "오위백죄지왕, 일입어심, 죄악만단군종지, 일불독지. 선덕만단구거지, 일불병립."</li><li class="read"><strong>현토</strong>: 聖厄勒卧略曰 傲爲百罪之王이라 一入於心이면 罪惡萬端이 羣從之하여 一不獨至하고 善德萬端이 俱去之하여 一不並立이라.</li><li class="trans"><strong>직역</strong>: 성 그레고리오가 말했다. "교만은 온갖 죄의 왕이다. 한 번 마음에 들어오면 만 가지 죄악이 떼 지어 따르니 하나만 홀로 오지 않고, 만 가지 선덕이 모두 떠나니 하나도 함께 서 있지 않는다."</li><li class="trans"><strong>의역</strong>: 교만이 들어오면 죄는 떼로 오고 덕은 모두 떠난다.</li><li class="gram"><strong>구문</strong><ul><li><code>A爲B</code>: "A는 B이다".</li><li><code>一</code>: 앞의 것은 "한번", 뒤의 것들은 "하나도".</li><li>두 문장이 대구입니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>羣</td><td>군</td><td>무리</td></tr><tr><td>俱</td><td>구</td><td>함께, 모두</td></tr><tr><td>並</td><td>병</td><td>나란히</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>33~35</h3>
+<blockquote><strong>何也? 他欲倍德, 以一對一而已. 忿倍忍, 妬倍恕.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 하야? 타욕배덕, 이일대일이이. 분배인, 투배서.</li><li class="read"><strong>현토</strong>: 何也오? 他欲倍德은 以一對一而已라. 忿倍忍하고 妬倍恕라.</li><li class="trans"><strong>직역</strong>: 어째서인가? 다른 욕심이 덕을 거스르는 것은 하나가 하나를 상대할 뿐이다. 분노는 인내를 거스르고, 질투는 서(恕)를 거스른다.</li><li class="trans"><strong>의역</strong>: 다른 죄는 저마다 맞서는 덕이 하나다.</li><li class="gram"><strong>구문</strong><ul><li><code>倍</code> = <code>背</code>(등지다). "곱절"이 아닙니다.</li><li><code>而已</code>: "~일 뿐이다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>倍</td><td>배</td><td>등지다, 곱</td></tr><tr><td>忍</td><td>인</td><td>참다</td></tr><tr><td>恕</td><td>서</td><td>너그러이 헤아리다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>36~38</h3>
+<blockquote><strong>一雖壞, 他未全壞. 惟傲反謙, 謙爲萬德根, 根毀矣, 德安積? 故傲雖一罪, 萬罪總焉.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 일수괴, 타미전괴. 유오반겸, 겸위만덕근, 근훼의, 덕안적? 고오수일죄, 만죄총언.</li><li class="read"><strong>현토</strong>: 一雖壞나 他未全壞라. 惟傲反謙하니 謙爲萬德根이라 根毀矣면 德安積이리오? 故傲雖一罪나 萬罪總焉이라.</li><li class="trans"><strong>직역</strong>: 하나가 비록 무너져도 다른 것은 아직 다 무너지지 않는다. 오직 교만은 겸손에 반대되는데, 겸손은 만 덕의 뿌리다. 뿌리가 허물어지면 덕이 어찌 쌓이겠는가? 그러므로 교만은 비록 한 가지 죄이나 만 가지 죄가 거기에 모인다.</li><li class="trans"><strong>의역</strong>: 교만은 덕의 뿌리를 치기에 모든 죄를 아우른다.</li><li class="gram"><strong>구문</strong><ul><li><code>雖</code>: "비록 ~이라도".</li><li><code>安</code>: "어찌" (반어). "편안하다"가 아닙니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>壞</td><td>괴</td><td>무너지다</td></tr><tr><td>毀</td><td>훼</td><td>헐다</td></tr><tr><td>安</td><td>안</td><td>어찌, 편안하다</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>흐름: 교만은 왕(31~32) → 다른 죄는 1대1(33~36) → 교만은 뿌리인 겸손을 치므로 모든 죄를 아우름(37~38)</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>而已</td><td>~일 뿐</td><td>34</td></tr><tr><td>雖</td><td>비록</td><td>36</td></tr><tr><td>安</td><td>어찌</td><td>37</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li><code>德安積</code>의 <code>安</code>은 무슨 뜻인가요?</li><li>교만이 다른 죄와 다른 점은?</li></ol>
+<h2 id="s4">1.3 교만과 덕은 함께 살 수 없다</h2>
+<div class="card"><h3>39~40</h3>
+<blockquote><strong>物有決然相滅者, 莫若德與傲. 丁香樹, 性至熱, 樹之, 其旁草木悉枯, 後栽者必不生.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 물유결연상멸자, 막약덕여오. 정향수, 성지열, 수지, 기방초목실고, 후재자필불생.</li><li class="read"><strong>현토</strong>: 物有決然相滅者는 莫若德與傲라. 丁香樹는 性至熱하여 樹之면 其旁草木悉枯하고 後栽者必不生이라.</li><li class="trans"><strong>직역</strong>: 사물 가운데 반드시 서로를 없애는 것으로 덕과 교만만 한 것이 없다. 정향나무는 성질이 지극히 뜨거워, 심으면 그 곁의 초목이 모두 마르고 뒤에 심는 것도 반드시 살지 못한다.</li><li class="trans"><strong>의역</strong>: 덕과 교만은 정향나무 곁의 풀처럼 함께 살 수 없다.</li><li class="gram"><strong>구문</strong><ul><li><code>莫若A</code>: "A만 한 것이 없다". <strong>최상급</strong> 표현입니다.</li><li><code>樹之</code>: <code>樹</code>가 동사(심다)로 쓰였습니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>滅</td><td>멸</td><td>없애다</td></tr><tr><td>悉</td><td>실</td><td>모두</td></tr><tr><td>枯</td><td>고</td><td>마르다</td></tr><tr><td>栽</td><td>재</td><td>심다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>41~43</h3>
+<blockquote><strong>蓄傲于心, 德不能入. 有德在心, 傲亦滅之. 徒存德態, 絶泯德性.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 축오우심, 덕불능입. 유덕재심, 오역멸지. 도존덕태, 절민덕성.</li><li class="read"><strong>현토</strong>: 蓄傲于心이면 德不能入이라. 有德在心이라도 傲亦滅之하여 徒存德態하고 絶泯德性이라.</li><li class="trans"><strong>직역</strong>: 마음에 교만을 품으면 덕이 들어올 수 없다. 덕이 마음에 있더라도 교만은 또한 그것을 없애, 한갓 덕의 겉모습만 남기고 덕의 본성은 끊어 없앤다.</li><li class="trans"><strong>의역</strong>: 교만은 새 덕을 막고, 있던 덕은 껍데기만 남긴다.</li><li class="gram"><strong>구문</strong><ul><li><code>徒</code>: "한갓".</li><li><code>態</code>↔<code>性</code>: 겉모습과 본성의 대비입니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>亦</td><td>역</td><td>또한</td></tr><tr><td>態</td><td>태</td><td>모양</td></tr><tr><td>泯</td><td>민</td><td>없어지다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>44~47</h3>
+<blockquote><strong>故曰: “修心以攻欲爲急.” 攻欲有先後, 不先攻傲, 而攻他欲, 他欲不去. 傲去, 他欲易除矣. 聖契理瑣曰: “先除炫人之情, 他情易除.”</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 고왈: "수심이공욕위급." 공욕유선후, 불선공오, 이공타욕, 타욕불거. 오거, 타욕이제의. 성계리쇄왈: "선제현인지정, 타정이제."</li><li class="read"><strong>현토</strong>: 故曰 修心은 以攻欲爲急이라. 攻欲有先後하니 不先攻傲而攻他欲이면 他欲不去요 傲去면 他欲易除矣라. 聖契理瑣曰 先除炫人之情이면 他情易除라.</li><li class="trans"><strong>직역</strong>: 그러므로 "마음 닦기는 욕심 치기를 급선무로 삼는다"고 한다. 욕심 치기에는 앞뒤가 있으니, 먼저 교만을 치지 않고 다른 욕심을 치면 다른 욕심은 사라지지 않고, 교만이 사라지면 다른 욕심은 없애기 쉽다. 성 크리소스토모가 말했다. "남에게 뽐내려는 마음을 먼저 없애면 다른 마음은 없애기 쉽다."</li><li class="trans"><strong>의역</strong>: 교만부터 쳐야 나머지가 쉬워진다.</li><li class="gram"><strong>구문</strong><ul><li><code>以A爲B</code>: "A를 B로 삼다".</li><li><code>聖契理瑣</code>는 요한 크리소스토모를 음역한 것으로 보입니다(추정).</li><li>《自序》의 "차례를 따르라"는 말과 견주어 읽어 보세요.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>急</td><td>급</td><td>급하다</td></tr><tr><td>除</td><td>제</td><td>없애다</td></tr><tr><td>炫</td><td>현</td><td>자랑하여 뽐내다</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>흐름: 덕과 교만은 상극(39~40) → 교만의 해(41~43) → 먼저 칠 것은 교만(44~47)</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>莫若</td><td>~만 한 것이 없다</td><td>39</td></tr><tr><td>徒</td><td>한갓</td><td>43</td></tr><tr><td>以…爲…</td><td>~를 ~로 삼다</td><td>44</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li><code>莫若德與傲</code>를 풀이해 보세요.</li><li>교만을 무엇에 비유했나요?</li></ol>
+<h2 id="s5">1.4 다 이룰 때 무너뜨린다</h2>
+<div class="card"><h3>48~49</h3>
+<blockquote><strong>聖若漢有言: “傲之敗德, 每當其成. 如載重寶涉狂波, 危險過矣, 急于登岸, 賈勇争先, 覆舟失載.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 성약한유언: "오지패덕, 매당기성. 여재중보섭광파, 위험과의, 급우등안, 고용쟁선, 복주실재.</li><li class="read"><strong>현토</strong>: 聖若漢有言 傲之敗德은 每當其成이라. 如載重寶涉狂波하여 危險過矣에 急于登岸하여 賈勇爭先하다가 覆舟失載라.</li><li class="trans"><strong>직역</strong>: 성 요한의 말이 있다. "교만이 덕을 무너뜨림은 늘 그것이 이루어질 때다. 귀한 보물을 싣고 사나운 물결을 건너 위험이 지나갔는데, 언덕에 오르기 급하여 용맹을 뽐내며 앞을 다투다 배가 뒤집혀 실은 것을 잃는 것과 같다.</li><li class="trans"><strong>의역</strong>: 다 건너왔다고 서두르다 항구 앞에서 배를 뒤집는 격이다.</li><li class="gram"><strong>구문</strong><ul><li><code>A之B</code>: "A가 B하는 것은". 주어와 술어 사이의 <code>之</code>.</li><li><code>當</code>: "~할 때를 당하여".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>敗</td><td>패</td><td>무너뜨리다</td></tr><tr><td>涉</td><td>섭</td><td>건너다</td></tr><tr><td>賈勇</td><td>고용</td><td>용맹을 뽐냄</td></tr><tr><td>覆</td><td>복</td><td>뒤집히다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>50</h3>
+<blockquote><strong>反由于此, 我欲修德, 風濤洶湧以蕩我, 巉巖錯刺以破我, 幸而獲全, 顧以全喪乎?”</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 반유우차, 아욕수덕, 풍도흉용이탕아, 참암착자이파아, 행이획전, 고이전상호?"</li><li class="read"><strong>현토</strong>: 反由于此라. 我欲修德에 風濤洶湧以蕩我하고 巉巖錯刺以破我어늘 幸而獲全이러니 顧以全喪乎아?</li><li class="trans"><strong>직역</strong>: 도리어 이로 말미암는다. 내가 덕을 닦으려 할 때 바람과 파도가 솟구쳐 나를 흔들고 뾰족한 바위가 어지럽게 찔러 나를 부수었는데, 다행히 온전할 수 있었거늘 도리어 온전해졌다는 것 때문에 잃겠는가?"</li><li class="trans"><strong>의역</strong>: 온갖 시련을 견딘 덕을, 이루었다는 자만으로 잃어서야 되겠는가.</li><li class="gram"><strong>구문</strong><ul><li><code>顧</code>: 여기서는 "도리어".</li><li><code>以全喪</code>: "온전함 때문에 잃다". 역설적 표현입니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>濤</td><td>도</td><td>큰 물결</td></tr><tr><td>巉</td><td>참</td><td>가파르다</td></tr><tr><td>顧</td><td>고</td><td>돌아보다, 도리어</td></tr><tr><td>喪</td><td>상</td><td>잃다</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>흐름: 교만은 덕이 이루어질 때 노린다(48) → 항구 앞의 난파(49) → 애써 지킨 것을 잃지 말라(50)</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>之</td><td>주어와 술어 사이</td><td>48</td></tr><tr><td>顧…乎</td><td>도리어 ~하겠는가</td><td>50</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li>교만이 덕을 무너뜨리는 때는 언제라고 하나요?</li><li><code>幸而獲全</code>을 풀이해 보세요.</li></ol>
+<h2 id="s6">1.5 천주가 교만을 미워하는 까닭</h2>
+<div class="card"><h3>51~53</h3>
+<blockquote><strong>天主惡傲, 何故? 萬善萬福, 皆天帝賦予. 傲者以天賦爲己自有.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 천주오오, 하고? 만선만복, 개천제부여. 오자이천부위기자유.</li><li class="read"><strong>현토</strong>: 天主惡傲는 何故오? 萬善萬福은 皆天帝賦予어늘 傲者以天賦爲己自有라.</li><li class="trans"><strong>직역</strong>: 천주께서 교만을 미워함은 무슨 까닭인가? 만 가지 선과 복은 모두 천주가 주신 것인데, 교만한 자는 하늘이 주신 것을 자기가 본래 가진 것으로 여긴다.</li><li class="trans"><strong>의역</strong>: 받은 것을 제 것이라 하기 때문이다.</li><li class="gram"><strong>구문</strong><ul><li><code>惡</code>: "미워하다"일 때는 "오"로 읽습니다.</li><li><code>以A爲B</code>: "A를 B로 여기다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>賦予</td><td>부여</td><td>나누어 줌</td></tr><tr><td>帝</td><td>제</td><td>임금, 하느님</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>54~55</h3>
+<blockquote><strong>若斯倍負, 是以所受於天帝者, 反與爲敵讎也. 天帝豈不與爲敵讎哉?</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 약사배부, 시이소수어천제자, 반여위적수야. 천제기불여위적수재?</li><li class="read"><strong>현토</strong>: 若斯倍負는 是以所受於天帝者로 反與爲敵讎也니 天帝豈不與爲敵讎哉아?</li><li class="trans"><strong>직역</strong>: 이처럼 저버리는 것은 천주께 받은 것을 가지고 도리어 그분과 원수가 되는 것이니, 천주께서 어찌 그와 원수가 되지 않겠는가?</li><li class="trans"><strong>의역</strong>: 받은 것으로 맞서니 하느님도 그를 적으로 대하실 수밖에 없다.</li><li class="gram"><strong>구문</strong><ul><li><code>若斯</code>: "이와 같이".</li><li><code>所受於A者</code>: "A에게서 받은 것".</li><li><code>豈不…哉</code>: "어찌 ~않겠는가".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>負</td><td>부</td><td>저버리다</td></tr><tr><td>讎</td><td>수</td><td>원수</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>56~58</h3>
+<blockquote><strong>世人皆天帝所育, 皆所慈愛. 傲者心心事事, 惟願尊己, 盡人類欲凌轢屈抑之. 則天人交惡焉.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 세인개천제소육, 개소자애. 오자심심사사, 유원존기, 진인류욕릉력굴억지. 즉천인교오언.</li><li class="read"><strong>현토</strong>: 世人은 皆天帝所育이요 皆所慈愛라. 傲者는 心心事事에 惟願尊己하여 盡人類欲凌轢屈抑之하니 則天人交惡焉이라.</li><li class="trans"><strong>직역</strong>: 세상 사람은 모두 천주가 기른 바요 모두 사랑하는 바다. 교만한 자는 마음마다 일마다 오직 자기를 높이기만 바라 온 인류를 짓밟고 억누르려 하니, 하늘과 사람이 함께 그를 미워한다.</li><li class="trans"><strong>의역</strong>: 모두를 짓밟으려 하니 하늘과 사람 모두에게 미움을 산다.</li><li class="gram"><strong>구문</strong><ul><li><code>A所B</code>: "A가 B하는 바".</li><li><code>心心事事</code>: 겹쳐 써서 "~마다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>育</td><td>육</td><td>기르다</td></tr><tr><td>轢</td><td>력</td><td>짓밟다</td></tr><tr><td>交</td><td>교</td><td>서로</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>59~60</h3>
+<blockquote><strong>故他罪離於天主, 傲罪遠於天主. 妬奪人, 怒奪我, 傲奪天主.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 고타죄리어천주, 오죄원어천주. 투탈인, 노탈아, 오탈천주.</li><li class="read"><strong>현토</strong>: 故他罪는 離於天主요 傲罪는 遠於天主라. 妬奪人하고 怒奪我하고 傲奪天主라.</li><li class="trans"><strong>직역</strong>: 그러므로 다른 죄는 천주에게서 떨어지고, 교만의 죄는 천주에게서 멀어진다. 질투는 남을 빼앗고, 분노는 나를 빼앗고, 교만은 천주를 빼앗는다.</li><li class="trans"><strong>의역</strong>: 질투는 이웃을, 분노는 자신을, 교만은 하느님을 잃게 한다.</li><li class="gram"><strong>구문</strong><ul><li>60번은 세 글자씩의 간결한 대구입니다.</li><li>⚠ <code>離</code>와 <code>遠</code>은 뜻 차이가 거의 없어 대비가 약합니다. 서양 전통의 "다른 죄는 하느님을 피하지만 교만은 맞선다"에 비추면 <code>遠</code> 자리를 확인해 볼 만합니다(추정).</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>離</td><td>리</td><td>떠나다</td></tr><tr><td>遠</td><td>원</td><td>멀다</td></tr><tr><td>奪</td><td>탈</td><td>빼앗다</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>흐름: 받은 것을 제 것이라 함(51~53) → 천주와 원수(54~55) → 사람과도 원수(56~58) → 교만이 가장 심함(59~60)</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>以…爲…</td><td>~를 ~로 여기다</td><td>53</td></tr><tr><td>若斯</td><td>이와 같이</td><td>54</td></tr><tr><td>豈不…哉</td><td>어찌 ~않겠는가</td><td>55</td></tr><tr><td>所</td><td>~하는 바</td><td>56</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li><code>天主惡傲</code>의 <code>惡</code>은 어떻게 읽나요?</li><li>60번에서 교만이 빼앗는 것은?</li></ol>
+<h2 id="s7">1.6 높이 오를수록 크게 떨어진다</h2>
+<div class="card"><h3>61~62</h3>
+<blockquote><strong>或問: “天主讎傲, 猶有在高位者, 何故?” 曰: “使傲人登高, 非增其榮, 獨重其隕.”</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 혹문: "천주수오, 유유재고위자, 하고?" 왈: "사오인등고, 비증기영, 독중기운."</li><li class="read"><strong>현토</strong>: 或問 天主讎傲나 猶有在高位者는 何故오? 曰 使傲人登高는 非增其榮이요 獨重其隕이라.</li><li class="trans"><strong>직역</strong>: 어떤 이가 물었다. "천주께서 교만을 원수로 여기는데도 높은 자리에 있는 자가 아직 있는 것은 무슨 까닭입니까?" 대답했다. "교만한 사람을 높이 오르게 하는 것은 그 영화를 더하는 것이 아니라 다만 그 추락을 무겁게 하는 것이다."</li><li class="trans"><strong>의역</strong>: 교만한 자의 출세는 더 크게 떨어뜨리려는 것이다.</li><li class="gram"><strong>구문</strong><ul><li><code>或問… 曰</code>: 묻고 답하는 틀입니다.</li><li><code>猶</code>: "여전히".</li><li><code>使</code>: "~하게 하다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>猶</td><td>유</td><td>여전히, 같다</td></tr><tr><td>增</td><td>증</td><td>더하다</td></tr><tr><td>隕</td><td>운</td><td>떨어지다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>63</h3>
+<blockquote><strong>聖百爾納謂傲者曰: “爾漸級而登, 不漸級而下, 乃暫然疾如霹靂也.”</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 성백이납위오자왈: "이점급이등, 부점급이하, 내잠연질여벽력야."</li><li class="read"><strong>현토</strong>: 聖百爾納謂傲者曰 爾漸級而登이나 不漸級而下하여 乃暫然疾如霹靂也라.</li><li class="trans"><strong>직역</strong>: 성 베르나르도가 교만한 자에게 말했다. "너는 계단을 차츰 밟아 오르지만, 차츰 밟아 내려오지 않고 벼락처럼 순식간에 빠르게 떨어진다."</li><li class="trans"><strong>의역</strong>: 오를 때는 한 계단씩, 내려올 때는 벼락처럼.</li><li class="gram"><strong>구문</strong><ul><li><code>謂A曰</code>: "A에게 말하기를".</li><li><code>爾</code>: "너".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>級</td><td>급</td><td>계단</td></tr><tr><td>疾</td><td>질</td><td>빠르다</td></tr><tr><td>霹靂</td><td>벽력</td><td>벼락</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>흐름: 교만한 자가 높이 있는 까닭(61~62) → 추락은 한순간(63)</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>非…獨…</td><td>~가 아니라 다만 ~</td><td>62</td></tr><tr><td>謂…曰</td><td>~에게 말하기를</td><td>63</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li>교만한 자를 높이 오르게 하는 까닭은?</li><li><code>爾漸級而登</code>을 풀이해 보세요.</li></ol>
+<h2 id="s8">1.7 교만한 왕의 이야기</h2>
+<div class="card"><h3>64~67</h3>
+<blockquote><strong>西有國王, 傲甚. 聞誦天主經者曰: “天主黜尊者於高位, 而陟謙者.” 曰: “此語可刪. 如我今處王位, 誰黜我, 誰陟我上乎?”</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 서유국왕, 오심. 문송천주경자왈: "천주출존자어고위, 이척겸자." 왈: "차어가산. 여아금처왕위, 수출아, 수척아상호?"</li><li class="read"><strong>현토</strong>: 西有國王이 傲甚이라. 聞誦天主經者曰 天主黜尊者於高位하고 而陟謙者라 하니 曰 此語可刪이라. 如我今處王位에 誰黜我며 誰陟我上乎아?</li><li class="trans"><strong>직역</strong>: 서양에 한 국왕이 있었는데 교만이 심했다. 누가 천주의 경문을 외며 "천주는 높은 자를 높은 자리에서 내치고 겸손한 이를 올리신다"고 하는 것을 듣고 말했다. "이 말은 지워야 한다. 내가 지금 왕위에 있는데 누가 나를 내치며 누가 내 위에 올리겠는가?"</li><li class="trans"><strong>의역</strong>: 왕은 성경 말씀을 비웃으며 누가 나를 끌어내리겠느냐고 했다.</li><li class="gram"><strong>구문</strong><ul><li>인용문은 루카 복음 1장 52절(마리아의 노래)과 같은 내용입니다.</li><li><code>黜</code>↔<code>陟</code>: 내치다와 올리다.</li><li><code>誰…乎</code>: "누가 ~하겠는가".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>黜</td><td>출</td><td>내치다</td></tr><tr><td>陟</td><td>척</td><td>올리다</td></tr><tr><td>刪</td><td>산</td><td>깎아 없애다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>68~71</h3>
+<blockquote><strong>不數日, 王幸温泉浴. 置衣於室, 從臣俱避去. 忽有天神肖王之容, 衣王之寶衣, 而易敝衣, 置之桁. 遂出, 諸臣以爲王也, 扈從歸朝.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 불수일, 왕행온천욕. 치의어실, 종신구피거. 홀유천신초왕지용, 의왕지보의, 이역폐의, 치지항. 수출, 제신이위왕야, 호종귀조.</li><li class="read"><strong>현토</strong>: 不數日에 王幸溫泉浴이라. 置衣於室하니 從臣俱避去라. 忽有天神이 肖王之容하여 衣王之寶衣하고 而易敝衣하여 置之桁이라. 遂出하니 諸臣以爲王也하여 扈從歸朝라.</li><li class="trans"><strong>직역</strong>: 며칠 안 되어 왕이 온천에 거둥하여 목욕했다. 옷을 방에 두니 따르던 신하들은 모두 물러갔다. 홀연 천사가 왕의 모습을 하고 왕의 귀한 옷을 입고, 해진 옷으로 바꾸어 횃대에 걸었다. 그러고 나가니 신하들은 왕인 줄 알고 모시고 조정으로 돌아갔다.</li><li class="trans"><strong>의역</strong>: 왕이 목욕하는 사이 천사가 왕이 되어 돌아가 버렸다.</li><li class="gram"><strong>구문</strong><ul><li><code>幸</code>: 임금의 나들이.</li><li><code>衣</code>: 앞의 <code>衣</code>는 동사(입다), <code>寶衣</code>의 <code>衣</code>는 명사(옷)입니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>肖</td><td>초</td><td>닮다</td></tr><tr><td>敝</td><td>폐</td><td>해지다</td></tr><tr><td>桁</td><td>항</td><td>횃대</td></tr><tr><td>扈</td><td>호</td><td>뒤따르다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>72~74</h3>
+<blockquote><strong>王浴竟, 呼無應者. 索得敝衣, 甚恠之, 强衣之出, 索從臣, 悉已去, 益恠之. 獨行入朝, 則王在也, 以爲妖異.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 왕욕경, 호무응자. 색득폐의, 심괴지, 강의지출, 색종신, 실이거, 익괴지. 독행입조, 즉왕재야, 이위요이.</li><li class="read"><strong>현토</strong>: 王浴竟에 呼無應者라. 索得敝衣하여 甚怪之나 强衣之出하여 索從臣하니 悉已去라 益怪之라. 獨行入朝하니 則王在也라 以爲妖異라.</li><li class="trans"><strong>직역</strong>: 왕이 목욕을 마치고 불렀으나 대답하는 이가 없었다. 찾아서 해진 옷을 얻고 매우 괴이하게 여겼으나, 억지로 입고 나와 따르던 신하를 찾으니 모두 이미 가 버려 더욱 괴이했다. 홀로 걸어 조정에 들어가니 왕이 이미 있어, 요괴라고 여겼다.</li><li class="trans"><strong>의역</strong>: 누더기를 걸치고 돌아가 보니 궁에는 이미 왕이 있었다.</li><li class="gram"><strong>구문</strong><ul><li><code>竟</code>: "마치다".</li><li><code>已</code>: "이미".</li><li><code>益</code>: "더욱".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>竟</td><td>경</td><td>마치다</td></tr><tr><td>索</td><td>색</td><td>찾다</td></tr><tr><td>恠</td><td>괴</td><td>괴이하다</td></tr><tr><td>妖</td><td>요</td><td>요사하다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>75~78</h3>
+<blockquote><strong>見寵臣, 問曰: “爾識我乎?” 臣弗識. 曰: “我非爾王耶?” 是臣笑以爲狂, 詈而逐之.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 견총신, 문왈: "이식아호?" 신불식. 왈: "아비이왕야?" 시신소이위광, 리이축지.</li><li class="read"><strong>현토</strong>: 見寵臣하여 問曰 爾識我乎아? 臣弗識이라. 曰 我非爾王耶아? 是臣笑以爲狂하여 詈而逐之라.</li><li class="trans"><strong>직역</strong>: 총애하던 신하를 보고 물었다. "너는 나를 아느냐?" 신하는 알지 못했다. 말했다. "내가 네 임금이 아니냐?" 그 신하는 웃으며 미쳤다고 여겨 꾸짖고 쫓아냈다.</li><li class="trans"><strong>의역</strong>: 아끼던 신하조차 미친 사람 취급하며 내쫓았다.</li><li class="gram"><strong>구문</strong><ul><li><code>乎</code>·<code>耶</code>: 모두 의문의 맺음말입니다.</li><li><code>非A耶</code>: "A가 아니냐".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>寵</td><td>총</td><td>사랑하다</td></tr><tr><td>詈</td><td>리</td><td>꾸짖다</td></tr><tr><td>逐</td><td>축</td><td>쫓다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>79~81</h3>
+<blockquote><strong>王不勝憂懣, 自悟曰: “此不虞之患, 正以責前日之傲言矣.” 退悔痛哭, 矢必悛改, 求天主赦之. 夜入朝, 每念前日之榮福, 今日之辱苦, 哀嘆不息.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 왕불승우만, 자오왈: "차불우지환, 정이책전일지오언의." 퇴회통곡, 시필전개, 구천주사지. 야입조, 매념전일지영복, 금일지욕고, 애탄불식.</li><li class="read"><strong>현토</strong>: 王不勝憂懣하여 自悟曰 此不虞之患은 正以責前日之傲言矣라. 退悔痛哭하여 矢必悛改하고 求天主赦之라. 夜入朝하여 每念前日之榮福과 今日之辱苦하며 哀嘆不息이라.</li><li class="trans"><strong>직역</strong>: 왕은 근심과 번민을 이기지 못하다가 스스로 깨닫고 말했다. "이 뜻밖의 재난은 바로 지난날의 교만한 말을 꾸짖는 것이로다." 물러나 뉘우치며 통곡하고, 반드시 고치겠다고 맹세하며 천주께 용서를 빌었다. 밤에 조정에 들어가 지난날의 영화와 오늘의 치욕을 생각할 때마다 슬피 탄식하기를 그치지 않았다.</li><li class="trans"><strong>의역</strong>: 왕은 지난 말을 뉘우치고 용서를 빌었다.</li><li class="gram"><strong>구문</strong><ul><li><code>不勝A</code>: "A를 이기지 못하다".</li><li><code>矢</code> = <code>誓</code>(맹세하다). 본뜻은 "화살".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>懣</td><td>만</td><td>번민하다</td></tr><tr><td>虞</td><td>우</td><td>헤아리다</td></tr><tr><td>悛</td><td>전</td><td>고치다</td></tr><tr><td>赦</td><td>사</td><td>용서하다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>82~84</h3>
+<blockquote><strong>一夕, 朝臣俱散, 天神岀問曰: “汝今已知世國之與奪權在天主乎? 天主奪, 不必干戈也.” 王曰: “目撃身受, 曷敢疑?”</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 일석, 조신구산, 천신출문왈: "여금이지세국지여탈권재천주호? 천주탈, 불필간과야." 왕왈: "목격신수, 갈감의?"</li><li class="read"><strong>현토</strong>: 一夕에 朝臣俱散이어늘 天神出問曰 汝今已知世國之與奪權이 在天主乎아? 天主奪은 不必干戈也라. 王曰 目擊身受어늘 曷敢疑리오?</li><li class="trans"><strong>직역</strong>: 어느 저녁 신하들이 모두 흩어지자 천사가 나와 물었다. "너는 이제 세상 나라를 주고 빼앗는 권한이 천주께 있음을 알겠느냐? 천주께서 빼앗는 데에는 창과 방패가 필요 없다." 왕이 말했다. "눈으로 보고 몸으로 겪었는데 어찌 감히 의심하겠습니까?"</li><li class="trans"><strong>의역</strong>: 천사가 묻자 왕은 이제 의심할 수 없다고 답했다.</li><li class="gram"><strong>구문</strong><ul><li><code>與奪</code>: 주고 빼앗음.</li><li><code>不必</code>: "~할 필요가 없다".</li><li><code>曷</code>: "어찌".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>干戈</td><td>간과</td><td>방패와 창, 전쟁</td></tr><tr><td>曷</td><td>갈</td><td>어찌</td></tr><tr><td>敢</td><td>감</td><td>감히</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>85~87</h3>
+<blockquote><strong>神曰: “如是, 仍衣汝衣, 陟汝位. 但今以後, 宜敬信天主全能, 勿以傲言, 别致重殃, 可也.” 言畢不見.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 신왈: "여시, 잉의여의, 척여위. 단금이후, 의경신천주전능, 물이오언, 별치중앙, 가야." 언필불현.</li><li class="read"><strong>현토</strong>: 神曰 如是면 仍衣汝衣하고 陟汝位하라. 但今以後로 宜敬信天主全能하여 勿以傲言으로 別致重殃이면 可也라. 言畢不見이라.</li><li class="trans"><strong>직역</strong>: 천사가 말했다. "그렇다면 다시 네 옷을 입고 네 자리에 올라라. 다만 지금 이후로는 마땅히 천주의 전능을 공경하고 믿어, 교만한 말로 또 무거운 재앙을 부르지 않으면 된다." 말을 마치고 사라졌다.</li><li class="trans"><strong>의역</strong>: 천사는 다시는 교만하지 말라 이르고 사라졌다.</li><li class="gram"><strong>구문</strong><ul><li><code>宜</code>: "마땅히 ~해야 한다".</li><li><code>勿</code>: "~하지 말라".</li><li><code>不見</code>: "보이지 않게 되다". <code>見</code>을 "현"으로 읽었습니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>仍</td><td>잉</td><td>다시, 그대로</td></tr><tr><td>殃</td><td>앙</td><td>재앙</td></tr><tr><td>畢</td><td>필</td><td>마치다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>88~89</h3>
+<blockquote><strong>王爲故王矣, 而内宫外朝無知者. 後王自言之, 乃傳于世矣.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 왕위고왕의, 이내궁외조무지자. 후왕자언지, 내전우세의.</li><li class="read"><strong>현토</strong>: 王爲故王矣나 而內宮外朝無知者라. 後王自言之하여 乃傳于世矣라.</li><li class="trans"><strong>직역</strong>: 왕은 옛 왕이 되었으나 안의 궁과 밖의 조정에 아는 이가 없었다. 뒤에 왕이 스스로 말하여 이에 세상에 전해졌다.</li><li class="trans"><strong>의역</strong>: 아무도 몰랐던 일이 왕의 고백으로 전해졌다.</li><li class="gram"><strong>구문</strong><ul><li><code>故王</code>: "본디의 왕".</li><li><code>無A者</code>: "A하는 사람이 없다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>故</td><td>고</td><td>옛, 본디</td></tr><tr><td>乃</td><td>내</td><td>이에</td></tr><tr><td>傳</td><td>전</td><td>전하다</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>흐름: 교만한 말(64~67) → 천사가 자리를 바꿈(68~71) → 쫓겨남(72~78) → 뉘우침(79~81) → 회복(82~87) → 전해짐(88~89). 이야기 글이므로 먼저 줄거리를 잡고 읽으세요.</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>如</td><td>만약, 가령</td><td>67</td></tr><tr><td>乎·耶</td><td>의문</td><td>75·77</td></tr><tr><td>不勝</td><td>~을 이기지 못하다</td><td>79</td></tr><tr><td>曷</td><td>어찌</td><td>84</td></tr><tr><td>宜 / 勿</td><td>마땅히 ~해야 / ~하지 말라</td><td>86</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li>왕이 지워야 한다고 한 말은 무엇인가요?</li><li><code>目擊身受, 曷敢疑</code>를 풀이해 보세요.</li></ol>
+<h2 id="s9">1.8 교만은 마음의 눈을 가린다</h2>
+<div class="card"><h3>90~92</h3>
+<blockquote><strong>傲入於心, 心目遂翳, 正平之義, 忽盡亡失. 他人爲善, 雖大必厭, 惟己所爲, 雖小自喜. 人有功, 輕之抑之, 己有功, 張大之.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 오입어심, 심목수예, 정평지의, 홀진망실. 타인위선, 수대필염, 유기소위, 수소자희. 인유공, 경지억지, 기유공, 장대지.</li><li class="read"><strong>현토</strong>: 傲入於心이면 心目遂翳하여 正平之義가 忽盡亡失이라. 他人爲善이면 雖大必厭하고 惟己所爲면 雖小自喜라. 人有功이면 輕之抑之하고 己有功이면 張大之라.</li><li class="trans"><strong>직역</strong>: 교만이 마음에 들어오면 마음의 눈이 마침내 가려져 바르고 공평한 도리가 홀연 다 없어진다. 남이 선을 행하면 비록 커도 반드시 싫어하고, 자기가 한 것이면 비록 작아도 스스로 기뻐한다. 남에게 공이 있으면 가볍게 여겨 누르고, 자기에게 공이 있으면 크게 부풀린다.</li><li class="trans"><strong>의역</strong>: 교만해지면 남의 공은 깎고 제 공은 부풀린다.</li><li class="gram"><strong>구문</strong><ul><li><code>雖大必厭</code> ↔ <code>雖小自喜</code>: 정확한 대구입니다.</li><li><code>張大</code>: 부풀려 크게 하다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>翳</td><td>예</td><td>가리다</td></tr><tr><td>厭</td><td>염</td><td>싫어하다</td></tr><tr><td>抑</td><td>억</td><td>누르다</td></tr><tr><td>張</td><td>장</td><td>펼치다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>93~94</h3>
+<blockquote><strong>視己在上, 視人悉在己下. 人有成事, 必謂有缺, 非我經營補綴, 不盡美也.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 시기재상, 시인실재기하. 인유성사, 필위유결, 비아경영보철, 부진미야.</li><li class="read"><strong>현토</strong>: 視己在上하고 視人悉在己下라. 人有成事면 必謂有缺이니 非我經營補綴이면 不盡美也라.</li><li class="trans"><strong>직역</strong>: 자기는 위에 있다고 보고 남은 모두 자기 아래에 있다고 본다. 남이 일을 이루면 반드시 흠이 있다 하며, "내가 꾸리고 기워 주지 않으면 다 아름다울 수 없다"고 한다.</li><li class="trans"><strong>의역</strong>: 남의 성과에는 꼭 흠을 잡고 자기 손이 가야 한다고 여긴다.</li><li class="gram"><strong>구문</strong><ul><li><code>非A, 不B</code>: "A가 아니면 B하지 않다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>缺</td><td>결</td><td>이지러지다, 흠</td></tr><tr><td>補綴</td><td>보철</td><td>깁고 꿰맴</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>95~98</h3>
+<blockquote><strong>自矜其德, 欲人信其有是德. 自責其過, 非欲人信其有過. 但欲人譽我能謙耳. 偶有以是過責之, 必甚怒.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 자긍기덕, 욕인신기유시덕. 자책기과, 비욕인신기유과. 단욕인예아능겸이. 우유이시과책지, 필심노.</li><li class="read"><strong>현토</strong>: 自矜其德은 欲人信其有是德이요 自責其過는 非欲人信其有過요 但欲人譽我能謙耳라. 偶有以是過責之면 必甚怒라.</li><li class="trans"><strong>직역</strong>: 스스로 제 덕을 자랑함은 남이 그 덕이 있다고 믿기를 바라서요, 스스로 제 허물을 꾸짖음은 남이 허물이 있다고 믿기를 바라서가 아니라 다만 겸손할 줄 안다고 칭찬하기를 바랄 뿐이다. 어쩌다 그 허물로 그를 꾸짖는 이가 있으면 반드시 몹시 성낸다.</li><li class="trans"><strong>의역</strong>: 자책마저 칭찬받으려는 것이어서, 남이 같은 지적을 하면 화를 낸다.</li><li class="gram"><strong>구문</strong><ul><li><code>欲人A</code>: "남이 A하기를 바라다".</li><li><code>但…耳</code>: "다만 ~일 뿐".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>矜</td><td>긍</td><td>자랑하다</td></tr><tr><td>譽</td><td>예</td><td>칭찬하다</td></tr><tr><td>偶</td><td>우</td><td>우연히</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>99~101</h3>
+<blockquote><strong>每事自用自信, 獨於己事, 則不信己而信人. 自審無才德, 有以才德譽之者, 輙棄所自信, 甚信彼言. 傲者之情, 一一如此, 自欺之至也.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 매사자용자신, 독어기사, 즉불신기이신인. 자심무재덕, 유이재덕예지자, 첩기소자신, 심신피언. 오자지정, 일일여차, 자기지지야.</li><li class="read"><strong>현토</strong>: 每事自用自信이나 獨於己事엔 則不信己而信人이라. 自審無才德이어늘 有以才德譽之者면 輒棄所自信하고 甚信彼言이라. 傲者之情이 一一如此하니 自欺之至也라.</li><li class="trans"><strong>직역</strong>: 일마다 제 뜻대로 하고 자기를 믿으면서, 유독 자기 자신에 관한 일에는 자기를 믿지 않고 남을 믿는다. 스스로 살펴 재주와 덕이 없는 줄 알면서도, 재덕이 있다고 칭찬하는 이가 있으면 문득 스스로 믿던 것을 버리고 그 말을 깊이 믿는다. 교만한 자의 마음이 하나하나 이와 같으니, 자기 속임의 극치다.</li><li class="trans"><strong>의역</strong>: 다른 일엔 고집스러우면서 칭찬만은 덥석 믿으니 지독한 자기기만이다.</li><li class="gram"><strong>구문</strong><ul><li><code>輒</code>: "번번이, 문득". 기준본의 <code>輙</code>은 같은 글자의 다른 꼴입니다.</li><li><code>A之至</code>: "A의 극치".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>審</td><td>심</td><td>살피다</td></tr><tr><td>棄</td><td>기</td><td>버리다</td></tr><tr><td>欺</td><td>기</td><td>속이다</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>흐름: 마음눈이 가려짐(90) → 남과 나를 다르게 잼(91~94) → 거짓 겸손(95~98) → 칭찬만 믿는 자기기만(99~101)</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>雖</td><td>비록</td><td>91</td></tr><tr><td>非…不…</td><td>~아니면 ~않다</td><td>94</td></tr><tr><td>但…耳</td><td>다만 ~일 뿐</td><td>97</td></tr><tr><td>之至</td><td>~의 극치</td><td>101</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li><code>雖小自喜</code>를 풀이해 보세요.</li><li>교만한 사람이 자기 허물을 말하는 속셈은?</li></ol>
+<h2 id="s10">1.9 높은 값만 부르는 장사꾼</h2>
+<div class="card"><h3>102~104</h3>
+<blockquote><strong>傲者自視過高, 謂細務非所當爲. 人又卑視之, 謂重任非所能爲. 己則不屑爲所或能爲, 人又不使爲所欲爲.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 오자자시과고, 위세무비소당위. 인우비시지, 위중임비소능위. 기즉불설위소혹능위, 인우불사위소욕위.</li><li class="read"><strong>현토</strong>: 傲者自視過高하여 謂細務非所當爲라 하고 人又卑視之하여 謂重任非所能爲라 하니 己則不屑爲所或能爲하고 人又不使爲所欲爲라.</li><li class="trans"><strong>직역</strong>: 교만한 자는 스스로를 지나치게 높이 보아 자잘한 일은 마땅히 할 바가 아니라 하고, 남은 또 그를 낮추어 보아 무거운 책임은 감당할 바가 아니라 한다. 자기는 할 수 있을 만한 일을 하찮게 여겨 하지 않고, 남은 또 그가 하고 싶은 일을 시키지 않는다.</li><li class="trans"><strong>의역</strong>: 작은 일은 스스로 마다하고, 큰일은 남이 맡기지 않는다.</li><li class="gram"><strong>구문</strong><ul><li><code>所當爲</code> / <code>所能爲</code> / <code>所欲爲</code>: <code>所</code>+조동사+동사의 짝입니다.</li><li><code>不屑</code>: "하찮게 여겨 하지 않다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>卑</td><td>비</td><td>낮다</td></tr><tr><td>任</td><td>임</td><td>맡다</td></tr><tr><td>屑</td><td>설</td><td>달갑게 여기다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>105</h3>
+<blockquote><strong>自棄於小, 人棄之於大, 棄人矣.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 자기어소, 인기지어대, 기인의.</li><li class="read"><strong>현토</strong>: 自棄於小하고 人棄之於大하니 棄人矣라.</li><li class="trans"><strong>직역</strong>: 작은 일에서는 스스로 버리고, 큰일에서는 남이 그를 버리니, 버려진 사람이다.</li><li class="trans"><strong>의역</strong>: 결국 쓸모없이 버려진 사람이 된다.</li><li class="gram"><strong>구문</strong><ul><li><code>棄人</code>: "버려진 사람"으로 풀었습니다.</li><li>⚠ OCR본의 글자 모양으로 보면 <code>棄人矣. 貪賈</code> 자리가 <code>棄. 譬夫貪賈</code>(비유하자면 저 욕심 많은 장사꾼…)일 가능성이 있습니다. 확인이 필요합니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>棄</td><td>기</td><td>버리다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>106~107</h3>
+<blockquote><strong>貪賈無厭, 貨直無幾, 而高誕其價, 不肯以實直售. 人又不肯與以所求直, 是終不售而已.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 탐고무염, 화치무기, 이고탄기가, 불긍이실치수. 인우불긍여이소구치, 시종불수이이.</li><li class="read"><strong>현토</strong>: 貪賈無厭하여 貨直無幾어늘 而高誕其價하여 不肯以實直售라. 人又不肯與以所求直하니 是終不售而已라.</li><li class="trans"><strong>직역</strong>: 욕심 많은 장사꾼은 물릴 줄 몰라, 물건 값이 얼마 되지 않는데도 그 값을 터무니없이 높여 제값으로 팔려 하지 않는다. 남도 달라는 값을 주려 하지 않으니, 끝내 팔지 못할 따름이다.</li><li class="trans"><strong>의역</strong>: 터무니없는 값을 부르는 장사꾼은 끝내 아무것도 못 판다.</li><li class="gram"><strong>구문</strong><ul><li><code>直</code> = <code>値</code>(값). "곧다"가 아니며 "치"로 읽습니다.</li><li><code>賈</code>: "장사"일 때 "고".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>厭</td><td>염</td><td>물리다</td></tr><tr><td>誕</td><td>탄</td><td>터무니없다</td></tr><tr><td>肯</td><td>긍</td><td>즐겨 하다</td></tr><tr><td>售</td><td>수</td><td>팔다</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>흐름: 작은 일은 마다하고 큰일은 못 맡음(102~104) → 버려진 사람(105) → 장사꾼 비유(106~107)</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>所+조동사+동사</td><td>~할 바</td><td>102~104</td></tr><tr><td>是…而已</td><td>이는 ~일 뿐</td><td>107</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li><code>貨直無幾</code>의 <code>直</code>은 무슨 뜻인가요?</li><li>교만한 사람을 누구에 비유했나요?</li></ol>
+<h2 id="s11">克傲難 · 1.10 교만은 알아채기 어렵다</h2>
+<div class="card"><h3>108~109</h3>
+<blockquote><strong>言其夢者, 必已醒, 識其惡者, 必始遷善矣. 治病之始, 須識有病, 若病不認病, 而不求治, 則難愈焉.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 언기몽자, 필이성, 식기악자, 필시천선의. 치병지시, 수식유병, 약병불인병, 이불구치, 즉난유언.</li><li class="read"><strong>현토</strong>: 言其夢者는 必已醒이요 識其惡者는 必始遷善矣라. 治病之始는 須識有病이니 若病不認病하여 而不求治면 則難愈焉이라.</li><li class="trans"><strong>직역</strong>: 자기 꿈을 말하는 이는 반드시 이미 깬 것이요, 자기 악을 아는 이는 반드시 선으로 옮겨 가기 시작한 것이다. 병을 고치는 시작은 모름지기 병이 있음을 아는 것이니, 만약 병들고도 병을 인정하지 않아 치료를 구하지 않으면 낫기 어렵다.</li><li class="trans"><strong>의역</strong>: 알아야 고친다. 병을 모르면 낫지 않는다.</li><li class="gram"><strong>구문</strong><ul><li>첫 두 구가 대구입니다.</li><li><code>若…則…</code>: "만약 ~하면 곧 ~".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>醒</td><td>성</td><td>깨다</td></tr><tr><td>遷</td><td>천</td><td>옮기다</td></tr><tr><td>認</td><td>인</td><td>인정하다</td></tr><tr><td>愈</td><td>유</td><td>낫다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>110~111</h3>
+<blockquote><strong>傲入於心, 輒瞢心目, 不使識有傲, 而妄認有謙. 故傲彌深, 自視彌謙也, 傲病日痼, 無由療矣.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 오입어심, 첩몽심목, 불사식유오, 이망인유겸. 고오미심, 자시미겸야, 오병일고, 무유료의.</li><li class="read"><strong>현토</strong>: 傲入於心이면 輒瞢心目하여 不使識有傲하고 而妄認有謙이라. 故傲彌深에 自視彌謙也하니 傲病日痼하여 無由療矣라.</li><li class="trans"><strong>직역</strong>: 교만이 마음에 들면 곧 마음눈을 어둡게 하여 교만이 있음을 알지 못하게 하고, 망령되이 겸손이 있다고 여기게 한다. 그러므로 교만이 깊을수록 스스로 더욱 겸손하다고 보니, 교만의 병은 날로 고질이 되어 고칠 길이 없다.</li><li class="trans"><strong>의역</strong>: 교만할수록 스스로 겸손한 줄 알아 고칠 수 없게 된다.</li><li class="gram"><strong>구문</strong><ul><li><code>彌A彌B</code>: "A할수록 더욱 B하다".</li><li><code>無由A</code>: "A할 길이 없다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>瞢</td><td>몽</td><td>어둡다</td></tr><tr><td>痼</td><td>고</td><td>고질</td></tr><tr><td>療</td><td>료</td><td>고치다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>112~114</h3>
+<blockquote><strong>人行他惡, 羞而匿之. 惟傲者明行其傲, 不以爲羞, 反以爲榮. 故其染人益易, 其除去益難.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 인행타악, 수이닉지. 유오자명행기오, 불이위수, 반이위영. 고기염인익이, 기제거익난.</li><li class="read"><strong>현토</strong>: 人行他惡이면 羞而匿之라. 惟傲者는 明行其傲하여 不以爲羞요 反以爲榮이라. 故其染人益易하고 其除去益難이라.</li><li class="trans"><strong>직역</strong>: 사람이 다른 악을 행하면 부끄러워 숨긴다. 오직 교만한 자는 드러내 놓고 교만을 행하면서, 부끄럽게 여기지 않고 도리어 영예로 여긴다. 그러므로 남을 물들이기는 더욱 쉽고 없애기는 더욱 어렵다.</li><li class="trans"><strong>의역</strong>: 다른 악은 숨기지만 교만은 자랑하므로 잘 번지고 안 없어진다.</li><li class="gram"><strong>구문</strong><ul><li><code>不以爲A, 反以爲B</code>: "A로 여기지 않고 도리어 B로 여기다".</li><li><code>益易</code>↔<code>益難</code>.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>羞</td><td>수</td><td>부끄럽다</td></tr><tr><td>匿</td><td>닉</td><td>숨기다</td></tr><tr><td>染</td><td>염</td><td>물들이다</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>흐름: 알아야 고친다(108~109) → 교만은 눈을 가린다(110~111) → 부끄러워하지도 않는다(112~114)</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>須</td><td>모름지기</td><td>109</td></tr><tr><td>彌…彌…</td><td>~할수록 더욱</td><td>111</td></tr><tr><td>無由</td><td>~할 길이 없다</td><td>111</td></tr><tr><td>益</td><td>더욱</td><td>114</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li><code>傲彌深, 自視彌謙</code>을 풀이해 보세요.</li><li>교만이 다른 악보다 잘 번지는 까닭은?</li></ol>
+<h2 id="s12">1.11 교만은 선행 속에서 생긴다</h2>
+<div class="card"><h3>115~117</h3>
+<blockquote><strong>亞吾斯丁聖人曰: “人積諸種情欲, 懼其爲罪, 懼之乎惡. 惟傲一端, 懼其爲罪, 懼之乎善. 何者?</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 아오사정성인왈: "인적제종정욕, 구기위죄, 구지호악. 유오일단, 구기위죄, 구지호선. 하자?</li><li class="read"><strong>현토</strong>: 亞吾斯丁聖人曰 人積諸種情欲에 懼其爲罪는 懼之乎惡이라. 惟傲一端은 懼其爲罪가 懼之乎善이라. 何者오?</li><li class="trans"><strong>직역</strong>: 아우구스티노 성인이 말했다. "사람이 여러 정욕을 쌓을 때 죄가 될까 두려워함은 악한 일에서 두려워하는 것이다. 오직 교만 한 가지는 죄가 될까 두려워함을 선한 일에서 해야 한다. 어째서인가?</li><li class="trans"><strong>의역</strong>: 다른 욕심은 나쁜 일에서 조심하면 되지만, 교만은 착한 일을 할 때 조심해야 한다.</li><li class="gram"><strong>구문</strong><ul><li><code>懼之乎惡</code>: <code>乎</code> = <code>於</code>("~에서").</li><li>이 대목은 아우구스티노 《수도 규칙》의 "교만은 선행까지 노려 그것을 망친다"는 말과 통합니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>懼</td><td>구</td><td>두려워하다</td></tr><tr><td>諸</td><td>제</td><td>여러</td></tr><tr><td>端</td><td>단</td><td>가지</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>118~119</h3>
+<blockquote><strong>德與傲雖相反, 德志一忒, 則以德生傲, 甚害于德. 雖存德形, 全滅德性.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 덕여오수상반, 덕지일특, 즉이덕생오, 심해우덕. 수존덕형, 전멸덕성.</li><li class="read"><strong>현토</strong>: 德與傲雖相反이나 德志一忒이면 則以德生傲하여 甚害于德이라. 雖存德形이나 全滅德性이라.</li><li class="trans"><strong>직역</strong>: 덕과 교만은 비록 서로 반대되지만, 덕의 뜻이 한 번 어긋나면 덕으로 인해 교만이 생겨 덕을 심하게 해친다. 비록 덕의 형체는 남아도 덕의 본성은 모두 없어진다.</li><li class="trans"><strong>의역</strong>: 덕에서 교만이 생기면 덕은 껍데기만 남는다.</li><li class="gram"><strong>구문</strong><ul><li><code>以德生傲</code>: "덕으로 말미암아 교만이 생기다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>忒</td><td>특</td><td>어긋나다</td></tr><tr><td>害</td><td>해</td><td>해치다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>120~121</h3>
+<blockquote><strong>譬之蠹然, 以木生而害木也. 皮之徒存, 其心槁矣.”</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 비지두연, 이목생이해목야. 피지도존, 기심고의."</li><li class="read"><strong>현토</strong>: 譬之蠹然이니 以木生而害木也라. 皮之徒存이나 其心槁矣라.</li><li class="trans"><strong>직역</strong>: 비유하면 좀벌레와 같으니, 나무에서 생겨나 나무를 해친다. 껍질만 한갓 남고 그 속은 말라 버린다."</li><li class="trans"><strong>의역</strong>: 좀벌레가 나무에서 나서 나무를 속부터 갉아먹는 것과 같다.</li><li class="gram"><strong>구문</strong><ul><li><code>譬之…然</code>: "비유하면 ~와 같다".</li><li><code>皮之徒存</code>: 껍질<strong>만</strong> 남다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>譬</td><td>비</td><td>비유하다</td></tr><tr><td>蠹</td><td>두</td><td>좀</td></tr><tr><td>槁</td><td>고</td><td>마르다</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>흐름: 교만은 선행에서 조심할 것(115~117) → 덕에서 생긴 교만(118~119) → 좀벌레 비유(120~121)</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>乎</td><td>~에서 (= 於)</td><td>115</td></tr><tr><td>雖</td><td>비록</td><td>118</td></tr><tr><td>譬之…然</td><td>비유하면 ~같다</td><td>120</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li>교만의 비유로 든 것은?</li><li><code>雖存德形, 全滅德性</code>을 풀이해 보세요.</li></ol>
+<h2 id="s13">1.12 사방에서 오는 적</h2>
+<div class="card"><h3>122~124</h3>
+<blockquote><strong>他欲攻形, 傲攻神. 惟神至微, 故攻我者, 至險難避. 他欲攻我, 止於一面.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 타욕공형, 오공신. 유신지미, 고공아자, 지험난피. 타욕공아, 지어일면.</li><li class="read"><strong>현토</strong>: 他欲攻形이요 傲攻神이라. 惟神至微라 故攻我者至險難避라. 他欲攻我는 止於一面이라.</li><li class="trans"><strong>직역</strong>: 다른 욕심은 몸을 치고 교만은 영혼을 친다. 영혼은 지극히 은미하므로 나를 치는 것이 지극히 위험하고 피하기 어렵다. 다른 욕심이 나를 치는 것은 한쪽에 그친다.</li><li class="trans"><strong>의역</strong>: 영혼을 노리는 교만은 가장 위험하다.</li><li class="gram"><strong>구문</strong><ul><li><code>形</code>↔<code>神</code>: 몸과 영혼.</li><li><code>止於A</code>: "A에 그치다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>微</td><td>미</td><td>작고 숨다</td></tr><tr><td>險</td><td>험</td><td>험하다</td></tr><tr><td>避</td><td>피</td><td>피하다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>125~126</h3>
+<blockquote><strong>傲之攻我, 挾美衣亦來, 挾美貌亦來, 挾仁亦來, 挾義亦來, 挾智亦來, 甚而挾謙亦來. 四方八面, 無不來也.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 오지공아, 협미의역래, 협미모역래, 협인역래, 협의역래, 협지역래, 심이협겸역래. 사방팔면, 무불래야.</li><li class="read"><strong>현토</strong>: 傲之攻我는 挾美衣亦來하고 挾美貌亦來하고 挾仁亦來하고 挾義亦來하고 挾智亦來하며 甚而挾謙亦來라. 四方八面에서 無不來也라.</li><li class="trans"><strong>직역</strong>: 교만이 나를 치는 것은, 고운 옷을 끼고도 오고, 고운 얼굴을 끼고도 오고, 어짊을 끼고도 오고, 의로움을 끼고도 오고, 지혜를 끼고도 오며, 심지어 겸손을 끼고도 온다. 사방팔방 오지 않는 데가 없다.</li><li class="trans"><strong>의역</strong>: 옷과 외모, 인의와 지혜, 심지어 겸손을 타고도 교만은 들어온다.</li><li class="gram"><strong>구문</strong><ul><li><code>挾A亦來</code>: 같은 틀을 여섯 번 되풀이하는 <strong>열거</strong>입니다.</li><li><code>無不A</code>: "A하지 않음이 없다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>挾</td><td>협</td><td>끼다</td></tr><tr><td>甚</td><td>심</td><td>심하다, 심지어</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>흐름: 다른 욕은 몸을, 교만은 영혼을(122~124) → 사방에서, 심지어 겸손을 타고 온다(125~126)</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>止於</td><td>~에 그치다</td><td>124</td></tr><tr><td>亦</td><td>또한, ~도</td><td>125</td></tr><tr><td>無不</td><td>~않음이 없다</td><td>126</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li><code>甚而挾謙亦來</code>를 풀이해 보세요.</li><li>교만이 다른 욕심보다 위험한 까닭 두 가지는?</li></ol>
+<h2 id="s14">1.13 얼굴을 바꾸는 교만</h2>
+<div class="card"><h3>127~129</h3>
+<blockquote><strong>魔計詭矣, 不能以其惡勝我, 則以我所勝彼之善, 皆入而勝我. 他欲攻我, 惟以惡貌, 易識易勝. 傲之攻我, 初以惡貌攻不入, 則變貌爲德以攻我.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 마계궤의, 불능이기악승아, 즉이아소승피지선, 개입이승아. 타욕공아, 유이악모, 이식이승. 오지공아, 초이악모공불입, 즉변모위덕이공아.</li><li class="read"><strong>현토</strong>: 魔計詭矣라. 不能以其惡勝我면 則以我所勝彼之善으로 皆入而勝我라. 他欲攻我는 惟以惡貌라 易識易勝이라. 傲之攻我는 初以惡貌攻不入이면 則變貌爲德以攻我라.</li><li class="trans"><strong>직역</strong>: 마귀의 계략은 교묘하다. 그 악으로 나를 이기지 못하면, 내가 그를 이겼던 선을 가지고 모두 들어와 나를 이긴다. 다른 욕심은 나를 칠 때 오직 악한 모습으로 하니 알아보기 쉽고 이기기 쉽다. 교만은 처음에 악한 모습으로 쳐서 들어오지 못하면, 모습을 바꾸어 덕이 되어 나를 친다.</li><li class="trans"><strong>의역</strong>: 교만은 악으로 안 되면 덕의 탈을 쓰고 들어온다.</li><li class="gram"><strong>구문</strong><ul><li><code>以A勝B</code>: "A로써 B를 이기다".</li><li><code>易識易勝</code>: "알기 쉽고 이기기 쉽다".</li><li><code>變貌爲德</code>: "모습을 바꾸어 덕이 되다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>魔</td><td>마</td><td>마귀</td></tr><tr><td>詭</td><td>궤</td><td>속이다, 교묘하다</td></tr><tr><td>貌</td><td>모</td><td>모습</td></tr><tr><td>變</td><td>변</td><td>바꾸다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>130~133</h3>
+<blockquote><strong>如以傲貌不勝, 即貌爲謙厚. 以富貌不勝, 即貌爲輕財. 以貴貌不勝, 即貌爲讓爵. 以才辯貌不勝, 即貌爲靜黙.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 여이오모불승, 즉모위겸후. 이부모불승, 즉모위경재. 이귀모불승, 즉모위양작. 이재변모불승, 즉모위정묵.</li><li class="read"><strong>현토</strong>: 如以傲貌不勝이면 即貌爲謙厚라. 以富貌不勝이면 即貌爲輕財라. 以貴貌不勝이면 即貌爲讓爵이라. 以才辯貌不勝이면 即貌爲靜黙이라.</li><li class="trans"><strong>직역</strong>: 가령 교만한 모습으로 이기지 못하면 곧 겸손하고 후한 모습을 한다. 부유한 모습으로 이기지 못하면 재물을 가벼이 여기는 모습을 한다. 귀한 모습으로 이기지 못하면 벼슬을 사양하는 모습을 한다. 재주와 말솜씨의 모습으로 이기지 못하면 고요히 침묵하는 모습을 한다.</li><li class="trans"><strong>의역</strong>: 겸손, 청빈, 사양, 침묵까지도 교만의 가면이 될 수 있다.</li><li class="gram"><strong>구문</strong><ul><li><code>以A不勝, 即B</code>: 같은 틀을 네 번 되풀이하는 열거입니다.</li><li><code>貌</code>: 여기서는 동사처럼 "~의 모습을 하다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>厚</td><td>후</td><td>두텁다</td></tr><tr><td>爵</td><td>작</td><td>벼슬</td></tr><tr><td>辯</td><td>변</td><td>말솜씨</td></tr><tr><td>黙</td><td>묵</td><td>말없다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>134~136</h3>
+<blockquote><strong>我顯行善, 彼以顯行善攻我. 我陰行善, 以避顯行之傲, 彼以陰行避傲之善攻我. 我既全避他傲, 猶以避傲之傲攻我.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 아현행선, 피이현행선공아. 아음행선, 이피현행지오, 피이음행피오지선공아. 아기전피타오, 유이피오지오공아.</li><li class="read"><strong>현토</strong>: 我顯行善이면 彼以顯行善攻我라. 我陰行善하여 以避顯行之傲면 彼以陰行避傲之善攻我라. 我既全避他傲면 猶以避傲之傲攻我라.</li><li class="trans"><strong>직역</strong>: 내가 드러내 놓고 선을 행하면 저는 드러내 행한 선으로 나를 친다. 내가 몰래 선을 행하여 드러내는 교만을 피하면, 저는 몰래 행해 교만을 피한 그 선으로 나를 친다. 내가 이미 다른 교만을 다 피하면, 오히려 교만을 피했다는 교만으로 나를 친다.</li><li class="trans"><strong>의역</strong>: 숨어서 선을 해도, 교만을 모두 피해도, 바로 그 사실이 새 교만거리가 된다.</li><li class="gram"><strong>구문</strong><ul><li><code>顯</code>↔<code>陰</code>: 드러냄과 숨김.</li><li><code>避傲之傲</code>: "교만을 피했다는 교만". <code>之</code>는 수식입니다.</li><li><code>彼</code>: 교만(또는 그 뒤의 마귀)을 가리킵니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>顯</td><td>현</td><td>드러나다</td></tr><tr><td>陰</td><td>음</td><td>몰래, 그늘</td></tr><tr><td>避</td><td>피</td><td>피하다</td></tr><tr><td>猶</td><td>유</td><td>오히려</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>137~141</h3>
+<blockquote><strong>譬之剥葱, 去其一, 内復有一, 百剥百有. 墨魚體無定色, 隨所居水爲色. 欲攫他魚, 輙伏石, 色與石無異. 他魚以爲石也, 或就之, 殲焉. 亦以此避他魚之攫也.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 비지박총, 거기일, 내부유일, 백박백유. 묵어체무정색, 수소거수위색. 욕확타어, 첩복석, 색여석무이. 타어이위석야, 혹취지, 섬언. 역이차피타어지확야.</li><li class="read"><strong>현토</strong>: 譬之剥葱에 去其一이면 內復有一하여 百剥百有라. 墨魚는 體無定色하여 隨所居水爲色이라. 欲攫他魚면 輒伏石하여 色與石無異라. 他魚以爲石也하여 或就之면 殲焉이라. 亦以此避他魚之攫也라.</li><li class="trans"><strong>직역</strong>: 비유하면 파를 벗기는 것과 같아, 하나를 벗겨 내면 안에 다시 하나가 있어 백 번 벗기면 백 번 있다. 오징어는 몸에 정해진 색이 없어 사는 물에 따라 색을 이룬다. 다른 물고기를 잡으려 할 때면 번번이 돌에 엎드리니 색이 돌과 다름이 없다. 다른 물고기가 돌인 줄 알고 가까이 가면 거기서 다 잡아먹힌다. 또한 이것으로 다른 물고기에게 잡히는 것을 피한다.</li><li class="trans"><strong>의역</strong>: 교만은 벗겨도 또 나오는 파 같고, 색을 바꾸는 오징어 같다.</li><li class="gram"><strong>구문</strong><ul><li><code>百剥百有</code>: "백 번 벗기면 백 번 있다".</li><li><code>以爲A</code>: "A라고 여기다".</li><li><code>墨魚</code>: 먹물 물고기, 곧 오징어(갑오징어)나 문어류.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>剥</td><td>박</td><td>벗기다</td></tr><tr><td>葱</td><td>총</td><td>파</td></tr><tr><td>攫</td><td>확</td><td>움켜잡다</td></tr><tr><td>殲</td><td>섬</td><td>모두 죽이다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>142~143</h3>
+<blockquote><strong>夫傲亦如是. 不能明爲邪, 即貌爲德, 我欲察而祛之, 彼亦然.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 부오역여시. 불능명위사, 즉모위덕, 아욕찰이거지, 피역연.</li><li class="read"><strong>현토</strong>: 夫傲亦如是라. 不能明爲邪면 即貌爲德하여 我欲察而祛之어늘 彼亦然이라.</li><li class="trans"><strong>직역</strong>: 무릇 교만도 이와 같다. 드러내 놓고 사악한 짓을 할 수 없으면 곧 덕의 모습을 하며, 내가 살펴 없애려 해도 저 또한 그렇게 한다.</li><li class="trans"><strong>의역</strong>: 교만도 덕으로 위장해 살피는 눈을 피한다.</li><li class="gram"><strong>구문</strong><ul><li><code>亦如是</code>: "또한 이와 같다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>邪</td><td>사</td><td>간사하다</td></tr><tr><td>察</td><td>찰</td><td>살피다</td></tr><tr><td>祛</td><td>거</td><td>없애다</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>흐름: 악으로 안 되면 선으로(127~129) → 네 가지 가면(130~133) → 피하면 피한 것이 또 교만(134~136) → 파와 오징어(137~141) → 결론(142~143)</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>以…勝</td><td>~로써 이기다</td><td>127</td></tr><tr><td>即</td><td>곧</td><td>130</td></tr><tr><td>譬之</td><td>비유하면</td><td>137</td></tr><tr><td>亦如是</td><td>또한 이와 같다</td><td>142</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li><code>百剥百有</code>를 풀이해 보세요.</li><li>몰래 선을 행해도 안심할 수 없는 까닭은?</li></ol>
+<h2 id="s15">1.14 죽어서도 끝나지 않는 교만</h2>
+<div class="card"><h3>144~145</h3>
+<blockquote><strong>他欲雖大, 至死則止. 惟傲, 殮尙形於棺, 葬尙形於墓, 永世不已.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 타욕수대, 지사즉지. 유오, 렴상형어관, 장상형어묘, 영세불이.</li><li class="read"><strong>현토</strong>: 他欲雖大나 至死則止라. 惟傲는 殮尙形於棺하고 葬尙形於墓하여 永世不已라.</li><li class="trans"><strong>직역</strong>: 다른 욕심은 비록 커도 죽음에 이르면 그친다. 오직 교만은 염할 때에도 관에 드러나고, 장사 지내도 무덤에 드러나 영원토록 그치지 않는다.</li><li class="trans"><strong>의역</strong>: 호화로운 관과 무덤에까지 교만은 남는다.</li><li class="gram"><strong>구문</strong><ul><li><code>尙</code>: "오히려, 여전히".</li><li><code>形於A</code>: "A에 드러나다". <code>形</code>은 동사입니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>殮</td><td>렴</td><td>염하다</td></tr><tr><td>棺</td><td>관</td><td>널</td></tr><tr><td>墓</td><td>묘</td><td>무덤</td></tr><tr><td>已</td><td>이</td><td>그치다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>146~147</h3>
+<blockquote><strong>他欲受克, 漸次消瘁, 不復滋長. 或易其處, 或易其時, 數如泆湯, 去其薪火, 稍得平矣.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 타욕수극, 점차소췌, 불부자장. 혹역기처, 혹역기시, 삭여일탕, 거기신화, 초득평의.</li><li class="read"><strong>현토</strong>: 他欲受克이면 漸次消瘁하여 不復滋長이라. 或易其處하고 或易其時하면 數如泆湯에 去其薪火하여 稍得平矣라.</li><li class="trans"><strong>직역</strong>: 다른 욕심은 이김을 당하면 점차 사그라들어 다시 자라지 않는다. 혹 장소를 바꾸고 혹 때를 바꾸면, 끓어 넘치는 물에서 장작불을 빼는 것처럼 조금 가라앉는다.</li><li class="trans"><strong>의역</strong>: 다른 욕심은 환경만 바꿔도 불 뺀 끓는 물처럼 가라앉는다.</li><li class="gram"><strong>구문</strong><ul><li><code>受克</code>: 피동 "이김을 당하다".</li><li><code>不復</code>: "다시는 ~않다".</li><li>⚠ <code>數如泆湯</code>의 <code>數</code>는 뜻이 잘 통하지 않습니다. 글자 확인이 필요합니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>瘁</td><td>췌</td><td>시들다</td></tr><tr><td>滋</td><td>자</td><td>자라다</td></tr><tr><td>泆</td><td>일</td><td>넘치다</td></tr><tr><td>湯</td><td>탕</td><td>끓는 물</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>148~149</h3>
+<blockquote><strong>如色慾, 少則饜, 老則息. 如忿怒, 忍則去, 靜則却.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 여색욕, 소즉염, 로즉식. 여분노, 인즉거, 정즉각.</li><li class="read"><strong>현토</strong>: 如色慾은 少則饜하고 老則息이라. 如忿怒는 忍則去하고 靜則却이라.</li><li class="trans"><strong>직역</strong>: 가령 색욕은 젊어서는 물리기도 하고 늙으면 쉰다. 분노는 참으면 가고 고요하면 물러난다.</li><li class="trans"><strong>의역</strong>: 색욕은 나이가, 분노는 인내가 가라앉힌다.</li><li class="gram"><strong>구문</strong><ul><li><code>如</code>: "예컨대".</li><li><code>A則B</code>: "A하면 B". 네 번 되풀이됩니다.</li><li><code>少</code>는 "젊다"로 읽었습니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>饜</td><td>염</td><td>물리다</td></tr><tr><td>息</td><td>식</td><td>쉬다</td></tr><tr><td>却</td><td>각</td><td>물러나다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>150~151</h3>
+<blockquote><strong>惟傲一納於心, 時處附着焉. 或動或靜, 或言或黙, 或衆或獨, 必不可離, 且不可掩.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 유오일납어심, 시처부착언. 혹동혹정, 혹언혹묵, 혹중혹독, 필불가리, 차불가엄.</li><li class="read"><strong>현토</strong>: 惟傲一納於心이면 時處附着焉이라. 或動或靜하고 或言或黙하고 或衆或獨에 必不可離요 且不可掩이라.</li><li class="trans"><strong>직역</strong>: 오직 교만은 한번 마음에 받아들이면 때와 곳마다 거기에 달라붙는다. 움직이든 고요하든, 말하든 침묵하든, 여럿이든 혼자든, 결코 떼어 낼 수 없고 가릴 수도 없다.</li><li class="trans"><strong>의역</strong>: 교만은 언제 어디서나 붙어 다닌다.</li><li class="gram"><strong>구문</strong><ul><li><code>或A或B</code>: "A하거나 B하거나".</li><li><code>時處</code>: "때와 곳마다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>納</td><td>납</td><td>들이다</td></tr><tr><td>附着</td><td>부착</td><td>달라붙음</td></tr><tr><td>掩</td><td>엄</td><td>가리다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>152~153</h3>
+<blockquote><strong>身能老而傲不衰, 日以益甚. 我易境而傲如境, 我易業而傲如業.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 신능로이오불쇠, 일이익심. 아역경이오여경, 아역업이오여업.</li><li class="read"><strong>현토</strong>: 身能老而傲不衰하여 日以益甚이라. 我易境而傲如境하고 我易業而傲如業이라.</li><li class="trans"><strong>직역</strong>: 몸은 늙어도 교만은 쇠하지 않아 날로 더욱 심해진다. 내가 처지를 바꾸면 교만도 그 처지를 따르고, 내가 일을 바꾸면 교만도 그 일을 따른다.</li><li class="trans"><strong>의역</strong>: 몸은 늙어도 교만은 늙지 않고, 어디로 옮겨도 따라온다.</li><li class="gram"><strong>구문</strong><ul><li><code>日以益甚</code>: "날로 더욱 심해지다".</li><li><code>易</code>: 여기서는 "바꾸다"이므로 "역". "쉽다"는 "이".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>衰</td><td>쇠</td><td>쇠하다</td></tr><tr><td>境</td><td>경</td><td>처지</td></tr><tr><td>業</td><td>업</td><td>일</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>154~156</h3>
+<blockquote><strong>愈仆偃以勝之, 愈鼓力而復鬪. 我克之己力, 辨之己精, 彼亦已就滅絶. 滅絶之中, 復增猛烈.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 유부언이승지, 유고력이부투. 아극지기력, 변지기정, 피역이취멸절. 멸절지중, 부증맹렬.</li><li class="read"><strong>현토</strong>: 愈仆偃以勝之면 愈鼓力而復鬪라. 我克之己力하고 辨之己精하여 彼亦已就滅絶이라도 滅絶之中에 復增猛烈이라.</li><li class="trans"><strong>직역</strong>: 넘어뜨려 이길수록 더욱 힘을 내어 다시 싸운다. 내가 그것을 이기기를 이미 힘써 하고 분별하기를 이미 정밀히 하여 저것이 이미 없어질 지경에 이르러도, 없어지는 가운데서 다시 맹렬함을 더한다.</li><li class="trans"><strong>의역</strong>: 누를수록 더 세게 일어나고, 다 없앤 듯할 때 다시 타오른다.</li><li class="gram"><strong>구문</strong><ul><li><code>愈A愈B</code>: "A할수록 더욱 B".</li><li>⚠ <code>克之己力</code>, <code>辨之己精</code>의 <code>己</code>(자기)는 문맥상 <code>已</code>(이미)로 보입니다. 뒤의 <code>己芽</code>, <code>己成</code> 자리도 함께 확인해 보세요.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>仆</td><td>부</td><td>엎어지다</td></tr><tr><td>偃</td><td>언</td><td>눕히다</td></tr><tr><td>鼓</td><td>고</td><td>북돋우다</td></tr><tr><td>猛烈</td><td>맹렬</td><td>사납고 세참</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>157~158</h3>
+<blockquote><strong>譬猶蹴踘, 撲地滋重, 騰激滋高. 故傲之一念, 先發後勝.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 비유축국, 박지자중, 등격자고. 고오지일념, 선발후승.</li><li class="read"><strong>현토</strong>: 譬猶蹴踘이니 撲地滋重이면 騰激滋高라. 故傲之一念은 先發後勝이라.</li><li class="trans"><strong>직역</strong>: 비유하면 공차기의 공과 같으니, 땅에 세게 칠수록 더 높이 튀어 오른다. 그러므로 교만의 한 생각은 가장 먼저 일어나고 가장 나중에 이겨진다.</li><li class="trans"><strong>의역</strong>: 세게 내리칠수록 높이 튀는 공처럼, 교만은 먼저 생겨 끝까지 남는다.</li><li class="gram"><strong>구문</strong><ul><li><code>滋A滋B</code>: "더 A할수록 더 B".</li><li><code>蹴踘</code>: 가죽 공을 차는 옛 놀이, 또는 그 공.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>蹴踘</td><td>축국</td><td>공차기</td></tr><tr><td>撲</td><td>박</td><td>치다</td></tr><tr><td>騰</td><td>등</td><td>오르다</td></tr><tr><td>滋</td><td>자</td><td>더욱</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>159~160</h3>
+<blockquote><strong>德未至, 念已芽, 發之先也. 德已成, 害尙存, 勝在後也.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 덕미지, 념이아, 발지선야. 덕이성, 해상존, 승재후야.</li><li class="read"><strong>현토</strong>: 德未至에 念已芽하니 發之先也요 德已成이라도 害尙存하니 勝在後也라.</li><li class="trans"><strong>직역</strong>: 덕에 이르기 전에 생각이 이미 싹트니 이것이 먼저 일어남이요, 덕이 이미 이루어져도 해가 아직 남으니 이김이 뒤에 있음이다.</li><li class="trans"><strong>의역</strong>: 덕보다 먼저 싹트고, 덕을 이룬 뒤에도 남는다.</li><li class="gram"><strong>구문</strong><ul><li>158번의 <code>先發</code>과 <code>後勝</code>을 하나씩 풀이하는 대구입니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>芽</td><td>아</td><td>싹</td></tr><tr><td>尙</td><td>상</td><td>아직</td></tr><tr><td>害</td><td>해</td><td>해로움</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>161~163</h3>
+<blockquote><strong>譬如裏衣, 衣之最先, 去之最後. 裏衣不去, 終爲蔽體. 傲氣不去, 終爲蔽人.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 비여리의, 의지최선, 거지최후. 리의불거, 종위폐체. 오기불거, 종위폐인.</li><li class="read"><strong>현토</strong>: 譬如裏衣니 衣之最先하고 去之最後라. 裏衣不去면 終爲蔽體요 傲氣不去면 終爲蔽人이라.</li><li class="trans"><strong>직역</strong>: 비유하면 속옷과 같아, 가장 먼저 입고 가장 나중에 벗는다. 속옷을 벗지 않으면 끝내 몸을 가리고, 교만한 기운을 없애지 않으면 끝내 사람을 가린다.</li><li class="trans"><strong>의역</strong>: 교만은 속옷처럼 가장 먼저 입고 가장 늦게 벗는다.</li><li class="gram"><strong>구문</strong><ul><li><code>衣之</code>: <code>衣</code>가 동사(입다)입니다. <code>裏衣</code>의 <code>衣</code>는 명사입니다.</li><li><code>終爲A</code>: "끝내 A하게 되다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>裏</td><td>리</td><td>속</td></tr><tr><td>最</td><td>최</td><td>가장</td></tr><tr><td>蔽</td><td>폐</td><td>가리다</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>흐름: 죽어서도 남는다(144~145) → 다른 욕은 가라앉는다(146~149) → 교만은 늘 따라붙고 누를수록 일어난다(150~156) → 공과 속옷의 비유(157~163)</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>尙</td><td>여전히, 아직</td><td>145</td></tr><tr><td>或…或…</td><td>~하거나 ~하거나</td><td>151</td></tr><tr><td>愈…愈…</td><td>~할수록 더욱</td><td>154</td></tr><tr><td>滋…滋…</td><td>더 ~할수록 더 ~</td><td>157</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li><code>衣之最先, 去之最後</code>를 풀이해 보세요.</li><li>교만을 비유한 두 가지 사물은?</li></ol>
+<details id="answers"><summary>정답 보기</summary>
+<p><strong>편머리와 伏傲小序 (최창의 서문)</strong></p>
+<ol><li>감탄을 강조하려고 서술어 <code>大哉</code>를 앞세웠기 때문. "크도다, 겸손이여!"</li><li>불(火), 그리고 끊기지 않은 뿌리.</li></ol>
+<p><strong>吳歷의 시</strong></p>
+<ol><li>雄↔俯, 心↔目, 誇↔視, 有↔無, 物↔人.</li><li>馴, 人, 塵, 眞.</li></ol>
+<p><strong>1.1 교만의 뜻과 네 갈래</strong></p>
+<ol><li>"교만이란 분수에 넘치는 영예를 바라는 것이다."</li><li>첫째는 천주께 돌리지 않고, 둘째는 천주에게서 온 줄 알되 자기 공로 때문이라 한다.</li></ol>
+<p><strong>1.2 교만은 모든 죄의 왕</strong></p>
+<ol><li>"어찌". "덕이 어찌 쌓이겠는가?"</li><li>모든 덕의 뿌리인 겸손을 거스른다.</li></ol>
+<p><strong>1.3 교만과 덕은 함께 살 수 없다</strong></p>
+<ol><li>"덕과 교만만 한 것이 없다."</li><li>곁의 풀을 말려 죽이는 정향나무.</li></ol>
+<p><strong>1.4 다 이룰 때 무너뜨린다</strong></p>
+<ol><li>덕이 이루어질 때.</li><li>"다행히 온전함을 얻었다."</li></ol>
+<p><strong>1.5 천주가 교만을 미워하는 까닭</strong></p>
+<ol><li>"오"(미워하다).</li><li>천주.</li></ol>
+<p><strong>1.6 높이 오를수록 크게 떨어진다</strong></p>
+<ol><li>그 추락을 더 무겁게 하려고.</li><li>"너는 계단을 차츰 밟아 오른다."</li></ol>
+<p><strong>1.7 교만한 왕의 이야기</strong></p>
+<ol><li>천주가 높은 자를 내치고 겸손한 이를 올리신다는 말.</li><li>"눈으로 보고 몸으로 겪었는데 어찌 감히 의심하겠습니까?"</li></ol>
+<p><strong>1.8 교만은 마음의 눈을 가린다</strong></p>
+<ol><li>"비록 작아도 스스로 기뻐한다."</li><li>겸손하다는 칭찬을 듣고 싶어서.</li></ol>
+<p><strong>1.9 높은 값만 부르는 장사꾼</strong></p>
+<ol><li>값(<code>値</code>).</li><li>값을 터무니없이 부르는 장사꾼.</li></ol>
+<p><strong>克傲難 · 1.10 교만은 알아채기 어렵다</strong></p>
+<ol><li>"교만이 깊을수록 스스로 더욱 겸손하다고 본다."</li><li>숨기지 않고 영예로 여기며 드러내기 때문.</li></ol>
+<p><strong>1.11 교만은 선행 속에서 생긴다</strong></p>
+<ol><li>나무에서 생겨 나무를 해치는 좀벌레(蠹).</li><li>"비록 덕의 형체는 남아도 덕의 본성은 모두 없어진다."</li></ol>
+<p><strong>1.12 사방에서 오는 적</strong></p>
+<ol><li>"심지어 겸손을 끼고도 온다."</li><li>은미한 영혼을 치며, 한쪽이 아니라 사방에서 오기 때문.</li></ol>
+<p><strong>1.13 얼굴을 바꾸는 교만</strong></p>
+<ol><li>"백 번 벗기면 백 번 있다."</li><li>몰래 하여 교만을 피했다는 그 점이 다시 교만거리가 되기 때문.</li></ol>
+<p><strong>1.14 죽어서도 끝나지 않는 교만</strong></p>
+<ol><li>"가장 먼저 입고 가장 나중에 벗는다."</li><li>공(蹴踘)과 속옷(裏衣).</li></ol>
+</details>
+</main>
+<script>
+document.querySelectorAll('[data-hide]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var off=document.body.classList.toggle('no-'+b.dataset.hide);
+    b.setAttribute('aria-pressed',String(off));
+    document.querySelectorAll('.card.open').forEach(function(c){c.classList.remove('open')});
+  });
+});
+var scale=1;
+document.querySelectorAll('[data-size]').forEach(function(b){
+  b.addEventListener('click',function(){
+    scale=Math.min(1.6,Math.max(0.8,scale+Number(b.dataset.size)));
+    document.documentElement.style.setProperty('--scale',scale);
+  });
+});
+document.querySelectorAll('.card blockquote').forEach(function(q){
+  q.addEventListener('click',function(){q.parentElement.classList.toggle('open')});
+});
+</script>
+</body>
+</html>
