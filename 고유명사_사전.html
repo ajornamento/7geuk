@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>《七克》 고유명사 사전</title>
+<style>
+:root{--bg:#faf8f3;--card:#fff;--ink:#222;--sub:#6b6458;--line:#e4ddcf;--accent:#8a3b2e;--soft:#f3eee2;--scale:1}
+@media (prefers-color-scheme:dark){:root{--bg:#171614;--card:#201e1b;--ink:#e8e4da;--sub:#a49d8f;--line:#37332c;--accent:#e0937f;--soft:#2a2722}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard","Malgun Gothic","Apple SD Gothic Neo",sans-serif;line-height:1.75;font-size:calc(16px * var(--scale))}
+nav{position:fixed;inset:0 auto 0 0;width:270px;overflow:auto;padding:20px 16px;border-right:1px solid var(--line);background:var(--card);font-size:14px}
+nav a{display:block;color:var(--ink);text-decoration:none;padding:4px 8px;border-radius:6px}
+nav a:hover{background:var(--soft)}
+nav .other{color:var(--accent);margin-bottom:10px;font-weight:600}
+main{margin-left:270px;padding:76px 24px 80px;max-width:calc(270px + 820px)}
+.bar{position:fixed;top:0;left:270px;right:0;display:flex;flex-wrap:wrap;gap:8px;padding:10px 24px;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+button{font:inherit;font-size:14px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);cursor:pointer}
+button[aria-pressed="true"]{background:var(--accent);color:var(--card);border-color:var(--accent)}
+h1{color:var(--accent);margin:0 0 12px}
+h2{margin:48px 0 16px;padding-bottom:8px;border-bottom:2px solid var(--accent);scroll-margin-top:70px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:18px 0}
+.card h3{margin:0;font-size:13px;color:var(--sub);font-weight:600}
+blockquote{margin:8px 0 12px;padding:6px 0 6px 16px;border-left:4px solid var(--accent);font-family:"Batang","Noto Serif CJK KR","Source Han Serif",serif;font-size:1.5em;line-height:1.9;word-break:keep-all;overflow-wrap:anywhere}
+.card blockquote strong{font-weight:500}
+ul{padding-left:20px;margin:6px 0}
+li.trans,li.read{list-style:none;margin-left:-20px}
+code{background:var(--soft);padding:1px 5px;border-radius:4px;font-family:"Batang","Noto Serif CJK KR",serif;font-size:1.05em}
+pre{background:var(--soft);padding:14px;border-radius:8px;overflow:auto}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;margin:10px 0;min-width:60%}
+th,td{border:1px solid var(--line);padding:4px 12px;text-align:left;word-break:keep-all}
+th{background:var(--soft)}
+a{color:var(--accent)}
+hr{display:none}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 20px;margin-top:40px}
+summary{cursor:pointer;font-weight:700}
+body.no-read li.read,body.no-trans li.trans,body.no-gram .gram,body.no-voca table.voca{display:none}
+.card.open li.read,.card.open li.trans{display:list-item!important}
+.card.open .gram{display:list-item!important}
+.card.open table.voca{display:table!important}
+.hint{display:none;font-size:13px;color:var(--sub)}
+body[class*="no-"] .hint{display:block}
+@media (max-width:860px){nav{position:static;width:auto;max-height:230px;border-right:0;border-bottom:1px solid var(--line)}main{margin-left:0;padding:16px 14px 60px}.bar{position:sticky;left:0;margin:0 -14px;padding:8px 14px}}
+@media print{nav,.bar,.hint{display:none!important}main{margin:0;padding:0;max-width:none}.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<nav><a class="other" href="index.html">← 처음으로</a><a class="other" href="伏傲_강독.html">→ 伏傲 강독</a><a class="other" href="自序_강독.html">→ 自序 강독</a><a href="#s0">성경의 인물과 성인</a><a href="#s1">그 밖의 서양 인물</a><a href="#s2">저자와 글쓴이</a><a href="#s3">지명과 단체</a><a href="#s4">종교 용어</a></nav>
+<div class="bar"><button type="button" data-size="-0.1">가−</button><button type="button" data-size="0.1">가+</button></div>
+<main>
+<h1>《七克》 고유명사 사전</h1>
+
+<ul><li>대상: 지금까지 받은 기준본 《自序》와 《伏傲》(1.42까지)의 인명·지명·종교 용어입니다.</li><li>Claude가 일반 지식으로 작성했으며 <strong>전문가 감수와 사료 대조를 거치지 않았습니다.</strong></li><li>확실성: <strong>확실</strong> = 음과 내용이 잘 맞음 / <strong>추정</strong> = 가능성이 높지만 확인 필요 / <strong>미확정</strong> = 정하지 못함.</li><li>나오는 곳의 번호는 《伏傲》 기준본의 단락 번호입니다.</li></ul>
+<h2 id="s0">성경의 인물과 성인</h2>
+<div class="scroll"><table><thead><tr><th>원문 표기</th><th>독음</th><th>우리말 이름</th><th>설명</th><th>나오는 곳</th><th>확실성</th></tr></thead><tbody><tr><td>耶蘇</td><td>야소</td><td>예수</td><td>본문은 "천주가 내려와 태어나신 때의 이름"이라고 풀이합니다.</td><td>1.23</td><td>확실</td></tr><tr><td>若白</td><td>약백</td><td>욥</td><td>구약 《욥기》의 인물. <code>若</code>을 "만약"으로 읽지 않도록 주의합니다.</td><td>1.29</td><td>확실</td></tr><tr><td>聖葆</td><td>성보</td><td>바오로 사도</td><td>인용구가 고린토 1서 4장 4절과 통합니다.</td><td>1.29</td><td>확실</td></tr><tr><td>厄勒臥略 · 厄勒卧略</td><td>액륵와략</td><td>그레고리오</td><td>대 그레고리오 교황(약 540~604). 교만을 죄의 왕이라 했습니다.</td><td>1.2</td><td>확실</td></tr><tr><td>契理瑣</td><td>계리쇄</td><td>요한 크리소스토모</td><td>콘스탄티노폴리스의 주교(약 347~407).</td><td>1.3, 1.34</td><td>추정</td></tr><tr><td>若漢</td><td>약한</td><td>요한</td><td>어느 요한인지는 본문만으로 알기 어렵습니다. 요한 클리마코일 가능성이 있습니다.</td><td>1.4</td><td>미확정</td></tr><tr><td>百爾納</td><td>백이납</td><td>베르나르도</td><td>클레르보의 수도원장(1090~1153).</td><td>1.6, 1.24, 1.25, 1.28</td><td>확실</td></tr><tr><td>亞吾斯丁</td><td>아오사정</td><td>아우구스티노</td><td>히포의 주교(354~430).</td><td>1.11</td><td>확실</td></tr><tr><td>博納文</td><td>박납문</td><td>보나벤투라</td><td>프란치스코회 신학자(1221~1274).</td><td>1.22</td><td>확실</td></tr><tr><td>亞塞揑</td><td>아색날</td><td>미상</td><td>기준본 괄호 주는 "안셀모"입니다. 안셀모라면 끝소리(-모)에 해당하는 글자가 없어, 사막 교부 아르세니오일 가능성도 있습니다.</td><td>1.35</td><td>미확정</td></tr><tr><td>罷西略</td><td>파서략</td><td>바실리오</td><td>카이사리아의 주교(약 330~379).</td><td>1.39</td><td>확실</td></tr><tr><td>係辣戀</td><td>계랄련</td><td>힐라리온</td><td>팔레스티나의 은수자(약 291~371).</td><td>1.40</td><td>추정</td></tr><tr><td>泥哥老</td><td>니가로</td><td>니콜라오</td><td>미라의 주교(4세기). 몰래 지참금을 준 일화가 유명합니다.</td><td>1.41</td><td>확실</td></tr><tr><td>每塞</td><td>매새</td><td>모세</td><td>이름난 것을 피한 사막 교부 모세로 보입니다. 1.42는 본문이 아직 완전하지 않습니다.</td><td>1.42</td><td>추정</td></tr></tbody></table></div>
+<h2 id="s1">그 밖의 서양 인물</h2>
+<div class="scroll"><table><thead><tr><th>원문 표기</th><th>독음</th><th>우리말 이름</th><th>설명</th><th>나오는 곳</th><th>확실성</th></tr></thead><tbody><tr><td>亞利思多</td><td>아리사다</td><td>아리스토텔레스</td><td>마테오 리치 계열 문헌의 <code>亞利斯多</code>와 가까운 표기입니다. 일화의 출처는 확인하지 못했습니다.</td><td>1.31</td><td>추정</td></tr><tr><td>默搦加</td><td>묵닉가</td><td>메네크라테스</td><td>자신을 제우스라 부른 시라쿠사의 의사. 필리포스 왕이 잔치에서 향만 올린 일화가 고대 문헌에 전합니다. <strong>기준본 괄호 주의 "모니카"와는 다른 사람으로 보입니다.</strong></td><td>1.32</td><td>확실</td></tr><tr><td>費理薄</td><td>비리박</td><td>필리포스</td><td>마케도니아의 필리포스 2세(재위 기원전 359~336).</td><td>1.32</td><td>확실</td></tr></tbody></table></div>
+<h2 id="s2">저자와 글쓴이</h2>
+<div class="scroll"><table><thead><tr><th>원문 표기</th><th>독음</th><th>우리말 이름</th><th>설명</th><th>나오는 곳</th><th>확실성</th></tr></thead><tbody><tr><td>龐迪我 · 迪我 · 龐子</td><td>방적아 · 적아 · 방자</td><td>판토하 (Diego de Pantoja)</td><td>《七克》의 저자, 스페인 출신 예수회 선교사(1571~1618). <code>龐子</code>는 "방 선생"이라는 높임말입니다.</td><td>自序, 伏傲小序</td><td>확실</td></tr><tr><td>崔淐</td><td>최창</td><td>최창</td><td>伏傲小序를 쓴 사람. <code>江東</code>은 그의 고향을 가리킵니다. 생애는 확인하지 못했습니다.</td><td>伏傲小序</td><td>확실</td></tr><tr><td>吳歷 (漁山)</td><td>오력 (어산)</td><td>오력</td><td>청대의 화가이며 뒤에 예수회 사제가 된 사람(1632~1718). <code>漁山</code>은 호입니다.</td><td>伏傲의 시</td><td>확실</td></tr></tbody></table></div>
+<h2 id="s3">지명과 단체</h2>
+<div class="scroll"><table><thead><tr><th>원문 표기</th><th>독음</th><th>뜻</th><th>설명</th><th>나오는 곳</th><th>확실성</th></tr></thead><tbody><tr><td>中華</td><td>중화</td><td>중국</td><td>판토하가 3년 항해 끝에 도착한 곳.</td><td>自序</td><td>확실</td></tr><tr><td>江東</td><td>강동</td><td>장강 하류의 남쪽 지역</td><td>최창이 자기 앞에 붙인 지명.</td><td>伏傲小序</td><td>확실</td></tr><tr><td>西</td><td>서</td><td>서양</td><td><code>西有國王</code>, <code>西之名士</code>처럼 씁니다.</td><td>1.7, 1.31</td><td>확실</td></tr><tr><td>耶穌會</td><td>야소회</td><td>예수회</td><td>저자가 속한 수도회.</td><td>自序</td><td>확실</td></tr></tbody></table></div>
+<h2 id="s4">종교 용어</h2>
+<div class="scroll"><table><thead><tr><th>원문 표기</th><th>독음</th><th>뜻</th><th>설명</th><th>나오는 곳</th><th>확실성</th></tr></thead><tbody><tr><td>天主 · 上主</td><td>천주 · 상주</td><td>하느님</td><td>선교사들이 쓴 신의 호칭.</td><td>自序, 伏傲 곳곳</td><td>확실</td></tr><tr><td>天神</td><td>천신</td><td>천사</td><td>중국 고전의 "하늘의 신"과 뜻이 다릅니다.</td><td>自序, 1.7, 1.18, 1.31</td><td>확실</td></tr><tr><td>魔 · 鬼魔</td><td>마 · 귀마</td><td>마귀</td><td>사람을 유혹하는 악한 영.</td><td>自序, 1.13, 1.18, 1.22</td><td>확실</td></tr><tr><td>聖經 · 天主聖經</td><td>성경 · 천주성경</td><td>성경</td><td>유교의 "성인의 경전"이 아니라 그리스도교 성경입니다.</td><td>1.1, 1.23, 1.29, 1.34, 1.40</td><td>확실</td></tr><tr><td>天主堂</td><td>천주당</td><td>성전</td><td>1.23의 비유에서는 예루살렘 성전입니다.</td><td>1.23</td><td>확실</td></tr><tr><td>天堂</td><td>천당</td><td>천국</td><td></td><td>自序, 1.21</td><td>확실</td></tr><tr><td>地獄</td><td>지옥</td><td>지옥</td><td></td><td>自序, 1.18, 1.34</td><td>확실</td></tr></tbody></table></div>
+</main>
+<script>
+document.querySelectorAll('[data-hide]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var off=document.body.classList.toggle('no-'+b.dataset.hide);
+    b.setAttribute('aria-pressed',String(off));
+    document.querySelectorAll('.card.open').forEach(function(c){c.classList.remove('open')});
+  });
+});
+var scale=1;
+document.querySelectorAll('[data-size]').forEach(function(b){
+  b.addEventListener('click',function(){
+    scale=Math.min(1.6,Math.max(0.8,scale+Number(b.dataset.size)));
+    document.documentElement.style.setProperty('--scale',scale);
+  });
+});
+document.querySelectorAll('.card blockquote').forEach(function(q){
+  q.addEventListener('click',function(){q.parentElement.classList.toggle('open')});
+});
+</script>
+</body>
+</html>
