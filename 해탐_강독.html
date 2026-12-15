@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>《七克》 卷三 解貪 강독</title>
+<style>
+:root{--bg:#faf8f3;--card:#fff;--ink:#222;--sub:#6b6458;--line:#e4ddcf;--accent:#8a3b2e;--soft:#f3eee2;--scale:1}
+@media (prefers-color-scheme:dark){:root{--bg:#171614;--card:#201e1b;--ink:#e8e4da;--sub:#a49d8f;--line:#37332c;--accent:#e0937f;--soft:#2a2722}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard","Malgun Gothic","Apple SD Gothic Neo",sans-serif;line-height:1.75;font-size:calc(16px * var(--scale))}
+nav{position:fixed;inset:0 auto 0 0;width:270px;overflow:auto;padding:20px 16px;border-right:1px solid var(--line);background:var(--card);font-size:14px}
+nav a{display:block;color:var(--ink);text-decoration:none;padding:4px 8px;border-radius:6px}
+nav a:hover{background:var(--soft)}
+nav .other{color:var(--accent);margin-bottom:10px;font-weight:600}
+main{margin-left:270px;padding:76px 24px 80px;max-width:calc(270px + 820px)}
+.bar{position:fixed;top:0;left:270px;right:0;display:flex;flex-wrap:wrap;gap:8px;padding:10px 24px;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+button{font:inherit;font-size:14px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);cursor:pointer}
+button[aria-pressed="true"]{background:var(--accent);color:var(--card);border-color:var(--accent)}
+h1{color:var(--accent);margin:0 0 12px}
+h2{margin:48px 0 16px;padding-bottom:8px;border-bottom:2px solid var(--accent);scroll-margin-top:70px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:18px 0}
+.card h3{margin:0;font-size:13px;color:var(--sub);font-weight:600}
+blockquote{margin:8px 0 12px;padding:6px 0 6px 16px;border-left:4px solid var(--accent);font-family:"Batang","Noto Serif CJK KR","Source Han Serif",serif;font-size:1.5em;line-height:1.9;word-break:keep-all;overflow-wrap:anywhere}
+.card blockquote strong{font-weight:500}
+ul{padding-left:20px;margin:6px 0}
+li.trans,li.read{list-style:none;margin-left:-20px}
+code{background:var(--soft);padding:1px 5px;border-radius:4px;font-family:"Batang","Noto Serif CJK KR",serif;font-size:1.05em}
+pre{background:var(--soft);padding:14px;border-radius:8px;overflow:auto}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;margin:10px 0;min-width:60%}
+th,td{border:1px solid var(--line);padding:4px 12px;text-align:left;word-break:keep-all}
+th{background:var(--soft)}
+a{color:var(--accent)}
+hr{display:none}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 20px;margin-top:40px}
+summary{cursor:pointer;font-weight:700}
+body.no-read li.read,body.no-trans li.trans,body.no-gram .gram,body.no-voca table.voca{display:none}
+.card.open li.read,.card.open li.trans{display:list-item!important}
+.card.open .gram{display:list-item!important}
+.card.open table.voca{display:table!important}
+.hint{display:none;font-size:13px;color:var(--sub)}
+body[class*="no-"] .hint{display:block}
+@media (max-width:860px){nav{position:static;width:auto;max-height:230px;border-right:0;border-bottom:1px solid var(--line)}main{margin-left:0;padding:16px 14px 60px}.bar{position:sticky;left:0;margin:0 -14px;padding:8px 14px}}
+@media print{nav,.bar,.hint{display:none!important}main{margin:0;padding:0;max-width:none}.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<nav><a class="other" href="index.html">← 처음으로</a><a class="other" href="伏傲_강독.html">→ 伏傲 강독</a><a class="other" href="自序_강독.html">→ 自序 강독</a><a class="other" href="평투_강독.html">→ 평투 강독</a><a class="other" href="고유명사_사전.html">→ 고유명사 사전</a><a href="#s0">편머리와 解貪小序 (최창의 서문)</a><a href="#s1">吳歷의 시</a><a href="#s2">3.1 탐욕은 모든 악의 뿌리</a><a href="#s3">3.2 인색은 지옥으로 가는 수레</a><a href="#s4">3.3~3.5 재물은 사람을 약하게 하고 은혜를 잊게 한다</a><a href="#s5">3.6 부자에게는 참된 벗이 없다</a><a href="#s6">3.7 재물은 가시나무와 같다 (1)</a><a href="#s7">3.7 재물은 가시나무와 같다 (2)</a><a href="#s8">3.8~3.9 부는 덕을 해치고 참복이 되지 못한다</a><a href="#s9">3.10~3.11 금의 값과 부의 좁은 길</a><a href="#s10">3.12~3.13 재물은 거짓 벗이자 흐르는 물</a><a href="#s11">3.14 참으로 돌볼 것은 영혼이다</a><a href="#s12">3.15~3.16 부는 꿈이고 짐이다</a><a href="#s13">3.17~3.18 모자람은 재물이 아니라 탐욕에서 온다</a><a href="#answers">정답</a></nav>
+<div class="bar"><button type="button" data-hide="read" aria-pressed="false">독음·현토 숨기기</button><button type="button" data-hide="trans" aria-pressed="false">번역 숨기기</button><button type="button" data-hide="gram" aria-pressed="false">구문 숨기기</button><button type="button" data-hide="voca" aria-pressed="false">어휘 숨기기</button><button type="button" data-size="-0.1">가−</button><button type="button" data-size="0.1">가+</button></div>
+<main>
+<h1>《七克》 卷三 解貪 강독</h1>
+<p class="hint">숨긴 항목은 원문을 누르면 그 문장만 다시 보입니다.</p>
+<ul><li>원문: <a href="document/해탐.txt">기준본</a></li><li>독음·현토·번역·풀이는 Claude가 작성했으며 <strong>전문가 감수를 받지 않았습니다.</strong></li><li>⚠ 표시는 글자나 해석을 확인해야 하는 곳입니다.</li><li>뜻이 이어지는 짧은 문장은 묶었습니다. 번호는 문장 순서입니다.</li><li>기준본에는 소제목이 없고 3.1부터 번호만 있습니다. 번호 단위로 구역을 나누었습니다.</li><li>小序는 崔淐, 시는 吳歷의 글이며 판토하의 본문은 3.1부터입니다.</li><li>인명·지명은 <a href="고유명사_사전.html">고유명사 사전</a>을 보세요.</li></ul>
+<h2 id="s0">편머리와 解貪小序 (최창의 서문)</h2>
+<div class="card"><h3>1</h3>
+<blockquote><strong>貪如握固, 以惠解之, 作解貪.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 탐여악고, 이혜해지, 작해탐.</li><li class="read"><strong>현토</strong>: 貪如握固하니 以惠解之라 作解貪이라.</li><li class="trans"><strong>직역</strong>: 탐욕은 주먹을 쥐고 놓지 않는 것과 같으니 은혜(베풂)로 그것을 푼다. 〈해탐〉을 짓는다.</li><li class="trans"><strong>의역</strong>: 움켜쥔 주먹 같은 탐욕을 베풂으로 풀기 위해 이 편을 쓴다.</li><li class="gram"><strong>구문</strong><ul><li><code>A如B, 以C解之</code>: 《伏傲》의 <code>傲如獅猛, 以謙伏之</code>, 《平妬》의 <code>妬如濤起, 以恕平之</code>와 같은 틀입니다. 이 틀이 일곱 편의 편머리에 반복됩니다.</li><li><code>握固</code>: "주먹을 단단히 쥐다". 인색함과 탐욕의 모양입니다.</li><li><code>惠</code>: "은혜, 베풂". 탐욕의 대응 덕입니다(《平妬》의 <code>恕</code>, 《伏傲》의 <code>謙</code>).</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>貪</td><td>탐</td><td>탐내다</td></tr><tr><td>握</td><td>악</td><td>쥐다</td></tr><tr><td>固</td><td>고</td><td>굳다</td></tr><tr><td>惠</td><td>혜</td><td>은혜, 베풂</td></tr><tr><td>解</td><td>해</td><td>풀다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>2</h3>
+<blockquote><strong>解貪小序</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 해탐소서.</li><li class="read"><strong>현토</strong>: 解貪小序라.</li><li class="trans"><strong>직역</strong>: 〈해탐〉의 작은 서문.</li><li class="trans"><strong>의역</strong>: 이 편의 작은 서문이다.</li><li class="gram"><strong>구문</strong><ul><li><code>小序</code>: 책이나 편의 앞에 붙이는 짧은 서문. 《伏傲》·《平妬》에도 같은 이름이 있습니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>小</td><td>소</td><td>작다</td></tr><tr><td>序</td><td>서</td><td>서문</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>3~6</h3>
+<blockquote><strong>人有白晝攫金於市者, 詢之曰: “吾但見金, 不見人耳.” 人有囊寶, 而行乞於途者, 譏之曰: “內囊難捨, 外囊乞易耳.” 吁可笑哉! 此貪吝兩家圖畵也.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 인유백주확금어시자, 순지왈: "오단견금, 불견인이." 인유낭보, 이행걸어도자, 기지왈: "내낭난사, 외낭걸이이." 우가소재! 차탐린양가도화야.</li><li class="read"><strong>현토</strong>: 人有白晝攫金於市者러니 詢之曰 吾但見金이요 不見人耳라 하니라. 人有囊寶而行乞於途者를 譏之曰 內囊難捨요 外囊乞易耳라 하니라. 吁可笑哉라. 此貪吝兩家圖畵也라.</li><li class="trans"><strong>직역</strong>: 어떤 사람이 대낮에 시장에서 돈을 움켜 간 일이 있었는데, 그에게 물으니 "나는 다만 돈만 보았고 사람은 보지 못했다"고 하였다. 어떤 사람이 보물을 주머니에 넣어 두고 길에서 구걸하고 다니자 비웃으며 말하였다. "안 주머니는 버리기 어렵고 밖 주머니는 구걸하기 쉬울 뿐이다." 아, 우습구나. 이것이 탐욕과 인색 두 집안의 그림이다.</li><li class="trans"><strong>의역</strong>: 대낮에 돈을 낚아챈 탐욕과, 보물을 쥐고 구걸하는 인색 두 모습을 비웃는다.</li><li class="gram"><strong>구문</strong><ul><li><code>A者, 詢之曰</code>: <code>者</code> 앞은 사람, "…한 자에게 물으니".</li><li><code>吾但見金, 不見人耳</code>: "나는 돈만 보았고 사람은 보지 못했다". 눈앞의 돈 때문에 사람이 안 보이는 탐욕.</li><li><code>內囊難捨, 外囊乞易</code>: ⚠ <code>外囊</code>을 "남에게 구걸할 바깥 주머니"로 읽었습니다. 풀이가 문맥에 기댄 것입니다.</li><li><code>貪吝兩家</code>: "탐욕과 인색 두 부류". 앞은 탐(貪), 뒤는 인(吝)의 그림입니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>攫</td><td>확</td><td>움켜쥐다</td></tr><tr><td>詢</td><td>순</td><td>묻다</td></tr><tr><td>囊</td><td>낭</td><td>주머니</td></tr><tr><td>譏</td><td>기</td><td>비웃다</td></tr><tr><td>吁</td><td>우</td><td>아(탄식)</td></tr><tr><td>圖畵</td><td>도화</td><td>그림</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>7~12</h3>
+<blockquote><strong>有解之者曰: “能者輻輳, 不能者瓦解, 智弗若也.” 又有解之者曰: “人不婚宦, 情欲失半. 人不衣食, 君臣道絶.” 由前是, 貪者吝者, 爲計得, 不貪不吝, 爲能失也. 由後是, 又不歸罪於貪吝之人, 而歸罪於婚宦衣食, 人生所不獲免也. 豈非煬貪吝之沸, 益樹貪吝之幟哉?</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 유해지자왈: "능자폭주, 불능자와해, 지불약야." 우유해지자왈: "인불혼환, 정욕실반. 인불의식, 군신도절." 유전시, 탐자린자, 위계득, 불탐불린, 위능실야. 유후시, 우불귀죄어탐린지인, 이귀죄어혼환의식, 인생소불획면야. 기비양탐린지비, 익수탐린지치재?</li><li class="read"><strong>현토</strong>: 有解之者曰 能者輻輳하고 不能者瓦解하니 智弗若也라 하니라. 又有解之者曰 人不婚宦이면 情欲失半이요 人不衣食이면 君臣道絶이라 하니라. 由前是면 貪者吝者는 爲計得이요 不貪不吝은 爲能失也라. 由後是면 又不歸罪於貪吝之人하고 而歸罪於婚宦衣食하니 人生所不獲免也라. 豈非煬貪吝之沸하고 益樹貪吝之幟哉아?</li><li class="trans"><strong>직역</strong>: 이를 풀이하는 이가 말하였다. "유능한 이에게는 바퀴살처럼 (사람이) 모이고 무능한 이는 기와처럼 흩어지니 지혜가 이만 못하다." 또 풀이하는 이가 말하였다. "사람이 혼인하지도 벼슬하지도 않으면 정욕의 절반을 잃고, 사람이 입지도 먹지도 않으면 군신의 도가 끊어진다." 앞의 말로 보면 탐내고 인색한 이는 셈을 잘 얻은 것이 되고 탐내지도 인색하지도 않은 이는 잃을 줄 아는 것이 된다. 뒤의 말로 보면 탐내고 인색한 사람에게 죄를 돌리지 않고 혼인·벼슬·입고 먹는 일에 죄를 돌리니 이것은 사람이 살면서 면할 수 없는 것이다. 이것이 탐욕과 인색의 끓는 물을 부채질하고 탐욕과 인색의 깃발을 더 높이 세우는 일이 아니겠는가?</li><li class="trans"><strong>의역</strong>: 탐욕을 변호하는 두 주장을 소개하고, 그것이 탐욕을 부추길 뿐이라고 반박한다.</li><li class="gram"><strong>구문</strong><ul><li><code>有解之者曰</code>: ⚠ <code>解之者</code>를 "풀이하는 이(탐욕을 두둔하여 풀이하는 이)"로 읽었습니다. 편명 <code>解貪</code>의 <code>解</code>("풀다")와 같은 글자를 반대 뜻으로 쓴 말놀이로 보입니다.</li><li><code>能者輻輳, 不能者瓦解</code>: "유능한 이에게는 바퀴살이 바퀴통에 모이듯 모이고, 무능한 이는 기와가 깨지듯 흩어진다". 재물을 모으는 일을 유능함으로 두둔하는 말입니다.</li><li><code>由前是… / 由後是…</code>: "앞 말로 보면 …이고 뒤 말로 보면 …이다".</li><li><code>豈非A, 益B哉</code>: "A하고 B하게 하는 것이 아니겠는가". 반문.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>輻</td><td>폭</td><td>바퀴살</td></tr><tr><td>輳</td><td>주</td><td>모이다</td></tr><tr><td>瓦</td><td>와</td><td>기와</td></tr><tr><td>宦</td><td>환</td><td>벼슬</td></tr><tr><td>煬</td><td>양</td><td>불 쬐다, 부채질하다</td></tr><tr><td>幟</td><td>치</td><td>깃발</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>13~17</h3>
+<blockquote><strong>龐子曰: “有一世之富貴, 有萬世之富貴, 有一世之貧賤, 有萬世之貧賤. 受一世之貧賤者, 享萬世之富貴矣. 貪一世之富貴者, 受萬世之貧賤矣.” 富哉云乎! 余無以加矣.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 방자왈: "유일세지부귀, 유만세지부귀, 유일세지빈천, 유만세지빈천. 수일세지빈천자, 향만세지부귀의. 탐일세지부귀자, 수만세지빈천의." 부재운호! 여무이가의.</li><li class="read"><strong>현토</strong>: 龐子曰 有一世之富貴하고 有萬世之富貴하며 有一世之貧賤하고 有萬世之貧賤이라. 受一世之貧賤者는 享萬世之富貴矣요 貪一世之富貴者는 受萬世之貧賤矣라 하니라. 富哉라 云乎여. 余無以加矣라.</li><li class="trans"><strong>직역</strong>: 방자(판토하)가 말하였다. "한 세상의 부귀가 있고 만 세상의 부귀가 있으며, 한 세상의 빈천이 있고 만 세상의 빈천이 있다. 한 세상의 빈천을 받는 이는 만 세상의 부귀를 누리고, 한 세상의 부귀를 탐하는 이는 만 세상의 빈천을 받는다." 풍성하구나, 이 말은. 내가 더할 것이 없다.</li><li class="trans"><strong>의역</strong>: 이승의 가난을 받으면 영원한 부유를 누리고, 이승의 부를 탐하면 영원한 가난을 받는다.</li><li class="gram"><strong>구문</strong><ul><li><code>龐子</code>: 판토하(龐迪我)를 높여 부르는 말. 《自序》에서 본 호칭입니다.</li><li><code>A者, B矣</code>: "A하는 이는 B한다". 짝을 이룬 두 문장이 반전을 만듭니다.</li><li><code>富哉云乎</code>: "풍성하구나, 이 말이여". 감탄. <code>云乎</code>는 "…라 말하는 것".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>龐</td><td>방</td><td>성씨(판토하)</td></tr><tr><td>享</td><td>향</td><td>누리다</td></tr><tr><td>貪</td><td>탐</td><td>탐내다</td></tr><tr><td>賤</td><td>천</td><td>천하다</td></tr><tr><td>余</td><td>여</td><td>나</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>18~20</h3>
+<blockquote><strong>然復有二喩, 貪者寢中得鹿, 寢覺而猶喜其眞爲得鹿也. 吝者夢中失錢, 及其覺而猶恨嘆其眞爲失錢也. 人世顚倒, 大率如此, 悲哉!</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 연부유이유, 탐자침중득록, 침각이유희기진위득록야. 인자몽중실전, 급기각이유한탄기진위실전야. 인세전도, 대솔여차, 비재!</li><li class="read"><strong>현토</strong>: 然復有二喩라 貪者寢中得鹿이라가 寢覺而猶喜其眞爲得鹿也요 吝者夢中失錢이라가 及其覺而猶恨嘆其眞爲失錢也라. 人世顚倒가 大率如此하니 悲哉라.</li><li class="trans"><strong>직역</strong>: 그런데 다시 두 가지 비유가 있다. 탐욕스러운 이는 잠 속에서 사슴을 얻었다가 잠을 깨고서도 그것을 참으로 얻은 것이라 여겨 기뻐하고, 인색한 이는 꿈속에서 돈을 잃었다가 잠을 깬 뒤에도 그것을 참으로 잃은 줄 알고 한탄한다. 사람 세상의 뒤바뀜이 대체로 이와 같으니 슬프다.</li><li class="trans"><strong>의역</strong>: 꿈속의 사슴과 꿈속의 돈. 깬 뒤에도 꿈을 참으로 여기는 것이 탐욕과 인색의 어리석음이다.</li><li class="gram"><strong>구문</strong><ul><li><code>然復有二喩</code>: "그런데 다시 두 비유가 있다". 앞 두 비유와 짝을 이룹니다.</li><li><code>猶A其眞爲B也</code>: "그것이 참으로 B가 되었다고 여겨 오히려 A하다".</li><li><code>大率如此</code>: "대체로 이와 같다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>喩</td><td>유</td><td>비유</td></tr><tr><td>鹿</td><td>록</td><td>사슴</td></tr><tr><td>寢</td><td>침</td><td>잠</td></tr><tr><td>恨</td><td>한</td><td>한탄하다</td></tr><tr><td>顚</td><td>전</td><td>거꾸러지다</td></tr><tr><td>悲</td><td>비</td><td>슬프다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>21</h3>
+<blockquote><strong>江東崔淐序</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 강동최창서.</li><li class="read"><strong>현토</strong>: 江東崔淐序라.</li><li class="trans"><strong>직역</strong>: 강동 최창이 서문을 쓴다.</li><li class="trans"><strong>의역</strong>: 서문을 쓴 사람의 이름이다.</li><li class="gram"><strong>구문</strong><ul><li><code>江東</code>: 장강 하류 남쪽 지역. 《伏傲》·《平妬》의 서문에서도 같은 표기입니다.</li><li><code>崔淐</code>: 서문 필자(사전 참조).</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>江</td><td>강</td><td>강</td></tr><tr><td>東</td><td>동</td><td>동쪽</td></tr><tr><td>崔</td><td>최</td><td>성씨</td></tr><tr><td>淐</td><td>창</td><td>이름자</td></tr><tr><td>序</td><td>서</td><td>서문</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>탐욕을 변호하는 두 주장(유능한 이가 모이고, 혼인·벼슬·의식은 면할 수 없다)을 소개하고, 그것이 탐욕을 더 부추긴다고 비판합니다. 판토하는 이승의 부를 탐하면 영원한 가난을 받는다고 하며, 꿈속의 사슴과 돈의 비유로 이를 보입니다.</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>A如B, 以C解之</td><td>A는 B와 같으니 C로 푼다(편머리 틀)</td><td>1</td></tr><tr><td>豈非A哉</td><td>A가 아니겠는가</td><td>12</td></tr><tr><td>猶A其眞爲B也</td><td>오히려 참으로 B라 여기고 A한다</td><td>18</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li>편머리 <code>貪如握固, 以惠解之</code>의 짝을 이루는 두 말은 각각 무엇입니까?</li><li>방자가 말한 가난과 부유의 역설은?</li></ol>
+<h2 id="s1">吳歷의 시</h2>
+<div class="card"><h3>1~2구</h3>
+<blockquote><strong>貪惡知何似, 癡猴握固然.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 탐악지하사, 치후악고연.</li><li class="read"><strong>현토</strong>: 貪惡知何似오 癡猴握固然이라.</li><li class="trans"><strong>직역</strong>: 탐욕이라는 악은 무엇과 같은가? 어리석은 원숭이가 움켜쥔 모습 그대로이다.</li><li class="trans"><strong>의역</strong>: 쥔 것을 놓지 못하는 어리석은 원숭이가 탐욕이다.</li><li class="gram"><strong>구문</strong><ul><li><code>知何似</code>: "무엇과 같은지 알겠는가". 《伏傲》·《平妬》의 시도 <code>…惡知何似</code>로 시작합니다.</li><li><code>握固然</code>: 편머리 <code>貪如握固</code>와 이어집니다. <code>然</code>은 "그러하다".</li><li>⚠ <code>癡猴握固</code>: 원숭이가 병 속의 먹이를 쥐고 놓지 못해 갇히는 비유로 보입니다. 확인이 필요합니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>癡</td><td>치</td><td>어리석다</td></tr><tr><td>猴</td><td>후</td><td>원숭이</td></tr><tr><td>握</td><td>악</td><td>쥐다</td></tr><tr><td>固</td><td>고</td><td>굳다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>3~4구</h3>
+<blockquote><strong>解囊眉早皺, 拜賜色爭姸.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 해낭미조추, 배사색쟁연.</li><li class="read"><strong>현토</strong>: 解囊眉早皺요 拜賜色爭姸이라.</li><li class="trans"><strong>직역</strong>: 주머니를 풀려면 눈썹이 먼저 찌푸려지고, 하사받을 때는 얼굴빛이 다투어 고와진다.</li><li class="trans"><strong>의역</strong>: 베풀 때는 찡그리고 받을 때는 활짝 웃는다.</li><li class="gram"><strong>구문</strong><ul><li><code>解囊</code> ↔ <code>拜賜</code>, <code>眉早皺</code> ↔ <code>色爭姸</code>: 베풂과 받음, 찌푸림과 환함의 대구.</li><li><code>爭姸</code>: "다투어 곱다". 기뻐서 얼굴빛이 환해지는 모양.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>囊</td><td>낭</td><td>주머니</td></tr><tr><td>皺</td><td>추</td><td>찌푸리다</td></tr><tr><td>賜</td><td>사</td><td>내려 주다</td></tr><tr><td>姸</td><td>연</td><td>곱다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>5~6구</h3>
+<blockquote><strong>卒世饒千算, 終期但兩擧.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 졸세요천산, 종기단양거.</li><li class="read"><strong>현토</strong>: 卒世饒千算이나 終期但兩擧라.</li><li class="trans"><strong>직역</strong>: 한평생 천 가지 셈이 넉넉하나 끝내는 둘 다 얻으려 기약할 뿐이다.</li><li class="trans"><strong>의역</strong>: 평생 계산을 잘해도 결국은 둘 다 움켜쥐려 한다.</li><li class="gram"><strong>구문</strong><ul><li><code>卒世</code>: "한평생을 마칠 때까지". <code>饒千算</code>: "천 가지 셈이 넉넉하다".</li><li>⚠ <code>兩擧</code>: "두 가지를 한꺼번에 얻으려 하다"로 읽었습니다. 이승의 부와 저승의 복을 함께 얻으려는 뜻일 수 있으나 확인이 필요합니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>卒</td><td>졸</td><td>마치다</td></tr><tr><td>饒</td><td>요</td><td>넉넉하다</td></tr><tr><td>算</td><td>산</td><td>셈</td></tr><tr><td>期</td><td>기</td><td>기약하다</td></tr><tr><td>擧</td><td>거</td><td>들다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>7~8구</h3>
+<blockquote><strong>爭如勤自克, 心惠破慳鍵.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 쟁여근자극, 심혜파간건.</li><li class="read"><strong>현토</strong>: 爭如勤自克이면 心惠破慳鍵이라.</li><li class="trans"><strong>직역</strong>: 어찌 힘써 스스로를 이기는 것만 하랴. 마음의 베풂이 인색의 열쇠를 깨뜨린다.</li><li class="trans"><strong>의역</strong>: 스스로를 이기고 마음으로 베풀면 인색의 빗장이 깨진다.</li><li class="gram"><strong>구문</strong><ul><li><code>爭如</code>: "어찌 …만 하랴"(반어 비교). 《伏傲》·《平妬》의 시에서도 같은 구가 나옵니다.</li><li><code>心惠破慳鍵</code>: "마음의 베풂이 인색의 빗장을 깨뜨린다". <code>惠</code>는 편머리의 <code>以惠解之</code>와 이어집니다.</li><li>⚠ 앞의 두 시와 달리 이 시는 기준본에 한글 번역이 없습니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>勤</td><td>근</td><td>부지런하다</td></tr><tr><td>克</td><td>극</td><td>이기다</td></tr><tr><td>慳</td><td>간</td><td>인색하다</td></tr><tr><td>鍵</td><td>건</td><td>열쇠, 빗장</td></tr><tr><td>破</td><td>파</td><td>깨뜨리다</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>오언율시의 앞 여섯 구는 탐욕의 모양(움켜쥔 원숭이, 베풂의 찡그림, 끝없는 계산)을 그리고, 마지막 두 구는 스스로를 이기고 마음으로 베풀면 인색의 빗장이 깨진다는 해법을 제시합니다.</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td><code>A…, B…</code> 대구</td><td>두 구가 짝을 이루는 시의 형식</td><td>P2</td></tr><tr><td>爭如A</td><td>어찌 A만 하랴</td><td>P4</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li>시의 마지막 두 구가 제시하는 해법은?</li><li>둘째 연(解囊眉早皺, 拜賜色爭姸)이 보이는 대조는?</li></ol>
+<h2 id="s2">3.1 탐욕은 모든 악의 뿌리</h2>
+<div class="card"><h3>22~25</h3>
+<blockquote><strong>貪吝者何? 無度之財願也. 天壤中物, 皆貪心所願得也. 故皆引其貪, 貪心不日深哉?</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 탐린자하? 무도지재원야. 천양중물, 개탐심소원득야. 고개인기탐, 탐심불일심재?</li><li class="read"><strong>현토</strong>: 貪吝者何오? 無度之財願也라. 天壤中物이 皆貪心所願得也라. 故皆引其貪하니 貪心不日深哉아?</li><li class="trans"><strong>직역</strong>: 탐욕과 인색이란 무엇인가? 한도 없이 재물을 바라는 것이다. 하늘과 땅 사이의 모든 물건이 탐욕스러운 마음이 얻고자 하는 것이다. 그래서 모든 것이 그 탐욕을 끌어당기니 탐욕이 날로 깊어지지 않겠는가?</li><li class="trans"><strong>의역</strong>: 탐욕은 한도 없는 재물의 바람이며, 세상 모든 물건이 그것을 부추긴다.</li><li class="gram"><strong>구문</strong><ul><li><code>A者何</code>: "A란 무엇인가". 《伏傲》1.87의 <code>謙者何</code>와 같은 정의의 틀입니다.</li><li><code>無度之財願</code>: "한도 없는 재물의 바람". <code>財願</code>은 재물을 바라는 마음.</li><li><code>不日深哉</code>: "날로 깊어지지 않겠는가". 반어.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>度</td><td>도</td><td>한도</td></tr><tr><td>願</td><td>원</td><td>바라다</td></tr><tr><td>壤</td><td>양</td><td>땅</td></tr><tr><td>引</td><td>인</td><td>끌다</td></tr><tr><td>深</td><td>심</td><td>깊다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>26~28</h3>
+<blockquote><strong>凡情早發晚息者, 莫如財貪. 試幼稚之人, 他情未發, 而即知求得求多也. 老耄之人, 他情俱怠, 貪心愈深.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 범정조발만식자, 막여재탐. 시유치지인, 타정미발, 이즉지구득구다야. 노모지인, 타정구태, 탐심유심.</li><li class="read"><strong>현토</strong>: 凡情早發晚息者는 莫如財貪이라. 試幼稚之人하면 他情未發이라도 而即知求得求多也라. 老耄之人은 他情俱怠로되 貪心愈深이라.</li><li class="trans"><strong>직역</strong>: 모든 감정 가운데 일찍 일어나고 늦게 그치는 것은 재물에 대한 탐욕만 한 것이 없다. 시험 삼아 어린아이를 보면 다른 감정은 아직 일어나지 않아도 곧바로 얻기를 구하고 많이 구할 줄 안다. 늙은이는 다른 감정은 모두 시들해져도 탐욕은 더 깊어진다.</li><li class="trans"><strong>의역</strong>: 재물 욕심은 가장 일찍 일어나 가장 늦게 그친다. 어린아이도 알고 늙은이는 더 깊어진다.</li><li class="gram"><strong>구문</strong><ul><li><code>莫如A</code>: "A만 한 것이 없다".</li><li><code>試A則B</code>: "시험 삼아 A를 보면 B".</li><li><code>他情未發</code> ↔ <code>他情俱怠</code>: 어린 시절과 노년의 대구.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>息</td><td>식</td><td>그치다</td></tr><tr><td>幼</td><td>유</td><td>어리다</td></tr><tr><td>稚</td><td>치</td><td>어리다</td></tr><tr><td>耄</td><td>모</td><td>늙다</td></tr><tr><td>怠</td><td>태</td><td>시들해지다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>29~33</h3>
+<blockquote><strong>經曰: “一貪財, 諸惡之根.” 根者樹之口也. 幹枝葉花實, 受育於根. 財貪, 諸惡之口也. 忿怒, 歸訟, 欺誑,盜竊, 酷虐, 邪淫, 懈怠諸情, 受養於財也.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 경왈: "일탐재, 제악지근." 근자수지구야. 간지엽화실, 수육어근. 재탐, 제악지구야. 분노, 귀송, 기광, 도절, 혹학, 사음, 해태제정, 수양어재야.</li><li class="read"><strong>현토</strong>: 經曰 一貪財는 諸惡之根이라 하니라. 根者는 樹之口也라. 幹枝葉花實이 受育於根이라. 財貪은 諸惡之口也라. 忿怒歸訟欺誑盜竊酷虐邪淫懈怠諸情이 受養於財也라.</li><li class="trans"><strong>직역</strong>: 성경에 말하였다. "재물을 탐하는 일 하나가 모든 악의 뿌리이다." 뿌리는 나무의 입이다. 줄기·가지·잎·꽃·열매가 뿌리에서 길러진다. 재물에 대한 탐욕은 모든 악의 입이다. 분노, 소송, 속임, 도둑질, 잔혹, 음란, 게으름의 여러 감정이 재물에서 길러진다.</li><li class="trans"><strong>의역</strong>: 재물 욕심은 모든 악의 뿌리(입)이다. 분노·속임·도둑질 등 다른 악이 모두 재물에서 길러진다. (디모테오 전서 6장 10절)</li><li class="gram"><strong>구문</strong><ul><li><code>一貪財</code>: ⚠ <code>一貪財</code>를 "재물을 탐하는 일 하나"로 읽었습니다. <code>一</code>이 <code>貪財</code>를 꾸미는 것으로 본 것인데, 성경 원문(디모테오 전서 6:10 "재물을 탐함이 모든 악의 뿌리")에 비추어 <code>一</code>의 쓰임은 확인이 필요합니다.</li><li><code>根者樹之口也</code>: 뿌리가 양분을 받아들이는 곳이라 "입"이라 합니다.</li><li>⚠ <code>歸訟</code>: "송사(소송)에 돌아감"으로 읽었으나 확인이 필요합니다.</li><li><code>受育於A</code>, <code>受養於A</code>: "A에서 길러지다". 피동.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>根</td><td>근</td><td>뿌리</td></tr><tr><td>幹</td><td>간</td><td>줄기</td></tr><tr><td>育</td><td>육</td><td>기르다</td></tr><tr><td>誑</td><td>광</td><td>속이다</td></tr><tr><td>酷</td><td>혹</td><td>혹독하다</td></tr><tr><td>懈</td><td>해</td><td>게으르다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>34~37</h3>
+<blockquote><strong>古賢有言: “財於邪情, 猶糞於草木. 草木失糞則萎, 得之則滋. 邪情無財, 發微易消. 有財資之, 易動速長矣.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 고현유언: "재어사정, 유분어초목. 초목실분즉위, 득지즉자. 사정무재, 발미이소. 유재자지, 이동속장의."</li><li class="read"><strong>현토</strong>: 古賢有言 財於邪情은 猶糞於草木이라 하니라. 草木失糞則萎하고 得之則滋라. 邪情無財면 發微易消하고 有財資之면 易動速長矣라.</li><li class="trans"><strong>직역</strong>: 옛 현인이 말하였다. "재물이 사악한 감정에 대하는 것은 거름이 풀과 나무에 대하는 것과 같다. 풀과 나무는 거름을 잃으면 시들고 얻으면 무성해진다. 사악한 감정에 재물이 없으면 일어나도 미약하여 쉽게 사라지고, 재물이 그것을 도우면 쉽게 움직이고 빨리 자란다."</li><li class="trans"><strong>의역</strong>: 재물은 악한 감정의 거름이다. 재물이 있으면 악한 감정이 쉽게 자란다.</li><li class="gram"><strong>구문</strong><ul><li><code>A於B, 猶C於D</code>: "A가 B에 대하는 것은 C가 D에 대하는 것과 같다". 《伏傲》1.93의 <code>謙於他德, 如空位於正數</code>와 같은 틀입니다.</li><li><code>失A則B, 得之則C</code>: "A를 잃으면 B, 얻으면 C".</li><li><code>資之</code>: "그것을 돕다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>糞</td><td>분</td><td>거름</td></tr><tr><td>萎</td><td>위</td><td>시들다</td></tr><tr><td>滋</td><td>자</td><td>무성하다</td></tr><tr><td>資</td><td>자</td><td>돕다</td></tr><tr><td>易</td><td>이</td><td>쉽다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>38~39</h3>
+<blockquote><strong>生金之地最瘠, 不能爲五穀之田. 愛財之心最荒, 不能爲善念美德之田.”</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 생금지지최척, 불능위오곡지전. 애재지심최황, 불능위선념미덕지전.</li><li class="read"><strong>현토</strong>: 生金之地最瘠하여 不能爲五穀之田이라. 愛財之心最荒하여 不能爲善念美德之田이라 하니라.</li><li class="trans"><strong>직역</strong>: 금이 나는 땅은 가장 메말라 오곡의 밭이 될 수 없다. 재물을 사랑하는 마음은 가장 거칠어 선한 생각과 아름다운 덕의 밭이 될 수 없다.</li><li class="trans"><strong>의역</strong>: 금이 나는 땅이 곡식을 기르지 못하듯, 재물을 사랑하는 마음에는 덕이 자라지 못한다.</li><li class="gram"><strong>구문</strong><ul><li><code>生金之地</code> ↔ <code>愛財之心</code>, <code>五穀之田</code> ↔ <code>善念美德之田</code>: 비유와 본뜻의 짝.</li><li><code>最A, 不能爲B之田</code>: "가장 A하여 B의 밭이 될 수 없다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>瘠</td><td>척</td><td>메마르다</td></tr><tr><td>荒</td><td>황</td><td>거칠다</td></tr><tr><td>穀</td><td>곡</td><td>곡식</td></tr><tr><td>田</td><td>전</td><td>밭</td></tr><tr><td>念</td><td>념</td><td>생각</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>탐욕은 한도 없이 재물을 바라는 것이며, 어린아이에게서 일찍 일어나 늙어서도 그치지 않습니다. 성경은 재물 탐욕을 모든 악의 뿌리(입)라 하고, 옛 현인은 재물을 악한 감정의 거름에, 금이 나는 땅을 곡식이 자라지 않는 땅에 비유합니다.</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>A者何</td><td>A란 무엇인가</td><td>22</td></tr><tr><td>莫如A</td><td>A만 한 것이 없다</td><td>26</td></tr><tr><td>A於B, 猶C於D</td><td>A가 B에 대하는 것은 C가 D에 대하는 것과 같다</td><td>34</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li>재물 탐욕이 모든 악의 "뿌리"라고 한 까닭은?</li><li>금이 나는 땅에 비유한 것은?</li></ol>
+<h2 id="s3">3.2 인색은 지옥으로 가는 수레</h2>
+<div class="card"><h3>40~45</h3>
+<blockquote><strong>吝者, 世人所乘之車也. 心弱, 酷虐, 輕天主, 忘死候, 四輪也. 奪攘, 不施舍, 兩牛也. 貪婪, 御夫也. 乘此何歸? 歸於鬼域.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 인자, 세인소승지거야. 심약, 혹학, 경천주, 망사후, 사륜야. 탈양, 불시사, 양우야. 탐람, 어부야. 승차하귀? 귀어귀역.</li><li class="read"><strong>현토</strong>: 吝者는 世人所乘之車也라. 心弱酷虐輕天主忘死候는 四輪也요 奪攘不施舍는 兩牛也요 貪婪은 御夫也라. 乘此何歸오? 歸於鬼域이라.</li><li class="trans"><strong>직역</strong>: 인색은 세상 사람이 타는 수레이다. 마음의 약함, 잔혹함, 천주를 가볍게 여김, 죽을 때를 잊음은 네 바퀴이고, 빼앗음과 베풀지 않음은 두 마리 소이며, 탐욕은 마부이다. 이것을 타고 어디로 돌아가는가? 귀신의 땅으로 돌아간다.</li><li class="trans"><strong>의역</strong>: 인색은 수레와 같다. 바퀴는 네 가지 악, 소는 두 가지 악, 마부는 탐욕이며 가는 곳은 지옥이다.</li><li class="gram"><strong>구문</strong><ul><li><code>A者, B也</code>: "A는 B이다". 비유를 한 줄로 정의합니다.</li><li><code>A, 四輪也</code>, <code>A, 兩牛也</code>, <code>A, 御夫也</code>: 수레의 부분에 악덕을 하나씩 배정한 알레고리.</li><li><code>乘此何歸?歸於鬼域</code>: 스스로 묻고 답함.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>乘</td><td>승</td><td>타다</td></tr><tr><td>輪</td><td>륜</td><td>바퀴</td></tr><tr><td>攘</td><td>양</td><td>빼앗다</td></tr><tr><td>婪</td><td>람</td><td>탐하다</td></tr><tr><td>御</td><td>어</td><td>부리다</td></tr><tr><td>域</td><td>역</td><td>땅</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>46~48</h3>
+<blockquote><strong>經曰: “惡莫大於貪財.” 貪者値益財之勢, 心没没焉. 天主靈心, 天德天國, 遽以微財之價易之矣.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 경왈: "악막대어탐재." 탐자치익재지세, 심몰몰언. 천주영심, 천덕천국, 거이미재지가역지의.</li><li class="read"><strong>현토</strong>: 經曰 惡莫大於貪財라 하니라. 貪者值益財之勢하면 心没没焉이라. 天主靈心과 天德天國을 遽以微財之價易之矣라.</li><li class="trans"><strong>직역</strong>: 성경에 말하였다. "악 가운데 재물을 탐하는 것보다 큰 것이 없다." 탐하는 이는 재물을 늘릴 기회를 만나면 마음이 푹 빠진다. 천주와 영혼과 하늘의 덕과 하늘나라를 곧바로 하찮은 재물의 값으로 바꾸어 버린다.</li><li class="trans"><strong>의역</strong>: 재물을 늘릴 기회에 마음이 빠져 천주와 영혼과 천국을 하찮은 재물과 바꾼다.</li><li class="gram"><strong>구문</strong><ul><li><code>莫大於A</code>: "A보다 큰 것이 없다".</li><li><code>値益財之勢</code>: "재물을 늘릴 형세를 만나다". <code>値</code>는 "만나다".</li><li><code>遽以A易B</code>: "곧바로 A로 B를 바꾸다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>値</td><td>치</td><td>만나다</td></tr><tr><td>没</td><td>몰</td><td>빠지다</td></tr><tr><td>遽</td><td>거</td><td>곧바로</td></tr><tr><td>易</td><td>역</td><td>바꾸다</td></tr><tr><td>價</td><td>가</td><td>값</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>49~51</h3>
+<blockquote><strong>售己之外微物, 無不求價與物稱. 售己之内貴物, 乃不論價稱否焉, 何哉? 己外之物, 無不願善美者, 特己不願善美矣.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 수기지외미물, 무불구가여물칭. 수기지내귀물, 내불론가칭부언, 하재? 기외지물, 무불원선미자, 특기불원선미의.</li><li class="read"><strong>현토</strong>: 售己之外微物에는 無不求價與物稱이라. 售己之内貴物에는 乃不論價稱否焉이니 何哉아? 己外之物은 無不願善美者로되 特己不願善美矣라.</li><li class="trans"><strong>직역</strong>: 자기 밖의 하찮은 물건을 팔 때는 값이 물건에 걸맞기를 구하지 않는 이가 없다. 그런데 자기 안의 귀한 것을 팔 때는 값이 걸맞은지 따지지 않으니 어찌된 일인가? 자기 밖의 물건은 좋고 아름답기를 바라지 않는 이가 없으나 오직 자기 자신만은 좋고 아름답기를 바라지 않는다.</li><li class="trans"><strong>의역</strong>: 하찮은 물건은 값을 따지면서 영혼은 헐값에 판다. 물건은 좋은 것을 원하면서 자기 마음은 좋게 되기를 원하지 않는다.</li><li class="gram"><strong>구문</strong><ul><li><code>A, 無不B</code>: "A할 때는 B하지 않는 이가 없다".</li><li><code>售己之外</code> ↔ <code>售己之内</code>: 바깥 물건과 안의 귀한 것(영혼)의 대비.</li><li><code>特A不B</code>: "다만 A는 B하지 않는다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>售</td><td>수</td><td>팔다</td></tr><tr><td>稱</td><td>칭</td><td>걸맞다</td></tr><tr><td>否</td><td>부</td><td>아닌가</td></tr><tr><td>願</td><td>원</td><td>바라다</td></tr><tr><td>特</td><td>특</td><td>다만</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>52~60</h3>
+<blockquote><strong>聖亞吾斯丁謂貪財者曰: “凡爾所用, 有不願美者何物? 妻乎? 子乎? 役乎? 衣乎? 舄乎? 無一物矣. 而特不願得美心, 不圖得清心. 望爾勿賤己, 視爾心如爾舄, 可乎?”</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 성아오사정위탐재자왈: "범이소용, 유불원미자하물? 처호? 자호? 역호? 의호? 석호? 무일물의. 이특불원득미심, 불도득청심. 망이물천기, 시이심여이석, 가호?"</li><li class="read"><strong>현토</strong>: 聖亞吾斯丁謂貪財者曰 凡爾所用에 有不願美者何物고? 妻乎아 子乎아 役乎아 衣乎아 舄乎아? 無一物矣라. 而特不願得美心하고 不圖得清心이라. 望爾勿賤己하라 視爾心如爾舄이 可乎아 하니라.</li><li class="trans"><strong>직역</strong>: 성 아우구스티노가 재물을 탐하는 이에게 말하였다. "네가 쓰는 모든 것 가운데 좋기를 바라지 않는 것이 무엇인가? 아내인가? 자식인가? 부리는 사람인가? 옷인가? 신인가? 하나도 없다. 그런데 오직 아름다운 마음을 얻기를 바라지 않고 맑은 마음을 얻기를 꾀하지 않는다. 바라건대 너는 자기를 천하게 여기지 말라. 네 마음을 네 신발처럼 보는 것이 옳겠는가?"</li><li class="trans"><strong>의역</strong>: 아내·자식·종·옷·신은 좋은 것을 원하면서 마음만은 소홀히 한다. 마음을 신발처럼 여기지 말라.</li><li class="gram"><strong>구문</strong><ul><li><code>有不願美者何物</code>: "좋기를 바라지 않는 것이 무슨 물건인가". 이어서 다섯 물음.</li><li><code>視A如B, 可乎</code>: "A를 B처럼 보는 것이 옳은가".</li><li><code>A乎?B乎?…</code>: 열거 질문 뒤 <code>無一物矣</code>로 답합니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>役</td><td>역</td><td>부리는 사람</td></tr><tr><td>舄</td><td>석</td><td>신</td></tr><tr><td>圖</td><td>도</td><td>꾀하다</td></tr><tr><td>賤</td><td>천</td><td>천하게 여기다</td></tr><tr><td>望</td><td>망</td><td>바라다</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>인색은 네 바퀴와 두 마리 소와 마부를 갖춘 수레이며 도착지는 지옥입니다. 재물을 늘릴 기회에 마음이 빠지면 천주·영혼·천국을 하찮은 재물과 바꾸고, 물건은 좋은 것을 원하면서 자기 마음은 좋게 되기를 원하지 않습니다.</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>A者, B也</td><td>A는 B이다</td><td>40</td></tr><tr><td>莫大於A</td><td>A보다 큰 것이 없다</td><td>46</td></tr><tr><td>視A如B, 可乎</td><td>A를 B처럼 보는 것이 옳은가</td><td>60</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li>인색 수레의 마부는 무엇입니까?</li><li>아우구스티노가 마음을 무엇에 견주며 꾸짖었습니까?</li></ol>
+<h2 id="s4">3.3~3.5 재물은 사람을 약하게 하고 은혜를 잊게 한다</h2>
+<div class="card"><h3>61~64</h3>
+<blockquote><strong>饑不生姦, 窘不生淫. 因貧而受罪, 未見焉. 飽思姦, 豐恣淫. 因富而受罪者, 可盡計哉.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 기불생간, 군불생음. 인빈이수죄, 미견언. 포사간, 풍자음. 인부이수죄자, 가진계재?</li><li class="read"><strong>현토</strong>: 饑不生姦하고 窘不生淫이라. 因貧而受罪는 未見焉이라. 飽思姦하고 豐恣淫이라. 因富而受罪者는 可盡計哉아?</li><li class="trans"><strong>직역</strong>: 굶주리면 간사함이 생기지 않고 궁하면 음란함이 생기지 않는다. 가난 때문에 죄를 받는 일은 보지 못하였다. 배부르면 간사함을 생각하고 풍족하면 음란함을 마음대로 한다. 부 때문에 죄를 받는 이는 다 셀 수 있겠는가?</li><li class="trans"><strong>의역</strong>: 가난 때문에 죄를 짓는 일은 드물고 부 때문에 죄를 짓는 이는 셀 수 없다.</li><li class="gram"><strong>구문</strong><ul><li><code>A不生B</code>: "A는 B를 낳지 않는다". 앞 두 구와 뒤 두 구(<code>飽思姦, 豐恣淫</code>)의 대구.</li><li><code>未見焉</code>: "(그런 일은) 보지 못했다".</li><li><code>可盡計哉</code>: "다 셀 수 있겠는가". 반어.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>饑</td><td>기</td><td>굶주리다</td></tr><tr><td>窘</td><td>군</td><td>궁하다</td></tr><tr><td>姦</td><td>간</td><td>간사하다</td></tr><tr><td>淫</td><td>음</td><td>음란하다</td></tr><tr><td>恣</td><td>자</td><td>마음대로 하다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>65~68</h3>
+<blockquote><strong>貧人見刦不避, 遇盜不畏. 富者見大人恐謀之, 見小人恐竊之. 無或逐之而恒逃, 無或逼之而驚怖之聲, 恒注其耳. 今人俱豔富之我勞, 疾貧之我安, 何哉?</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 빈인견겁불피, 우도불외. 부자견대인공모지, 견소인공절지. 무혹축지이항도, 무혹핍지이경포지성, 항주기이. 금인구염부지아로, 질빈지아안, 하재?</li><li class="read"><strong>현토</strong>: 貧人見刦不避하고 遇盜不畏라. 富者見大人恐謀之하고 見小人恐竊之라. 無或逐之而恒逃하고 無或逼之而驚怖之聲이 恒注其耳라. 今人俱豔富之我勞하고 疾貧之我安하니 何哉아?</li><li class="trans"><strong>직역</strong>: 가난한 사람은 강도를 보아도 피하지 않고 도적을 만나도 두려워하지 않는다. 부자는 높은 사람을 보면 그가 해칠까 두려워하고 낮은 사람을 보면 훔칠까 두려워한다. 아무도 쫓지 않는데 늘 달아나고, 아무도 다그치지 않는데 놀라고 두려운 소리가 늘 귀에 쏟아진다. 요즘 사람들은 모두 부자의 수고를 부러워하고 가난한 이의 편안을 미워하니 어찌된 일인가?</li><li class="trans"><strong>의역</strong>: 가난한 이는 마음이 편하고 부자는 늘 두렵다. 그런데도 사람들은 부자를 부러워한다.</li><li class="gram"><strong>구문</strong><ul><li><code>見大人恐謀之, 見小人恐竊之</code>: "높은 이를 보면 도모할까, 낮은 이를 보면 훔칠까 두려워한다".</li><li><code>無或A而B</code>: "아무도 A하지 않는데도 B한다".</li><li>⚠ <code>豔富之我勞, 疾貧之我安</code>: <code>我</code>를 "그(부자·가난한 이)의 몸"으로 읽었습니다. 풀이가 문맥에 기댄 것입니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>刦</td><td>겁</td><td>강도</td></tr><tr><td>竊</td><td>절</td><td>훔치다</td></tr><tr><td>逼</td><td>핍</td><td>다그치다</td></tr><tr><td>怖</td><td>포</td><td>두려워하다</td></tr><tr><td>豔</td><td>염</td><td>부러워하다</td></tr><tr><td>疾</td><td>질</td><td>미워하다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>69~71</h3>
+<blockquote><strong>夫財富極能消人勇力, 令柔弱如女人. 貧能忍大苦, 力能負重任. 一富則勇力膽氣俱消, 微苦微勞, 悉不能當矣.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 부재부극능소인용력, 령유약여녀인. 빈능인대고, 력능부중임. 일부즉용력담기구소, 미고미로, 실불능당의.</li><li class="read"><strong>현토</strong>: 夫財富極能消人勇力하여 令柔弱如女人이라. 貧能忍大苦하고 力能負重任이라. 一富則勇力膽氣俱消하여 微苦微勞도 悉不能當矣라.</li><li class="trans"><strong>직역</strong>: 재물과 부는 사람의 용기와 힘을 지극히 녹여 부드럽고 약하게 하여 여자 같게 한다. 가난하면 큰 괴로움을 참을 수 있고 힘으로 무거운 임무를 질 수 있다. 한번 부유해지면 용기와 힘과 담력과 기운이 모두 사라져 작은 괴로움과 작은 수고도 모두 감당하지 못한다.</li><li class="trans"><strong>의역</strong>: 부는 용기와 힘을 녹인다. 가난한 이는 큰 괴로움을 견디고 부유해지면 작은 괴로움도 못 견딘다.</li><li class="gram"><strong>구문</strong><ul><li><code>令柔弱如女人</code>: "부드럽고 약하게 하여 여자 같게 하다". 당대의 관념을 반영한 표현입니다.</li><li><code>一A則B</code>: "한번 A하면 B".</li><li><code>微苦微勞, 悉不能當</code>: 작은 괴로움도 모두 감당하지 못함.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>消</td><td>소</td><td>녹이다</td></tr><tr><td>柔</td><td>유</td><td>부드럽다</td></tr><tr><td>弱</td><td>약</td><td>약하다</td></tr><tr><td>膽</td><td>담</td><td>쓸개, 담력</td></tr><tr><td>當</td><td>당</td><td>감당하다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>72~76</h3>
+<blockquote><strong>亞立山, 西國大王也. 與鄰國王達略戰, 敗之, 藉其地, 俘其財, 士卒富於鹵獲. 達略復戰, 亞立山敗績, 曰: “士卒無財, 莫我敵也. 富於財, 氣不揚矣.” 聚衆俘焚之, 復戰滅之.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 아립산, 서국대왕야. 여린국왕달략전, 패지, 자기지, 부기재, 사졸부어로획. 달략부전, 아립산패적, 왈: "사졸무재, 막아적야. 부어재, 기불양의." 취중부분지, 부전멸지.</li><li class="read"><strong>현토</strong>: 亞立山은 西國大王也라. 與鄰國王達略戰하여 敗之하고 藉其地하고 俘其財하니 士卒富於鹵獲이라. 達略復戰하여 亞立山敗績이라 曰 士卒無財에는 莫我敵也러니 富於財하니 氣不揚矣라 하고. 聚衆俘焚之하고 復戰滅之라.</li><li class="trans"><strong>직역</strong>: 알렉산드로스는 서양의 대왕이었다. 이웃 나라의 왕 다리우스와 싸워 이기고 그 땅을 차지하고 그 재물을 사로잡으니 사졸들이 노획물로 부유해졌다. 다리우스가 다시 싸워 알렉산드로스가 패하였다. 그가 말하였다. "사졸들이 재물이 없을 때는 나를 대적할 자가 없었는데 재물이 넉넉해지니 기세가 오르지 않는다." 그러고는 무리를 모아 노획한 것을 태워 버리고 다시 싸워 그를 멸하였다.</li><li class="trans"><strong>의역</strong>: 승리로 부유해진 군사는 기세를 잃었고, 노획물을 불사르고 나서야 다시 이겼다. (亞立山=알렉산드로스, 達略=다리우스는 기준본 괄호 주)</li><li class="gram"><strong>구문</strong><ul><li><code>與A戰, 敗之</code>: "A와 싸워 그를 이기다". <code>敗之</code>는 타동.</li><li><code>A無B, 莫我敵也</code>: ⚠ 발화자를 알렉산드로스로 읽었습니다. 앞의 <code>亞立山敗績, 曰</code>과 이어지는 것을 따른 것입니다.</li><li><code>聚衆俘焚之</code>: "무리가 가진 노획물을 모아 태우다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>藉</td><td>자</td><td>차지하다</td></tr><tr><td>俘</td><td>부</td><td>사로잡다</td></tr><tr><td>鹵</td><td>로</td><td>노획하다</td></tr><tr><td>獲</td><td>획</td><td>얻다</td></tr><tr><td>敗績</td><td>패적</td><td>크게 패하다</td></tr><tr><td>揚</td><td>양</td><td>오르다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>77~81</h3>
+<blockquote><strong>受恩者感恩, 非徒人情, 亦鳥獸之情也. 無論犬馬矣, 獅子獸最猛, 受人之恩, 終不諼, 亦無不報矣. 龍蛇亦然. 貪吝者獨否, 恒冀所未受, 遂忘所已受, 及所從受者也. 故曰: “石人勿求之言, 吝人勿求之情.”</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 수은자감은, 비도인정, 역조수지정야. 무론견마의, 사자수최맹, 수인지은, 종불훤, 역무불보의. 용사역연. 탐린자독부, 항기소미수, 수망소이수, 급소종수자야. 고왈: "석인물구지언, 인인물구지정."</li><li class="read"><strong>현토</strong>: 受恩者感恩은 非徒人情이요 亦鳥獸之情也라. 無論犬馬矣라 獅子獸最猛이로되 受人之恩하면 終不諼하고 亦無不報矣라. 龍蛇亦然이라. 貪吝者獨否하여 恒冀所未受하고 遂忘所已受와 及所從受者也라. 故曰 石人勿求之言이요 吝人勿求之情이라 하니라.</li><li class="trans"><strong>직역</strong>: 은혜를 입은 이가 은혜에 감동하는 것은 사람의 정일 뿐 아니라 새와 짐승의 정이기도 하다. 개와 말은 말할 것도 없고, 사자는 가장 사나운 짐승인데도 사람의 은혜를 입으면 끝내 잊지 않고 갚지 않는 일이 없다. 용과 뱀도 그러하다. 탐내고 인색한 이만 그렇지 않아 늘 아직 받지 못한 것을 바라며 마침내 이미 받은 것과 그것을 준 이를 잊는다. 그러므로 말한다. "돌사람에게는 말을 구하지 말고 인색한 사람에게는 정을 구하지 말라."</li><li class="trans"><strong>의역</strong>: 짐승도 은혜를 갚는데 탐하는 이는 받은 것도 준 이도 잊는다. 인색한 사람에게 정을 구하지 말라.</li><li class="gram"><strong>구문</strong><ul><li><code>非徒A, 亦B</code>: "A일 뿐 아니라 B이기도 하다".</li><li><code>無論A矣</code>: "A는 말할 것도 없다".</li><li><code>A者獨否</code>: "A하는 이만 그렇지 않다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>感</td><td>감</td><td>감동하다</td></tr><tr><td>諼</td><td>훤</td><td>잊다</td></tr><tr><td>冀</td><td>기</td><td>바라다</td></tr><tr><td>忘</td><td>망</td><td>잊다</td></tr><tr><td>石</td><td>석</td><td>돌</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>82~86</h3>
+<blockquote><strong>夫世富悉天主恩賜矣. 賜我不賜彼, 修心奉事以謝之, 善施周急以報之, 可矣. 貪吝者不因恩求識愛授恩者, 彌富彌順意, 彌忘天主, 彌恣回行. 絶慈心, 害人, 豈獨天主之罪人? 亦鳥獸之罪人矣.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 부세부실천주은사의. 사아불사피, 수심봉사이사지, 선시주급이보지, 가의. 탐린자불인은구식애수은자, 미부미순의, 미망천주, 미자회행. 절자심, 해인, 기독천주지죄인? 역조수지죄인의.</li><li class="read"><strong>현토</strong>: 夫世富悉天主恩賜矣라. 賜我不賜彼하시니 修心奉事以謝之하고 善施周急以報之가 可矣라. 貪吝者不因恩求識愛授恩者하고 彌富彌順意하며 彌忘天主하고 彌恣回行이라. 絶慈心하고 害人하니 豈獨天主之罪人이리오? 亦鳥獸之罪人矣라.</li><li class="trans"><strong>직역</strong>: 세상의 부는 모두 천주께서 내려 주신 은혜이다. 나에게 주시고 저이에게는 주지 않으셨으니, 마음을 닦고 섬겨서 감사하고 잘 베풀어 급한 이를 도와서 보답하는 것이 옳다. 탐내고 인색한 이는 은혜를 받고도 그 은혜를 주신 이를 알고 사랑하기를 구하지 않고, 부유할수록 뜻대로 따르며 천주를 더욱 잊고 사악한 행실을 더욱 마음대로 한다. 자애로운 마음을 끊고 남을 해치니 어찌 천주에게만 죄인이겠는가? 새와 짐승에게도 죄인이다.</li><li class="trans"><strong>의역</strong>: 부는 천주의 은혜이니 감사와 베풂으로 갚아야 한다. 탐하는 이는 은혜를 잊고 새·짐승보다 못하다.</li><li class="gram"><strong>구문</strong><ul><li><code>賜我不賜彼</code>: "나에게 주고 저이에게 주지 않으셨다".</li><li><code>彌A彌B</code>: "더 A할수록 더 B하다".</li><li>⚠ <code>回行</code>: <code>回</code>를 <code>邪</code>("사악하다")의 뜻으로 읽어 "사악한 행실"로 풀었습니다. 확인이 필요합니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>賜</td><td>사</td><td>내려 주다</td></tr><tr><td>謝</td><td>사</td><td>감사하다</td></tr><tr><td>周</td><td>주</td><td>돕다</td></tr><tr><td>授</td><td>수</td><td>주다</td></tr><tr><td>恣</td><td>자</td><td>마음대로 하다</td></tr><tr><td>罪人</td><td>죄인</td><td>죄인</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>부는 용기와 힘을 녹이고, 부자는 늘 두려우며 가난한 이는 마음이 편합니다. 알렉산드로스는 노획물로 군사가 약해지자 그것을 태우고서야 이겼습니다. 짐승도 은혜를 갚는데 탐하는 이는 받은 은혜도 준 이도 잊으므로 천주와 짐승 앞에서 죄인입니다.</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>非徒A, 亦B</td><td>A일 뿐 아니라 B</td><td>77</td></tr><tr><td>彌A彌B</td><td>더 A할수록 더 B</td><td>84</td></tr><tr><td>無論A矣</td><td>A는 말할 것도 없다</td><td>78</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li>알렉산드로스가 노획물을 불사른 까닭은?</li><li>은혜에 대해 짐승과 탐하는 이는 어떻게 다릅니까?</li></ol>
+<h2 id="s5">3.6 부자에게는 참된 벗이 없다</h2>
+<div class="card"><h3>87~89</h3>
+<blockquote><strong>富人之患, 無友其一. 其無友何也? 蜜在蜂聚, 胔在狼聚, 羶在蟻聚, 穀在鼠聚, 富在友聚.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 부인지환, 무우기일. 기무우하야? 밀재봉취, 자재랑취, 전재의취, 곡재서취, 부재우취.</li><li class="read"><strong>현토</strong>: 富人之患은 無友其一이라. 其無友何也오? 蜜在蜂聚하고 胔在狼聚하고 羶在蟻聚하고 穀在鼠聚하고 富在友聚라.</li><li class="trans"><strong>직역</strong>: 부자의 근심 중에 벗이 없음이 그 하나이다. 어째서 벗이 없는가? 꿀이 있는 곳에 벌이 모이고, 썩은 고기가 있는 곳에 이리가 모이고, 누린내가 있는 곳에 개미가 모이고, 곡식이 있는 곳에 쥐가 모이고, 부가 있는 곳에 벗이 모인다.</li><li class="trans"><strong>의역</strong>: 꿀에 벌이 모이듯 부에 '벗'이 모이니 그들은 벗이 아니라 재물을 따르는 무리이다.</li><li class="gram"><strong>구문</strong><ul><li><code>A在B聚</code>: "A가 있는 곳에 B가 모인다". 다섯 번 반복하는 대구로, 마지막이 본뜻(<code>富在友聚</code>)입니다.</li><li><code>其無友何也</code>: "그가 벗이 없는 것은 어째서인가". 스스로 묻고 답하는 틀.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>患</td><td>환</td><td>근심</td></tr><tr><td>蜜</td><td>밀</td><td>꿀</td></tr><tr><td>胔</td><td>자</td><td>썩은 고기</td></tr><tr><td>羶</td><td>전</td><td>누린내</td></tr><tr><td>蟻</td><td>의</td><td>개미</td></tr><tr><td>鼠</td><td>서</td><td>쥐</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>90~92</h3>
+<blockquote><strong>爾富見愛於人, 其爲愛爾乎, 其爲愛爾財乎? 不可知也. 不可知與無有, 何異哉?</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 이부견애어인, 기위애이호, 기위애이재호? 불가지야. 불가지여무유, 하이재?</li><li class="read"><strong>현토</strong>: 爾富見愛於人이면 其爲愛爾乎아 其爲愛爾財乎아? 不可知也라. 不可知與無有가 何異哉아?</li><li class="trans"><strong>직역</strong>: 네가 부유해서 남에게 사랑을 받는다면 그것이 너를 사랑하는 것인가, 네 재물을 사랑하는 것인가? 알 수 없다. 알 수 없는 것과 없는 것이 무엇이 다른가?</li><li class="trans"><strong>의역</strong>: 부자는 사랑받아도 그 사랑이 자기 것인지 재물 것인지 알 수 없으니 참된 벗이 없는 것과 같다.</li><li class="gram"><strong>구문</strong><ul><li><code>爲愛爾乎, 爲愛爾財乎</code>: "너를 사랑하는 것인가, 네 재물을 사랑하는 것인가". 선택 의문.</li><li><code>A與B, 何異哉</code>: "A와 B가 무엇이 다른가".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>爲</td><td>위</td><td>…이다</td></tr><tr><td>財</td><td>재</td><td>재물</td></tr><tr><td>知</td><td>지</td><td>알다</td></tr><tr><td>異</td><td>이</td><td>다르다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>93~95</h3>
+<blockquote><strong>爾既失財, 愛財者去, 愛爾者留, 眞僞友乃見焉. 經曰: “眞朋福時不識, 僞朋禍時不匿.” 居貧忘爾者, 於富必非愛爾矣.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 이기실재, 애재자거, 애이자류, 진위우내현언. 경왈: "진붕복시불식, 위붕화시불닉." 거빈망이자, 어부필비애이의.</li><li class="read"><strong>현토</strong>: 爾既失財하면 愛財者去하고 愛爾者留하여 眞僞友乃見焉이라. 經曰 眞朋福時不識이요 僞朋禍時不匿이라 하니라. 居貧忘爾者는 於富必非愛爾矣라.</li><li class="trans"><strong>직역</strong>: 네가 재물을 잃으면 재물을 사랑하는 이는 떠나고 너를 사랑하는 이는 남아 참 벗과 거짓 벗이 비로소 드러난다. 성경에 말하였다. "참된 벗은 복될 때에는 알아보지 못하고, 거짓 벗은 화가 닥칠 때 숨기지 못한다." 가난할 때 너를 잊은 이는 부유할 때에도 반드시 너를 사랑한 것이 아니다.</li><li class="trans"><strong>의역</strong>: 재물을 잃어야 참벗과 거짓 벗이 드러난다. (집회서 12장 8절과 통함)</li><li class="gram"><strong>구문</strong><ul><li><code>愛財者去, 愛爾者留</code>: 대구. 떠나는 이와 남는 이.</li><li>⚠ <code>眞朋福時不識, 僞朋禍時不匿</code>: "참된 벗은 복될 때 드러나지 않고, 거짓 벗은 화가 닥칠 때 숨지 못하고 드러난다"로 읽었습니다. <code>不匿</code>의 뜻이 확실하지 않습니다.</li><li><code>居貧忘爾者, 於富必非愛爾</code>: "가난할 때 너를 잊은 이는 부유할 때도 사랑한 것이 아니다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>去</td><td>거</td><td>떠나다</td></tr><tr><td>留</td><td>류</td><td>남다</td></tr><tr><td>見</td><td>현</td><td>드러나다</td></tr><tr><td>朋</td><td>붕</td><td>벗</td></tr><tr><td>匿</td><td>닉</td><td>숨다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>96~97</h3>
+<blockquote><strong>夫世之富, 無大於良友. 失財得友, 以小富易大富, 何足痛哉?</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 부세지부, 무대어양우. 실재득우, 이소부역대부, 하족통재?</li><li class="read"><strong>현토</strong>: 夫世之富에 無大於良友라. 失財得友하여 以小富易大富하니 何足痛哉아?</li><li class="trans"><strong>직역</strong>: 세상의 부 가운데 좋은 벗보다 큰 것이 없다. 재물을 잃고 벗을 얻으면 작은 부를 큰 부와 바꾸는 것이니 어찌 아파할 만하겠는가?</li><li class="trans"><strong>의역</strong>: 좋은 벗이 가장 큰 부이다. 재물을 잃고 벗을 얻으면 오히려 남는 장사이다.</li><li class="gram"><strong>구문</strong><ul><li><code>無大於A</code>: "A보다 큰 것이 없다". 《平妬》의 <code>莫過於A</code>와 같은 뜻.</li><li><code>以小易大</code>: "작은 것으로 큰 것을 바꾸다".</li><li><code>何足痛哉</code>: "어찌 아파할 만하겠는가".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>良</td><td>량</td><td>좋다</td></tr><tr><td>易</td><td>역</td><td>바꾸다</td></tr><tr><td>痛</td><td>통</td><td>아파하다</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>부자의 근심 가운데 하나는 참된 벗이 없는 것입니다. 부 곁에 모이는 이는 벌·이리·개미·쥐와 같고, 재물을 잃어야 참벗과 거짓 벗이 드러납니다. 좋은 벗이 가장 큰 부이므로 재물을 잃고 벗을 얻으면 아쉬울 것이 없습니다.</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>A在B聚</td><td>A가 있는 곳에 B가 모인다</td><td>89</td></tr><tr><td>無大於A</td><td>A보다 큰 것이 없다</td><td>96</td></tr><tr><td>A與B, 何異</td><td>A와 B가 무엇이 다른가</td><td>92</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li>부자가 받는 사랑이 믿기 어려운 까닭은?</li><li>재물을 잃으면 무엇이 드러납니까?</li></ol>
+<h2 id="s6">3.7 재물은 가시나무와 같다 (1)</h2>
+<div class="card"><h3>98~103</h3>
+<blockquote><strong>世富者, 聖經譬之爲荆棘也. 或問曰: “棘刺傷身, 金錢娛心, 兩者之情不異乎?” 曰: “最不異也. 嘉種播叢棘中, 苗生, 棘即壓之, 不使滋長. 嘉言美意, 善行之種也. 播之嗜財之心, 財念亦即壓之, 不使滋殖焉.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 세부자, 성경비지위형극야. 혹문왈: "극자상신, 금전오심, 양자지정불이호?" 왈: "최불이야. 가종파총극중, 묘생, 극즉압지, 불사자장. 가언미의, 선행지종야. 파지기재지심, 재념역즉압지, 불사자식언."</li><li class="read"><strong>현토</strong>: 世富者를 聖經譬之爲荆棘也라. 或問曰 棘刺傷身하고 金錢娛心하니 兩者之情不異乎아? 曰 最不異也라. 嘉種播叢棘中하면 苗生에 棘即壓之하여 不使滋長이라. 嘉言美意는 善行之種也라. 播之嗜財之心이면 財念亦即壓之하여 不使滋殖焉이라.</li><li class="trans"><strong>직역</strong>: 세상의 부를 성경은 가시나무에 비유한다. 어떤 이가 물었다. "가시는 몸을 찌르고 금전은 마음을 즐겁게 하니 두 가지의 성질이 다르지 않습니까?" 대답하였다. "가장 다르지 않다. 좋은 씨앗을 가시덤불 속에 뿌리면 싹이 나도 가시가 곧 그것을 눌러 자라지 못하게 한다. 좋은 말과 아름다운 뜻은 선행의 씨앗이다. 그것을 재물을 즐기는 마음에 뿌리면 재물 생각도 곧 그것을 눌러 자라지 못하게 한다."</li><li class="trans"><strong>의역</strong>: 재물은 가시덤불처럼 선행의 싹을 눌러 자라지 못하게 한다. (마태오복음 13장 22절의 씨 뿌리는 비유와 통함)</li><li class="gram"><strong>구문</strong><ul><li><code>A之爲B</code>: "A를 B로 삼다". <code>世富者, 聖經譬之爲荆棘</code>: 목적어 도치.</li><li><code>不使滋長</code>: "자라지 못하게 하다".</li><li><code>嘉種</code> ↔ <code>嘉言美意</code>: 비유와 본뜻.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>荆</td><td>형</td><td>가시나무</td></tr><tr><td>棘</td><td>극</td><td>가시</td></tr><tr><td>娛</td><td>오</td><td>즐기다</td></tr><tr><td>播</td><td>파</td><td>뿌리다</td></tr><tr><td>叢</td><td>총</td><td>떨기</td></tr><tr><td>壓</td><td>압</td><td>누르다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>104~107</h3>
+<blockquote><strong>夫棘以鋭刺刺身, 財以惡念刺心. 人入棘地, 鮮不受害. 非害爾身, 必搏爾衣.” 交於富者, 非攫我室, 必奪我田, 未嘗不受損焉.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 부극이예자자신, 재이악념자심. 인입극지, 선불수해. 비해이신, 필박이의. 교어부자, 비확아실, 필탈아전, 미상불수손언.</li><li class="read"><strong>현토</strong>: 夫棘以鋭刺刺身하고 財以惡念刺心이라. 人入棘地면 鮮不受害라. 非害爾身이면 必搏爾衣라 하니라. 交於富者는 非攫我室이면 必奪我田하니 未嘗不受損焉이라.</li><li class="trans"><strong>직역</strong>: 가시는 날카로운 가시로 몸을 찌르고 재물은 악한 생각으로 마음을 찌른다. 사람이 가시밭에 들어가면 해를 받지 않는 경우가 드물다. 네 몸을 해치지 않으면 반드시 네 옷을 붙잡는다. 부자와 사귀면 내 집을 움켜 가지 않으면 반드시 내 밭을 빼앗으니 손해를 받지 않은 적이 없다.</li><li class="trans"><strong>의역</strong>: 가시는 몸을, 재물은 마음을 찌른다. 부자와 가까이하면 손해를 입는다.</li><li class="gram"><strong>구문</strong><ul><li><code>A以B刺C</code>: "A가 B로 C를 찌른다". 앞뒤 대구로 비유와 본뜻.</li><li><code>非A, 必B</code>: "A가 아니면 반드시 B".</li><li><code>未嘗不A</code>: "A하지 않은 적이 없다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>鋭</td><td>예</td><td>날카롭다</td></tr><tr><td>刺</td><td>자</td><td>찌르다</td></tr><tr><td>鮮</td><td>선</td><td>드물다</td></tr><tr><td>搏</td><td>박</td><td>잡다</td></tr><tr><td>攫</td><td>확</td><td>움켜쥐다</td></tr><tr><td>損</td><td>손</td><td>손해</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>108~112</h3>
+<blockquote><strong>夫棘申手取之, 不傷也. 曲掌握之, 乃傷矣. 握愈固, 傷亦愈深. 財者, 申手散施, 無害有益. 惟固握不捨, 乃無其益而受其害焉.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 부극신수취지, 불상야. 곡장악지, 내상의. 악유고, 상역유심. 재자, 신수산시, 무해유익. 유고악불사, 내무기익이수기해언.</li><li class="read"><strong>현토</strong>: 夫棘申手取之면 不傷也라. 曲掌握之면 乃傷矣라. 握愈固면 傷亦愈深이라. 財者는 申手散施하면 無害有益이라. 惟固握不捨하면 乃無其益而受其害焉이라.</li><li class="trans"><strong>직역</strong>: 가시는 손을 펴서 잡으면 다치지 않는다. 손바닥을 굽혀 쥐면 다친다. 쥐는 것이 단단할수록 상처도 더 깊다. 재물은 손을 펴서 나누어 베풀면 해가 없고 이익이 있다. 오직 굳게 쥐고 놓지 않을 때에야 그 이익은 없고 그 해를 받는다.</li><li class="trans"><strong>의역</strong>: 가시도 재물도 펴서 잡으면 괜찮고 움켜쥐면 다친다. 쥐지 말고 베풀라.</li><li class="gram"><strong>구문</strong><ul><li><code>A則B, C則D</code>: "A하면 B, C하면 D". 손을 펴는 것과 쥐는 것의 대비.</li><li><code>握愈固, 傷亦愈深</code>: "쥐는 것이 굳을수록 상처도 깊다".</li><li><code>申手散施</code>: 편머리 <code>握固</code>와 대비되는 베풂.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>申</td><td>신</td><td>펴다</td></tr><tr><td>曲</td><td>곡</td><td>굽히다</td></tr><tr><td>掌</td><td>장</td><td>손바닥</td></tr><tr><td>握</td><td>악</td><td>쥐다</td></tr><tr><td>散</td><td>산</td><td>흩다</td></tr><tr><td>施</td><td>시</td><td>베풀다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>113~117</h3>
+<blockquote><strong>夫毒螫多匿於棘域, 倚棘爲城. 諸凡罪汚, 俱聚於貪心, 亦倚富爲城. 人欲恣肆妄行, 得財爲之使, 最便無忌憚矣. 故曰: “富人所爲惡, 使貧人得爲之, 獄不足容罪人焉.” 經曰: “富恣惡而尙嚇, 貧蒙害而反噤.”</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 부독석다닉어극역, 의극위성. 제범죄오, 구취어탐심, 역의부위성. 인욕자사망행, 득재위지사, 최편무기탄의. 고왈: "부인소위악, 사빈인득위지, 옥부족용죄인언." 경왈: "부자악이상혁, 빈몽해이반금."</li><li class="read"><strong>현토</strong>: 夫毒螫多匿於棘域하고 倚棘爲城이라. 諸凡罪汚가 俱聚於貪心하니 亦倚富爲城이라. 人欲恣肆妄行에 得財爲之使하면 最便無忌憚矣라. 故曰 富人所爲惡을 使貧人得爲之면 獄不足容罪人焉이라 하니라. 經曰 富恣惡而尙嚇하고 貧蒙害而反噤이라 하니라.</li><li class="trans"><strong>직역</strong>: 독충은 가시덤불에 많이 숨고 가시덤불을 의지해 성으로 삼는다. 모든 죄와 더러움이 탐욕스러운 마음에 모이니 역시 부를 의지해 성으로 삼는다. 사람이 방자하게 함부로 행하고자 할 때 재물을 얻어 부리면 가장 편하여 거리낌이 없다. 그러므로 말한다. "부자가 저지르는 악을 가난한 이가 하게 한다면 감옥이 죄인을 다 담기에 부족할 것이다." 성경에 말하였다. "부자는 악을 마음대로 하고도 오히려 큰소리치고, 가난한 이는 해를 입고도 도리어 입을 다문다."</li><li class="trans"><strong>의역</strong>: 부는 죄의 성채이다. 부자는 악을 저질러도 큰소리치고 가난한 이는 억울해도 말을 못 한다.</li><li class="gram"><strong>구문</strong><ul><li><code>倚A爲城</code>: "A를 의지해 성으로 삼다". 독충과 죄악의 대구.</li><li><code>得財爲之使</code>: "재물을 얻어 부리다".</li><li><code>A而尙B, C而反D</code>: "A하고도 오히려 B, C하고도 도리어 D". 대구.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>螫</td><td>석</td><td>쏘다</td></tr><tr><td>倚</td><td>의</td><td>의지하다</td></tr><tr><td>肆</td><td>사</td><td>방자하다</td></tr><tr><td>忌</td><td>기</td><td>꺼리다</td></tr><tr><td>憚</td><td>탄</td><td>꺼리다</td></tr><tr><td>噤</td><td>금</td><td>입을 다물다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>118~120</h3>
+<blockquote><strong>富者有言, 人盡讃美之. 貧者發口, 則衆誰何? 故財害至多, 乃其牽人爲惡, 令無所忌, 此害最大矣.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 부자유언, 인진찬미지. 빈자발구, 즉중수하? 고재해지다, 내기견인위악, 령무소기, 차해최대의.</li><li class="read"><strong>현토</strong>: 富者有言이면 人盡讃美之라. 貧者發口면 則衆誰何오? 故財害至多하나 乃其牽人爲惡하여 令無所忌가 此害最大矣라.</li><li class="trans"><strong>직역</strong>: 부자가 말하면 사람들이 모두 칭찬한다. 가난한 이가 입을 열면 여러 사람이 "누구냐?" 하고 묻는다. 그러므로 재물의 해는 지극히 많으나 사람을 끌어 악을 하게 하고 거리낌이 없게 하는 이것이 가장 큰 해이다.</li><li class="trans"><strong>의역</strong>: 부자는 말하면 칭찬받고 가난한 이는 말해도 무시된다. 재물의 가장 큰 해는 악을 거리낌 없이 하게 하는 것이다.</li><li class="gram"><strong>구문</strong><ul><li><code>衆誰何</code>: "여러 사람이 누구냐고 한다". 무시하는 반응.</li><li><code>令無所忌</code>: "거리낌이 없게 하다".</li><li><code>A至多, 乃B, 此害最大</code>: "A는 지극히 많으나 곧 B가 가장 큰 해".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>讃</td><td>찬</td><td>기리다</td></tr><tr><td>誰何</td><td>수하</td><td>누구냐</td></tr><tr><td>牽</td><td>견</td><td>끌다</td></tr><tr><td>忌</td><td>기</td><td>꺼리다</td></tr><tr><td>害</td><td>해</td><td>해</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>재물은 가시나무와 같아 선행의 싹을 눌러 자라지 못하게 하고 마음을 찌릅니다. 가시나무는 펴서 잡으면 해가 없고 움켜쥐면 다치듯 재물도 베풀면 이롭고 움켜쥐면 해롭습니다. 재물은 죄의 성채가 되어 악을 거리낌 없이 하게 하는 것이 가장 큰 해입니다.</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>倚A爲B</td><td>A를 의지해 B로 삼다</td><td>113</td></tr><tr><td>非A, 必B</td><td>A가 아니면 반드시 B</td><td>106</td></tr><tr><td>A則B, C則D</td><td>A하면 B, C하면 D</td><td>108</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li>가시나무와 재물의 같은 점은?</li><li>재물의 가장 큰 해는?</li></ol>
+<h2 id="s7">3.7 재물은 가시나무와 같다 (2)</h2>
+<div class="card"><h3>121~125</h3>
+<blockquote><strong>夫棘者, 刺時痛, 不除之愈痛, 除時又更愈痛. 財聚時未必義也, 故多險多難, 心固不安矣. 既得之, 未必保也, 故甚憂甚勞, 心尤不安焉. 不幸而失, 傷心之痛更甚焉. 故曰: “財得時生假樂, 失時遺眞憂.”</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 부극자, 자시통, 불제지유통, 제시우갱유통. 재취시미필의야, 고다험다난, 심고불안의. 기득지, 미필보야, 고심우심로, 심우불안언. 불행이실, 상심지통갱심언. 고왈: "재득시생가락, 실시유진우."</li><li class="read"><strong>현토</strong>: 夫棘者는 刺時痛하고 不除之愈痛하고 除時又更愈痛이라. 財聚時未必義也라 故多險多難하여 心固不安矣라. 既得之하여도 未必保也라 故甚憂甚勞하여 心尤不安焉이라. 不幸而失하면 傷心之痛更甚焉이라. 故曰 財得時生假樂이요 失時遺眞憂라 하니라.</li><li class="trans"><strong>직역</strong>: 가시는 찔릴 때 아프고 빼지 않으면 더 아프고 뺄 때에도 또 더 아프다. 재물은 모을 때 반드시 의롭지는 않으므로 위험과 어려움이 많아 마음이 본래 불안하다. 이미 얻어도 반드시 지킬 수 있는 것은 아니므로 매우 근심하고 수고하여 마음이 더욱 불안하다. 불행히 잃으면 마음 상하는 아픔이 더욱 심하다. 그러므로 말한다. "재물은 얻을 때 거짓 즐거움을 낳고 잃을 때 참 근심을 남긴다."</li><li class="trans"><strong>의역</strong>: 재물은 모을 때·얻은 뒤·잃을 때 모두 아프다. 얻을 때의 즐거움은 거짓이고 잃을 때의 근심은 참이다.</li><li class="gram"><strong>구문</strong><ul><li><code>刺時痛, 不除之愈痛, 除時又更愈痛</code>: 세 단계로 아픔이 늘어납니다.</li><li><code>財聚時…, 既得之…, 不幸而失…</code>: 시간 순서의 삼단. 앞의 3.1 (《伏傲》1.77)과 같은 구조입니다.</li><li><code>生假樂</code>, <code>遺眞憂</code>: 거짓 즐거움과 참 근심의 대구.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>除</td><td>제</td><td>빼다</td></tr><tr><td>險</td><td>험</td><td>위험</td></tr><tr><td>保</td><td>보</td><td>지키다</td></tr><tr><td>勞</td><td>로</td><td>수고</td></tr><tr><td>假</td><td>가</td><td>거짓</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>126~131</h3>
+<blockquote><strong>聖百爾納曰: “謀財者, 聚時甚勞, 得時甚憂, 失時甚痛. 矧務聚財而不犯義者鮮焉.” 聖亞吾斯丁亦曰: “富者有益遂有損. 益於籯, 損於心. 得衣失仁, 增金毀義. 故富者非惡人, 必惡人之苗裔矣.”</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 성백이납왈: "모재자, 취시심로, 득시심우, 실시심통. 신무취재이불범의자선언." 성아오사정역왈: "부자유익수유손. 익어영, 손어심. 득의실인, 증금훼의. 고부자비악인, 필악인지묘예의."</li><li class="read"><strong>현토</strong>: 聖百爾納曰 謀財者는 聚時甚勞하고 得時甚憂하고 失時甚痛이라. 矧務聚財而不犯義者鮮焉이라 하니라. 聖亞吾斯丁亦曰 富者有益遂有損이라. 益於籯이나 損於心이라. 得衣失仁하고 增金毀義라. 故富者非惡人이라도 必惡人之苗裔矣라 하니라.</li><li class="trans"><strong>직역</strong>: 성 베르나르도가 말하였다. "재물을 꾀하는 이는 모을 때 매우 수고하고 얻을 때 매우 근심하고 잃을 때 매우 아프다. 하물며 재물을 모으는 데 힘쓰면서 의를 범하지 않는 이는 드물다." 성 아우구스티노도 말하였다. "부자는 이익이 있으면 곧 손실이 있다. 곳간에는 이익이나 마음에는 손실이다. 옷을 얻고 어짊을 잃으며 금을 늘리고 의를 허문다. 그러므로 부자는 악인이 아니라도 반드시 악인의 후손이다."</li><li class="trans"><strong>의역</strong>: 부는 곳간을 채우고 마음을 비운다. 의를 범하지 않고 재물을 모으는 이는 드물다.</li><li class="gram"><strong>구문</strong><ul><li><code>矧A而不B者鮮</code>: "하물며 A하면서 B하지 않는 이는 드물다".</li><li><code>益於A, 損於B</code>: "A에서는 이익, B에서는 손해".</li><li><code>得衣失仁, 增金毀義</code>: 같은 글자 수 대구. <code>非惡人, 必惡人之苗裔</code>: ⚠ "악인은 아니라도 반드시 악인의 후손"으로 읽었으나 뜻이 날카로워 확인이 필요합니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>謀</td><td>모</td><td>꾀하다</td></tr><tr><td>籯</td><td>영</td><td>곳간(광주리)</td></tr><tr><td>毀</td><td>훼</td><td>허물다</td></tr><tr><td>苗</td><td>묘</td><td>싹</td></tr><tr><td>裔</td><td>예</td><td>후손</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>132~135</h3>
+<blockquote><strong>棘者通身平潤, 惟末鋭能刺. 好財者身命存時, 視財甚平潤懿美. 至其末命, 財不我隨, 獨聚財之罪我隨, 乃覺其刺焉. 經曰: “安於其財者, 死念最苦.”</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 극자통신평윤, 유말예능자. 호재자신명존시, 시재심평윤의미. 지기말명, 재불아수, 독취재지죄아수, 내각기자언. 경왈: "안어기재자, 사념최고."</li><li class="read"><strong>현토</strong>: 棘者는 通身平潤하고 惟末鋭能刺라. 好財者는 身命存時에 視財甚平潤懿美라. 至其末命에 財不我隨하고 獨聚財之罪我隨하니 乃覺其刺焉이라. 經曰 安於其財者는 死念最苦라 하니라.</li><li class="trans"><strong>직역</strong>: 가시는 온몸이 평평하고 윤기가 있으나 오직 끝이 날카로워 찌른다. 재물을 좋아하는 이는 목숨이 있을 때 재물을 매우 평평하고 윤기 있고 아름답게 본다. 마지막 목숨에 이르러서는 재물은 나를 따르지 않고 오직 재물을 모은 죄만 나를 따르니 비로소 그 가시를 깨닫는다. 성경에 말하였다. "자기 재물에 안주하는 이는 죽을 때의 생각이 가장 괴롭다."</li><li class="trans"><strong>의역</strong>: 가시나무는 끝에서만 찌른다. 재물도 죽을 때에야 가시임이 드러난다.</li><li class="gram"><strong>구문</strong><ul><li><code>通身A, 惟末B</code>: "온몸은 A하나 오직 끝이 B".</li><li><code>至其末命</code>: "마지막 목숨에 이르러". <code>末命</code>은 임종.</li><li><code>財不我隨, 罪我隨</code>: "재물은 나를 따르지 않고 죄가 나를 따른다". 목적어 도치.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>通</td><td>통</td><td>온</td></tr><tr><td>潤</td><td>윤</td><td>윤기</td></tr><tr><td>懿</td><td>의</td><td>아름답다</td></tr><tr><td>隨</td><td>수</td><td>따르다</td></tr><tr><td>覺</td><td>각</td><td>깨닫다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>136~139</h3>
+<blockquote><strong>夫童兒相戲, 藏棘于奇花之中. 見花者輒嗅, 方嗅, 輒受其刺, 爲童兒笑矣. 邪魔挾財以戲人多矣. 顯其美色, 而匿其利刺.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 부동아상희, 장극우기화지중. 견화자첩후, 방후, 첩수기자, 위동아소의. 사마협재이희인다의. 현기미색, 이닉기이자.</li><li class="read"><strong>현토</strong>: 夫童兒相戲에 藏棘于奇花之中이라. 見花者輒嗅하다가 方嗅에 輒受其刺하여 爲童兒笑矣라. 邪魔挾財以戲人多矣라. 顯其美色하고 而匿其利刺라.</li><li class="trans"><strong>직역</strong>: 아이들이 서로 장난할 때 가시를 기이한 꽃 속에 감추어 둔다. 꽃을 본 이는 곧 냄새를 맡다가 막 맡으면 곧 그 가시에 찔려 아이들의 웃음거리가 된다. 마귀가 재물을 끼고 사람을 희롱하는 일이 많다. 그 아름다운 빛깔은 드러내고 그 날카로운 가시는 숨긴다.</li><li class="trans"><strong>의역</strong>: 꽃 속에 가시를 숨긴 아이들의 장난처럼 마귀는 재물의 아름다운 빛만 보이고 가시는 숨긴다.</li><li class="gram"><strong>구문</strong><ul><li><code>爲A所B</code>가 아니라 <code>爲童兒笑</code>: "아이들에게 웃음거리가 되다". <code>爲A笑</code>는 "A에게 웃음을 당하다".</li><li><code>方A, 輒B</code>: "막 A하면 곧 B".</li><li><code>挾財以戲人</code>: "재물을 끼고 사람을 희롱하다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>戲</td><td>희</td><td>희롱하다</td></tr><tr><td>藏</td><td>장</td><td>감추다</td></tr><tr><td>嗅</td><td>후</td><td>냄새 맡다</td></tr><tr><td>挾</td><td>협</td><td>끼다</td></tr><tr><td>匿</td><td>닉</td><td>숨기다</td></tr><tr><td>顯</td><td>현</td><td>드러내다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>140~143</h3>
+<blockquote><strong>故聖經稱財爲誑財. 所顯一, 所伏又一. 所許一, 所與又一. 許豐足而與心貧, 許安樂而與心憂, 許光榮而與以多罪之辱, 許爲人欽愛, 而與以爲衆所厭惡, 許永久我從, 而與以善脱能遁逃.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 고성경칭재위광재. 소현일, 소복우일. 소허일, 소여우일. 허풍족이여심빈, 허안락이여심우, 허광영이여이다죄지욕, 허위인흠애, 이여이위중소염오, 허영구아종, 이여이선탈능둔도.</li><li class="read"><strong>현토</strong>: 故聖經稱財爲誑財라. 所顯一이요 所伏又一이라. 所許一이요 所與又一이라. 許豐足而與心貧하고 許安樂而與心憂하고 許光榮而與以多罪之辱하고 許爲人欽愛로되 而與以爲衆所厭惡하고 許永久我從으로되 而與以善脱能遁逃라.</li><li class="trans"><strong>직역</strong>: 그러므로 성경은 재물을 속이는 재물이라 일컫는다. 드러내는 것이 하나이고 숨기는 것이 또 하나이다. 약속하는 것이 하나이고 주는 것이 또 하나이다. 풍족을 약속하고서 마음의 가난을 주고, 편안과 즐거움을 약속하고서 마음의 근심을 주고, 영광을 약속하고서 많은 죄의 욕됨을 주고, 남에게 흠모와 사랑받음을 약속하고서 뭇 사람에게 미움받음을 주고, 오래도록 나를 따르겠다고 약속하고서 잘 벗어나고 잘 달아남을 준다.</li><li class="trans"><strong>의역</strong>: 재물은 약속과 실제가 정반대이다. 풍족을 약속하고 마음의 가난을 준다. (루카복음 16장 11절의 "불의한 재물")</li><li class="gram"><strong>구문</strong><ul><li><code>所顯一, 所伏又一</code>: "드러낸 것이 하나, 숨긴 것이 또 하나". 앞 문단의 꽃과 가시를 이어받습니다.</li><li><code>許A而與B</code>: "A를 약속하고 B를 준다". 다섯 번 반복되어 재물의 속임수를 나열.</li><li><code>誑財</code>: "속이는 재물". 성경의 "불의한 재물"을 옮긴 말로 보입니다. ⚠</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>誑</td><td>광</td><td>속이다</td></tr><tr><td>許</td><td>허</td><td>약속하다</td></tr><tr><td>與</td><td>여</td><td>주다</td></tr><tr><td>厭</td><td>염</td><td>싫어하다</td></tr><tr><td>脱</td><td>탈</td><td>벗어나다</td></tr><tr><td>遁</td><td>둔</td><td>달아나다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>144~146</h3>
+<blockquote><strong>未得時, 許助我以爲善以救人. 既得時, 乃誘我於惡而害人矣. 夫財至今, 世世戲人, 無有窮已, 而人盡信之慕之, 哀哉!</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 미득시, 허조아이위선이구인. 기득시, 내유아어악이해인의. 부재지금, 세세희인, 무유궁이, 이인진신지모지, 애재!</li><li class="read"><strong>현토</strong>: 未得時에는 許助我以爲善以救人이라. 既得時에는 乃誘我於惡而害人矣라. 夫財至今에 世世戲人하여 無有窮已로되 而人盡信之慕之하니 哀哉라.</li><li class="trans"><strong>직역</strong>: 얻기 전에는 나를 도와 선을 행하고 남을 구하게 해 주겠다고 약속한다. 얻고 나면 도리어 나를 악으로 꾀어 남을 해치게 한다. 재물은 지금에 이르도록 대대로 사람을 희롱하여 끝이 없는데 사람들은 모두 그것을 믿고 사모하니 슬프다.</li><li class="trans"><strong>의역</strong>: 얻기 전의 약속(선과 구제)과 얻은 뒤의 실제(악과 해침)가 반대이다. 그런데도 사람들은 재물을 믿는다.</li><li class="gram"><strong>구문</strong><ul><li><code>未得時, 許…. 既得時, 乃…</code>: 시간의 대비로 약속의 배신을 보입니다.</li><li><code>無有窮已</code>: "끝이 없다".</li><li><code>而人盡信之慕之</code>: "그런데도 사람들은 모두 그것을 믿고 사모한다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>誘</td><td>유</td><td>꾀다</td></tr><tr><td>窮</td><td>궁</td><td>다하다</td></tr><tr><td>已</td><td>이</td><td>그치다</td></tr><tr><td>慕</td><td>모</td><td>사모하다</td></tr><tr><td>哀</td><td>애</td><td>슬프다</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>재물은 모을 때·얻은 뒤·잃을 때 모두 가시처럼 마음을 찌르고, 마지막 숨이 닿을 때에야 그 가시를 깨닫습니다. 마귀는 꽃 속에 가시를 숨기듯 재물의 빛만 보이며, 풍족을 약속하고 마음의 가난을, 영광을 약속하고 죄의 욕됨을 줍니다.</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>許A而與B</td><td>A를 약속하고 B를 준다</td><td>143</td></tr><tr><td>A於B, C於D</td><td>A에서는 B, C에서는 D</td><td>129</td></tr><tr><td>通身A, 惟末B</td><td>온몸은 A하나 끝만 B</td><td>132</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li>재물이 가시나무와 같다는 마지막 비유는?</li><li>재물은 얻기 전과 얻은 뒤에 각각 어떻게 말하고 행동합니까?</li></ol>
+<h2 id="s8">3.8~3.9 부는 덕을 해치고 참복이 되지 못한다</h2>
+<div class="card"><h3>147~152</h3>
+<blockquote><strong>一人貧而慈, 有所得, 盡以施人. 一賢者慕其德曰: “此人財薄, 能救人. 財厚更何如?” 時乞天主增其財, 使廣濟人. 一日聞有天語曰: “我增彼財, 爾能保任其德乎?” 賢者願保任之, 天主輒予大富.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 일인빈이자, 유소득, 진이시인. 일현자모기덕왈: "차인재박, 능구인. 재후갱하여?" 시걸천주증기재, 사광제인. 일일문유천어왈: "아증피재, 이능보임기덕호?" 현자원보임지, 천주첩여대부.</li><li class="read"><strong>현토</strong>: 一人貧而慈하여 有所得이면 盡以施人이라. 一賢者慕其德曰 此人財薄이로되 能救人하니 財厚更何如오 하고. 時乞天主增其財하여 使廣濟人이라. 一日聞有天語曰 我增彼財하면 爾能保任其德乎아 하시니 賢者願保任之라 天主輒予大富라.</li><li class="trans"><strong>직역</strong>: 한 사람이 가난하면서도 자애로워 얻는 것이 있으면 모두 남에게 베풀었다. 한 현자가 그 덕을 사모하여 말하였다. "이 사람은 재물이 적은데도 남을 구하니 재물이 많으면 더 어떻겠는가?" 이에 천주께 그의 재물을 늘려 널리 사람을 구제하게 해 달라고 빌었다. 어느 날 하늘의 말씀을 들었다. "내가 저이의 재물을 늘려 주면 네가 그의 덕을 보증할 수 있겠느냐?" 현자가 보증하기를 원하니 천주께서 곧 큰 부를 주셨다.</li><li class="trans"><strong>의역</strong>: 가난하나 자애로운 사람을 위해 현자가 부를 빌고 그 덕을 보증한다.</li><li class="gram"><strong>구문</strong><ul><li><code>財薄, 能救人. 財厚更何如</code>: "재물이 적은데도 남을 구하니 재물이 많으면 더 어떻겠는가".</li><li><code>保任</code>: "보증하고 책임지다".</li><li><code>使廣濟人</code>: "널리 사람을 구제하게 하다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>慈</td><td>자</td><td>자애롭다</td></tr><tr><td>慕</td><td>모</td><td>사모하다</td></tr><tr><td>乞</td><td>걸</td><td>빌다</td></tr><tr><td>濟</td><td>제</td><td>구제하다</td></tr><tr><td>保</td><td>보</td><td>보증하다</td></tr><tr><td>任</td><td>임</td><td>맡다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>153~155</h3>
+<blockquote><strong>是人既富, 恐或謀之, 遂徙居京都, 與豪貴伍. 前日之善念慈行, 悉如遺跡矣. 賢者往, 欲勸化之, 其僕侮辱屏逐焉.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 시인기부, 공혹모지, 수사거경도, 여호귀오. 전일지선념자행, 실여유적의. 현자왕, 욕권화지, 기복모욕병축언.</li><li class="read"><strong>현토</strong>: 是人既富에 恐或謀之하여 遂徙居京都하고 與豪貴伍라. 前日之善念慈行이 悉如遺跡矣라. 賢者往하여 欲勸化之한대 其僕侮辱屏逐焉이라.</li><li class="trans"><strong>직역</strong>: 이 사람이 이미 부유해지자 혹시 누가 자기를 해칠까 두려워하여 마침내 서울로 옮겨 살고 세도가와 한패가 되었다. 지난날의 선한 생각과 자애로운 행실은 모두 지나간 자취처럼 되었다. 현자가 찾아가 권하여 교화하려 하자 그의 종이 모욕하고 물리쳐 내쫓았다.</li><li class="trans"><strong>의역</strong>: 부유해지자 그는 선한 마음을 잃고 세도가가 되어 현자까지 내쫓는다.</li><li class="gram"><strong>구문</strong><ul><li><code>與豪貴伍</code>: "호족·귀족과 같은 무리가 되다".</li><li><code>悉如遺跡</code>: "모두 남겨진 자취처럼 되다". 이미 지나가 버린 일처럼 없어짐.</li><li><code>欲勸化之</code>: "권하여 교화하려 하다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>徙</td><td>사</td><td>옮기다</td></tr><tr><td>豪</td><td>호</td><td>호걸</td></tr><tr><td>伍</td><td>오</td><td>무리</td></tr><tr><td>遺跡</td><td>유적</td><td>남은 자취</td></tr><tr><td>侮</td><td>모</td><td>업신여기다</td></tr><tr><td>屏</td><td>병</td><td>물리치다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>156~159</h3>
+<blockquote><strong>憂甚, 聞天語曰: “爾既使之得富, 又保任其德,非爾過乎? 是後所愛人, 勿求得富乃可.” 賢者復乞天主去其財. 是人失財, 善念慈行如初.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 우심, 문천어왈: "이기사지득부, 우보임기덕, 비이과호? 시후소애인, 물구득부내가." 현자부걸천주거기재. 시인실재, 선념자행여초.</li><li class="read"><strong>현토</strong>: 憂甚이라 聞天語曰 爾既使之得富하고 又保任其德하니 非爾過乎아? 是後所愛人을 勿求得富라야 乃可라 하시니라. 賢者復乞天主去其財라. 是人失財하니 善念慈行如初라.</li><li class="trans"><strong>직역</strong>: 현자가 몹시 근심하자 하늘의 말씀이 들렸다. "네가 이미 그가 부유해지게 하고 또 그의 덕을 보증했으니 네 잘못이 아니냐? 이후로 사랑하는 사람을 위해서는 부유해지기를 구하지 않아야 옳다." 현자가 다시 천주께 그의 재물을 거두어 달라고 빌었다. 이 사람이 재물을 잃으니 선한 생각과 자애로운 행실이 처음과 같아졌다.</li><li class="trans"><strong>의역</strong>: 사랑하는 사람이 부유해지기를 구하지 말라. 재물을 잃으니 선이 돌아왔다.</li><li class="gram"><strong>구문</strong><ul><li><code>勿求A乃可</code>: "A를 구하지 않아야 옳다".</li><li><code>非爾過乎</code>: "네 잘못이 아니냐". 반어.</li><li><code>如初</code>: "처음과 같다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>憂</td><td>우</td><td>근심하다</td></tr><tr><td>復</td><td>부</td><td>다시</td></tr><tr><td>去</td><td>거</td><td>거두다</td></tr><tr><td>失</td><td>실</td><td>잃다</td></tr><tr><td>初</td><td>초</td><td>처음</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>160~162</h3>
+<blockquote><strong>亞利斯多者, 古名師也. 西國之爲格物窮理之學者宗焉. 彼論人之眞福何在, 先定不在世富, 何也?</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 아리사다자, 고명사야. 서국지위격물궁리지학자종언. 피론인지진복하재, 선정부재세부, 하야?</li><li class="read"><strong>현토</strong>: 亞利斯多者는 古名師也라. 西國之爲格物窮理之學者宗焉이라. 彼論人之眞福何在에 先定不在世富하니 何也오?</li><li class="trans"><strong>직역</strong>: 아리스토텔레스는 옛날의 이름난 스승이었다. 서양에서 사물을 연구하고 이치를 궁구하는 학문을 하는 이들이 그를 으뜸으로 삼는다. 그가 사람의 참복이 어디에 있는지를 논할 때 먼저 세상의 부에 있지 않다고 정하였는데 왜인가?</li><li class="trans"><strong>의역</strong>: 아리스토텔레스는 참복이 세상 부에 있지 않다고 먼저 단정한다. (亞利斯多=아리스토텔레스, 기준본 괄호 주)</li><li class="gram"><strong>구문</strong><ul><li><code>西國之爲A學者宗焉</code>: "서양에서 A 학문을 하는 이들이 그를 우러른다".</li><li><code>格物窮理</code>: 성리학에서 쓰는 말을 서학의 학문(철학·자연학)에 쓴 것입니다.</li><li><code>先定不在世富, 何也</code>: 자문자답의 시작.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>師</td><td>사</td><td>스승</td></tr><tr><td>宗</td><td>종</td><td>으뜸으로 삼다</td></tr><tr><td>窮</td><td>궁</td><td>궁구하다</td></tr><tr><td>理</td><td>리</td><td>이치</td></tr><tr><td>定</td><td>정</td><td>정하다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>163~167</h3>
+<blockquote><strong>眞福者, 必我身心保有之. 人所以謂之富者, 乃在用財. 故富之美福, 弗在保有, 反在散用. 不在得於我, 反在離於我. 安可謂我之眞福哉?</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 진복자, 필아신심보유지. 인소이위지부자, 내재용재. 고부지미복, 불재보유, 반재산용. 부재득어아, 반재리어아. 안가위아지진복재?</li><li class="read"><strong>현토</strong>: 眞福者는 必我身心保有之라. 人所以謂之富者는 乃在用財라. 故富之美福은 弗在保有하고 反在散用이라. 不在得於我하고 反在離於我라. 安可謂我之眞福哉아?</li><li class="trans"><strong>직역</strong>: 참복이란 반드시 내 몸과 마음이 지니고 있는 것이다. 사람들이 부유하다고 하는 까닭은 재물을 쓰는 데 있다. 그러므로 부의 아름다운 복은 지니는 데 있지 않고 도리어 흩어 쓰는 데 있다. 나에게 얻어지는 데 있지 않고 도리어 나에게서 떠나는 데 있다. 그러니 어찌 나의 참복이라 할 수 있겠는가?</li><li class="trans"><strong>의역</strong>: 참복은 몸과 마음에 보존되는 것인데, 부의 복은 쓰고 흩어야 생긴다. 나에게서 떠나는 것이 어찌 참복인가.</li><li class="gram"><strong>구문</strong><ul><li><code>A者, 必B之</code>: "A란 반드시 B가 지니는 것".</li><li><code>不在A, 反在B</code>: "A에 있지 않고 도리어 B에 있다". 두 번 반복.</li><li><code>安可謂…哉</code>: "어찌 …라 할 수 있겠는가".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>保</td><td>보</td><td>지니다</td></tr><tr><td>散</td><td>산</td><td>흩다</td></tr><tr><td>離</td><td>리</td><td>떠나다</td></tr><tr><td>美</td><td>미</td><td>아름답다</td></tr><tr><td>福</td><td>복</td><td>복</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>한 사람의 부를 빌어 준 현자의 이야기는 부가 사람의 덕을 해치고 재물을 잃으니 선이 돌아왔음을 보입니다. 아리스토텔레스는 참복이란 몸과 마음이 보존하는 것인데 부의 복은 쓰고 떠나보내야 생기는 것이므로 참복이 아니라고 논합니다.</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>勿A乃可</td><td>A하지 않아야 옳다</td><td>157</td></tr><tr><td>不在A, 反在B</td><td>A에 있지 않고 도리어 B에 있다</td><td>165</td></tr><tr><td>安可謂A哉</td><td>어찌 A라 할 수 있겠는가</td><td>167</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li>현자가 부유해진 이를 위해 다시 한 일은?</li><li>아리스토텔레스가 부를 참복이 아니라고 한 까닭은?</li></ol>
+<h2 id="s9">3.10~3.11 금의 값과 부의 좁은 길</h2>
+<div class="card"><h3>168~172</h3>
+<blockquote><strong>金之貴賤, 從于人意. 去人之意, 瓦礫何殊? 是以金寶, 非因可重, 故人貴之. 徒因人貴, 故重之. 惟德不然,自有之價, 重之不增, 輕之不消.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 금지귀천, 종우인의. 거인지의, 와력하수? 시이금보, 비인가중, 고인귀지. 도인인귀, 고중지. 유덕불연, 자유지가, 중지불증, 경지불소.</li><li class="read"><strong>현토</strong>: 金之貴賤은 從于人意라. 去人之意면 瓦礫何殊리오? 是以金寶는 非因可重이라 故人貴之요 徒因人貴라 故重之라. 惟德不然하여 自有之價라 重之不增하고 輕之不消라.</li><li class="trans"><strong>직역</strong>: 금이 귀하고 천함은 사람의 뜻을 따른다. 사람의 뜻을 없애면 기와와 자갈과 무엇이 다른가? 그래서 금과 보배는 무겁게 여길 만하기 때문에 사람이 귀하게 여기는 것이 아니라 오직 사람이 귀하게 여기기 때문에 무겁게 여긴다. 덕은 그렇지 않아 스스로 지닌 값이 있어 무겁게 여겨도 늘지 않고 가볍게 여겨도 줄지 않는다.</li><li class="trans"><strong>의역</strong>: 금의 가치는 사람의 평가에 달려 있으나 덕의 가치는 평가와 무관하다.</li><li class="gram"><strong>구문</strong><ul><li><code>去A, B何殊</code>: "A를 없애면 B와 무엇이 다른가".</li><li><code>非因A, 徒因B</code>: "A 때문이 아니라 오직 B 때문".</li><li><code>重之不增, 輕之不消</code>: "무겁게 여겨도 늘지 않고 가볍게 여겨도 줄지 않는다". 대구.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>貴</td><td>귀</td><td>귀하다</td></tr><tr><td>賤</td><td>천</td><td>천하다</td></tr><tr><td>瓦</td><td>와</td><td>기와</td></tr><tr><td>礫</td><td>력</td><td>자갈</td></tr><tr><td>殊</td><td>수</td><td>다르다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>173~176</h3>
+<blockquote><strong>世間相抗立者, 相争鬪者, 分上下者, 不過於大天中一點地上耳. 有尺寸之壤, 蟻王得之, 必分邦國郡邑, 大小尊卑, 以爲寬然有餘也. 而實湫隘甚矣. 路狹, 往來者相觸故生争.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 세간상항립자, 상쟁투자, 분상하자, 불과어대천중일점지상이. 유척촌지양, 의왕득지, 필분방국군읍, 대소존비, 이위관연유여야. 이실추애심의. 노협, 왕래자상촉고생쟁.</li><li class="read"><strong>현토</strong>: 世間相抗立者와 相争鬪者와 分上下者는 不過於大天中一點地上耳라. 有尺寸之壤이어든 蟻王得之하면 必分邦國郡邑과 大小尊卑하여 以爲寬然有餘也라. 而實湫隘甚矣라. 路狹이면 往來者相觸故生争이라.</li><li class="trans"><strong>직역</strong>: 세상에서 서로 맞서 서고 서로 다투고 위아래를 나누는 이들은 큰 하늘 가운데 한 점의 땅 위에 지나지 않는다. 한 자 한 치 크기의 땅이 있는데 개미 왕이 얻으면 반드시 나라와 군·읍과 크고 작음과 높고 낮음을 나누어 넉넉하다고 여길 것이다. 그러나 실제로는 매우 좁고 낮다. 길이 좁으면 오가는 이들이 서로 부딪쳐 다툼이 생긴다.</li><li class="trans"><strong>의역</strong>: 하늘에 견주면 세상은 한 점이다. 개미 왕이 한 치 땅을 나누듯 사람도 좁은 땅에서 다툰다.</li><li class="gram"><strong>구문</strong><ul><li><code>不過於A耳</code>: "A에 지나지 않는다".</li><li><code>有A, B得之, 必C, 以爲D</code>: "A가 있어 B가 얻으면 반드시 C하고 D라 여긴다".</li><li><code>路狹, 往來者相觸故生争</code>: 다음 문단의 "세부지로심협"으로 이어지는 비유.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>抗</td><td>항</td><td>맞서다</td></tr><tr><td>蟻</td><td>의</td><td>개미</td></tr><tr><td>寬</td><td>관</td><td>넉넉하다</td></tr><tr><td>湫</td><td>추</td><td>낮다</td></tr><tr><td>隘</td><td>애</td><td>좁다</td></tr><tr><td>觸</td><td>촉</td><td>부딪치다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>177~181</h3>
+<blockquote><strong>世富之路甚狹, 如兩人相遇穴中, 非彼退, 我不得進. 世富最貧, 如一物而兩人交欲得之, 非是人無, 我不得有. 非多人貧, 我不得富. 惟德最富, 欲取者俱取而不減. 其路最寬, 欲行者俱容而不相觸.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 세부지로심협, 여양인상우혈중, 비피퇴, 아부득진. 세부최빈, 여일물이양인교욕득지, 비시인무, 아부득유. 비다인빈, 아부득부. 유덕최부, 욕취자구취이불감. 기로최관, 욕행자구용이불상촉.</li><li class="read"><strong>현토</strong>: 世富之路甚狹하니 如兩人相遇穴中이라 非彼退면 我不得進이라. 世富最貧하니 如一物而兩人交欲得之라 非是人無면 我不得有라. 非多人貧이면 我不得富라. 惟德最富하여 欲取者俱取而不減이라. 其路最寬하여 欲行者俱容而不相觸이라.</li><li class="trans"><strong>직역</strong>: 세상의 부의 길은 매우 좁아 두 사람이 굴 속에서 마주친 것과 같아서 저이가 물러나지 않으면 내가 나아갈 수 없다. 세상의 부는 가장 가난하여 하나의 물건을 두 사람이 서로 얻으려는 것과 같아서 저 사람이 없지 않으면 내가 가질 수 없다. 많은 사람이 가난하지 않으면 내가 부유할 수 없다. 오직 덕이 가장 부유하여 취하고자 하는 이가 모두 취해도 줄지 않는다. 그 길은 가장 넓어 가고자 하는 이가 모두 받아들여져도 서로 부딪치지 않는다.</li><li class="trans"><strong>의역</strong>: 세상의 부는 남이 가난해야 내가 부유한 제로섬의 좁은 길이고, 덕은 모두가 가져도 줄지 않는 넓은 길이다.</li><li class="gram"><strong>구문</strong><ul><li><code>非A, 我不得B</code>: "A가 아니면 내가 B할 수 없다". 세 번 반복.</li><li><code>欲取者俱取而不減</code>: "취하려는 이가 모두 취해도 줄지 않는다".</li><li><code>世富最貧</code> ↔ <code>惟德最富</code>: 부와 덕의 부유함이 뒤바뀝니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>穴</td><td>혈</td><td>굴</td></tr><tr><td>遇</td><td>우</td><td>만나다</td></tr><tr><td>交</td><td>교</td><td>서로</td></tr><tr><td>減</td><td>감</td><td>줄다</td></tr><tr><td>容</td><td>용</td><td>받아들이다</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>금의 값은 사람의 뜻에 달렸으나 덕의 값은 스스로 지닌 것입니다. 세상의 부는 개미 왕이 한 치 땅을 나누듯 좁은 길이어서 남이 가난해야 내가 부유한 제로섬이고, 덕은 모두가 취해도 줄지 않는 넓은 길입니다.</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>去A, B何殊</td><td>A를 없애면 B와 무엇이 다른가</td><td>169</td></tr><tr><td>非A, 我不得B</td><td>A가 아니면 내가 B할 수 없다</td><td>177</td></tr><tr><td>不過於A耳</td><td>A에 지나지 않는다</td><td>173</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li>세상의 부와 덕의 길은 어떻게 대비됩니까?</li><li>금과 덕의 값은 어떻게 다릅니까?</li></ol>
+<h2 id="s10">3.12~3.13 재물은 거짓 벗이자 흐르는 물</h2>
+<div class="card"><h3>182~184</h3>
+<blockquote><strong>世財如僞友, 安則從我, 危則遺我矣. 有人以貪吝, 積得大財. 忽遘疾畏死, 呼救于財, 不得.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 세재여위우, 안즉종아, 위즉유아의. 유인이탐린, 적득대재. 홀구질외사, 호구우재, 부득.</li><li class="read"><strong>현토</strong>: 世財如僞友하여 安則從我하고 危則遺我矣라. 有人以貪吝으로 積得大財라. 忽遘疾畏死하여 呼救于財나 不得이라.</li><li class="trans"><strong>직역</strong>: 세상의 재물은 거짓 벗과 같아서 편안하면 나를 따르고 위태로우면 나를 버린다. 어떤 사람이 탐내고 인색하게 하여 큰 재물을 쌓았다. 갑자기 병을 만나 죽음이 두려워 재물에게 구해 달라고 불렀으나 얻지 못하였다.</li><li class="trans"><strong>의역</strong>: 재물은 위급할 때 버리는 거짓 벗이다.</li><li class="gram"><strong>구문</strong><ul><li><code>A則B, C則D</code>: "A하면 B, C하면 D". 편안함과 위태로움의 대비.</li><li><code>A如僞友</code>: 앞의 3.6과 이어지는 비유.</li><li><code>呼救于財</code>: "재물에게 불러 구원을 청하다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>僞</td><td>위</td><td>거짓</td></tr><tr><td>危</td><td>위</td><td>위태롭다</td></tr><tr><td>積</td><td>적</td><td>쌓다</td></tr><tr><td>遘</td><td>구</td><td>만나다</td></tr><tr><td>疾</td><td>질</td><td>병</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>185~191</h3>
+<blockquote><strong>乃怒之曰: “無情之物! 平生愛爾事爾, 爲爾日不息, 夜不寐. 今我値患, 爾不拯我. 我去, 爾不從我, 而將從他人乎? 我必先遣爾.” 遂以散施貧人. 財既散, 而貪吝息, 死乃最安矣.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 내노지왈: "무정지물! 평생애이사이, 위이일불식, 야불매. 금아치환, 이부증아. 아거, 이부종아, 이장종타인호? 아필선견이." 수이산시빈인. 재기산, 이탐린식, 사내최안의.</li><li class="read"><strong>현토</strong>: 乃怒之曰 無情之物아 平生愛爾事爾하여 爲爾日不息하고 夜不寐라. 今我値患에 爾不拯我하고 我去에 爾不從我하니 而將從他人乎아? 我必先遣爾라 하고 遂以散施貧人이라. 財既散하니 而貪吝息하고 死乃最安矣라.</li><li class="trans"><strong>직역</strong>: 이에 재물에게 화를 내며 말하였다. "무정한 물건아! 평생 너를 사랑하고 섬겨 너를 위해 낮에 쉬지 못하고 밤에 자지 못하였다. 이제 내가 환난을 만났는데 너는 나를 구하지 못하고, 내가 떠나는데 너는 나를 따르지 않으니 장차 다른 사람을 따르겠느냐? 내가 반드시 먼저 너를 보내겠다." 그러고는 가난한 이들에게 나누어 주었다. 재물이 흩어지자 탐욕과 인색이 그치고 죽음이 가장 편안해졌다.</li><li class="trans"><strong>의역</strong>: 재물이 구해 주지 못하자 가난한 이들에게 나누어 주니 탐욕이 멎고 편히 죽었다.</li><li class="gram"><strong>구문</strong><ul><li><code>爲爾日不息, 夜不寐</code>: "너를 위해 낮에 쉬지 못하고 밤에 자지 못했다".</li><li><code>我必先遣爾</code>: "내가 반드시 먼저 너를 보내겠다". <code>遣</code>은 "보내다, 쫓아내다".</li><li><code>A既B, 而C息</code>: "A가 이미 B하니 C가 그쳤다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>拯</td><td>증</td><td>구하다</td></tr><tr><td>寐</td><td>매</td><td>잠자다</td></tr><tr><td>遣</td><td>견</td><td>보내다</td></tr><tr><td>息</td><td>식</td><td>그치다</td></tr><tr><td>安</td><td>안</td><td>편안하다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>192~194</h3>
+<blockquote><strong>爾與財不能久同居, 非財遯遺爾, 必爾圽遺財. 故世財如流水也. 先已過多方, 今及此方, 小頃則流於他方也, 不蹔留止矣.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 이여재불능구동거, 비재둔유이, 필이몰유재. 고세재여유수야. 선이과다방, 금급차방, 소경즉류어타방야, 불잠류지의.</li><li class="read"><strong>현토</strong>: 爾與財不能久同居라 非財遯遺爾면 必爾圽遺財라. 故世財如流水也라. 先已過多方하고 今及此方하여 小頃則流於他方也하여 不蹔留止矣라.</li><li class="trans"><strong>직역</strong>: 너와 재물은 오래 함께 살 수 없다. 재물이 도망쳐 너를 버리지 않으면 반드시 네가 죽어 재물을 버린다. 그러므로 세상의 재물은 흐르는 물과 같다. 이전에 이미 여러 곳을 지나 지금 이곳에 이르렀다가 잠시 뒤에는 다른 곳으로 흘러가서 잠시도 머무르지 않는다.</li><li class="trans"><strong>의역</strong>: 재물과 사람은 오래 함께 살 수 없다. 재물은 흐르는 물처럼 머물지 않는다.</li><li class="gram"><strong>구문</strong><ul><li>⚠ <code>圽</code>: 흔치 않은 글자입니다. 앞의 <code>遯</code>(도망하다)과 짝이 되어 "죽다(歿)"의 뜻으로 읽었습니다. 글자 확인이 필요합니다.</li><li><code>非A, 必B</code>: "A가 아니면 반드시 B".</li><li><code>先已過多方, 今及此方</code>: "먼저 이미 여러 곳을 지나 지금 이곳에 이르다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>遯</td><td>둔</td><td>달아나다</td></tr><tr><td>遺</td><td>유</td><td>버리다</td></tr><tr><td>流</td><td>류</td><td>흐르다</td></tr><tr><td>頃</td><td>경</td><td>잠시</td></tr><tr><td>蹔</td><td>잠</td><td>잠깐</td></tr><tr><td>留</td><td>류</td><td>머무르다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>195~197</h3>
+<blockquote><strong>未及我時, 非我水也. 及我而用, 以灌我田, 以洗我汚, 我水也. 不用而遽逝, 又非我水矣.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 미급아시, 비아수야. 급아이용, 이관아전, 이세아오, 아수야. 불용이거서, 우비아수의.</li><li class="read"><strong>현토</strong>: 未及我時엔 非我水也라. 及我而用하여 以灌我田하고 以洗我汚면 我水也라. 不用而遽逝면 又非我水矣라.</li><li class="trans"><strong>직역</strong>: 아직 내게 이르지 않았을 때는 내 물이 아니다. 내게 이르러 쓰여서 내 밭에 물을 대고 내 더러움을 씻으면 내 물이다. 쓰지 않고 곧 흘러가 버리면 또 내 물이 아니다.</li><li class="trans"><strong>의역</strong>: 물은 내게 이르러 쓰일 때만 내 것이다. 쓰지 않고 흘려보내면 내 것이 아니다.</li><li class="gram"><strong>구문</strong><ul><li><code>未及A時, 非B也</code>: "A에 이르지 않은 때는 B가 아니다".</li><li><code>及A而用, 以B, 以C, 則D也</code>: "A에 이르러 쓰여 B하고 C하면 D이다".</li><li><code>遽逝</code>: "곧 흘러가 버리다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>灌</td><td>관</td><td>물 대다</td></tr><tr><td>洗</td><td>세</td><td>씻다</td></tr><tr><td>汚</td><td>오</td><td>더럽다</td></tr><tr><td>遽</td><td>거</td><td>곧</td></tr><tr><td>逝</td><td>서</td><td>가다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>198~200</h3>
+<blockquote><strong>世財非我財, 惟經我手. 先曾已經多人, 乃今及我, 亟用以敬天主, 周人遷善, 則我財也. 匿而不用, 旋屬他人, 豈我財哉?</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 세재비아재, 유경아수. 선증이경다인, 내금급아, 극용이경천주, 주인천선, 즉아재야. 닉이불용, 선속타인, 기아재재?</li><li class="read"><strong>현토</strong>: 世財非我財라 惟經我手라. 先曾已經多人하고 乃今及我하니 亟用以敬天主하고 周人遷善이면 則我財也라. 匿而不用이면 旋屬他人하니 豈我財哉아?</li><li class="trans"><strong>직역</strong>: 세상의 재물은 내 재물이 아니라 다만 내 손을 거쳐 갈 뿐이다. 먼저 이미 많은 사람을 거쳤고 이제야 내게 이르렀으니 서둘러 써서 천주를 공경하고 남을 도와 선으로 옮기게 하면 내 재물이다. 숨겨 두고 쓰지 않으면 곧 다른 사람에게 속하니 어찌 내 재물이겠는가?</li><li class="trans"><strong>의역</strong>: 재물은 내 손을 거쳐 갈 뿐이다. 천주를 공경하고 남을 돕는 데 쓸 때만 내 재물이다.</li><li class="gram"><strong>구문</strong><ul><li><code>非A, 惟B</code>: "A가 아니라 오직 B".</li><li><code>亟用以A, B, 則C</code>: "서둘러 써서 A하고 B하면 C".</li><li><code>旋屬他人</code>: "곧 다른 사람에게 속하다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>經</td><td>경</td><td>거치다</td></tr><tr><td>亟</td><td>극</td><td>서둘러</td></tr><tr><td>周</td><td>주</td><td>돕다</td></tr><tr><td>遷</td><td>천</td><td>옮기다</td></tr><tr><td>匿</td><td>닉</td><td>숨기다</td></tr><tr><td>屬</td><td>속</td><td>속하다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>201~206</h3>
+<blockquote><strong>二人同行, 一犬從之. 當同行時, 孰爲犬主, 難識也. 視别後所從, 乃識焉. 爾居世之時, 與世同行, 世財亦從爾, 故誤謂爾財也. 别世之時, 財從世不從爾, 豈爾財? 正世財耳.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 이인동행, 일견종지. 당동행시, 숙위견주, 난식야. 시별후소종, 내식언. 이거세지시, 여세동행, 세재역종이, 고오위이재야. 별세지시, 재종세부종이, 기이재? 정세재이.</li><li class="read"><strong>현토</strong>: 二人同行에 一犬從之라. 當同行時에 孰爲犬主인지 難識也라. 視别後所從하면 乃識焉이라. 爾居世之時에 與世同行하니 世財亦從爾라 故誤謂爾財也라. 别世之時에 財從世不從爾하니 豈爾財오? 正世財耳라.</li><li class="trans"><strong>직역</strong>: 두 사람이 함께 가는데 개 한 마리가 따른다. 함께 갈 때는 누가 개의 주인인지 알기 어렵다. 헤어진 뒤 개가 따르는 쪽을 보면 비로소 안다. 네가 세상에 살 때는 세상과 함께 가므로 세상의 재물도 너를 따른다. 그래서 잘못하여 네 재물이라 한다. 세상을 떠날 때 재물은 세상을 따르고 너를 따르지 않으니 어찌 네 재물이겠는가? 바로 세상의 재물일 뿐이다.</li><li class="trans"><strong>의역</strong>: 헤어진 뒤 개가 따르는 쪽이 주인이듯, 죽을 때 재물이 따르지 않으면 내 재물이 아니다.</li><li class="gram"><strong>구문</strong><ul><li><code>孰爲犬主, 難識也</code>: "누가 개의 주인인지 알기 어렵다".</li><li><code>視A, 乃識焉</code>: "A를 보면 비로소 안다".</li><li><code>與世同行</code>: "세상과 함께 가다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>犬</td><td>견</td><td>개</td></tr><tr><td>識</td><td>식</td><td>알다</td></tr><tr><td>誤</td><td>오</td><td>잘못</td></tr><tr><td>别</td><td>별</td><td>헤어지다</td></tr><tr><td>從</td><td>종</td><td>따르다</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>재물은 위급할 때 떠나는 거짓 벗이며, 오래 함께 살 수 없는 흐르는 물입니다. 병든 부자가 재물을 가난한 이들에게 나누어 주고 탐욕이 멎어 편히 죽은 이야기와, 내 손을 거쳐 갈 뿐이라 쓸 때만 내 것이라는 가르침, 헤어진 뒤 개가 따르는 쪽이 주인이라는 비유가 이어집니다.</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>A則B, C則D</td><td>A하면 B, C하면 D</td><td>182</td></tr><tr><td>非A, 必B</td><td>A가 아니면 반드시 B</td><td>192</td></tr><tr><td>亟用以A</td><td>서둘러 써서 A하다</td><td>199</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li>병든 부자가 재물을 가난한 이에게 나눈 결과는?</li><li>개의 비유로 보인 것은?</li></ol>
+<h2 id="s11">3.14 참으로 돌볼 것은 영혼이다</h2>
+<div class="card"><h3>207~211</h3>
+<blockquote><strong>顧靈心者, 爲顧己. 顧身形者, 非顧己也, 顧己物也. 顧財者, 非顧己也, 又非顧己物也, 顧與己不相關之物也. 故君子之富, 全在其身内, 無所求於外. 外物來不增, 去不消.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 고영심자, 위고기. 고신형자, 비고기야, 고기물야. 고재자, 비고기야, 우비고기물야, 고여기불상관지물야. 고군자지부, 전재기신내, 무소구어외. 외물래부증, 거불소.</li><li class="read"><strong>현토</strong>: 顧靈心者는 爲顧己라. 顧身形者는 非顧己也요 顧己物也라. 顧財者는 非顧己也요 又非顧己物也라 顧與己不相關之物也라. 故君子之富는 全在其身内하여 無所求於外라. 外物來不增하고 去不消라.</li><li class="trans"><strong>직역</strong>: 영혼과 마음을 돌보는 것은 자기를 돌보는 것이다. 몸의 형체를 돌보는 것은 자기를 돌보는 것이 아니라 자기의 물건을 돌보는 것이다. 재물을 돌보는 것은 자기를 돌보는 것이 아니고 또 자기의 물건을 돌보는 것도 아니며 자기와 서로 관계없는 물건을 돌보는 것이다. 그러므로 군자의 부는 전부 그 몸 안에 있어 밖에서 구하는 것이 없다. 바깥 물건은 와도 늘지 않고 가도 줄지 않는다.</li><li class="trans"><strong>의역</strong>: 영혼 돌봄은 나를 돌봄, 몸 돌봄은 내 물건을 돌봄, 재물 돌봄은 나와 상관없는 것을 돌봄이다. 군자의 부는 안에 있다.</li><li class="gram"><strong>구문</strong><ul><li><code>A者, 爲B. C者, 非B也, D也</code>: 세 단계로 나를 돌보는 일의 거리가 멀어집니다.</li><li><code>又非…, 顧與己不相關之物</code>: 재물은 "내 물건"도 못 되고 "나와 관계없는 물건"이라는 강한 표현.</li><li><code>去不消</code>: "가도 줄지 않는다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>顧</td><td>고</td><td>돌보다</td></tr><tr><td>靈</td><td>령</td><td>영혼</td></tr><tr><td>形</td><td>형</td><td>형체</td></tr><tr><td>關</td><td>관</td><td>관계</td></tr><tr><td>增</td><td>증</td><td>늘다</td></tr><tr><td>消</td><td>소</td><td>줄다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>212~216</h3>
+<blockquote><strong>有貪者, 所居國爲敵國所破滅, 城焚, 其妻子死, 財物燼, 孑身幸脱. 敵國王問之有所失否. 答曰: “否. 我物悉攜我身也.” 貪財者所營, 悉在於物, 己則忘矣.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 유탐자, 소거국위적국소파멸, 성분, 기처자사, 재물신, 혈신행탈. 적국왕문지유소실부. 답왈: "부. 아물실휴아신야." 탐재자소영, 실재어물, 기즉망의.</li><li class="read"><strong>현토</strong>: 有貪者의 所居國이 爲敵國所破滅하여 城焚하고 其妻子死하고 財物燼이로되 孑身幸脱이라. 敵國王問之有所失否한대 答曰 否라 我物悉攜我身也라 하니라. 貪財者所營은 悉在於物이라 己則忘矣라.</li><li class="trans"><strong>직역</strong>: 어떤 탐욕스러운 사람이 있었는데 그가 사는 나라가 적국에게 파멸되어 성이 불타고 그의 처자가 죽고 재물이 불에 타서 홀몸으로 다행히 빠져나왔다. 적국의 왕이 그에게 잃은 것이 있느냐고 묻자 대답하였다. "없다. 내 물건은 모두 내 몸에 지니고 있다." 재물을 탐하는 이가 경영하는 것은 모두 물건에 있어 자기 자신은 잊는다.</li><li class="trans"><strong>의역</strong>: 모든 것을 잃고도 "잃은 것이 없다"고 한 사람 이야기를 들어, 탐하는 이는 자기를 잊고 물건만 돌본다고 비교한다.</li><li class="gram"><strong>구문</strong><ul><li>⚠ <code>有貪者</code>: "탐욕스러운 사람"으로 읽었으나, 이 일화의 주인공은 모든 것을 잃고도 몸에 지닌 덕을 말하는 사람이므로 <code>有貧者</code>(가난한 사람)의 오자일 수 있습니다. 확인이 필요합니다.</li><li><code>爲A所B</code>: "A에게 B를 당하다". <code>爲敵國所破滅</code>.</li><li><code>貪財者所營, 悉在於物, 己則忘矣</code>: 일화와 대비하여 이어 붙인 설명입니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>燼</td><td>신</td><td>타다</td></tr><tr><td>孑</td><td>혈</td><td>홀로</td></tr><tr><td>攜</td><td>휴</td><td>지니다</td></tr><tr><td>營</td><td>영</td><td>경영하다</td></tr><tr><td>忘</td><td>망</td><td>잊다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>217~221</h3>
+<blockquote><strong>聖亞吾斯丁曰: “絶財者, 所得則己. 若心溺於聚財之務, 則己非己.” 西有諺: “心不在其所在, 在其所愛.” 爾愛財, 爾心豈爾心? 正財心耳.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 성아오사정왈: "절재자, 소득즉기. 약심익어취재지무, 즉기비기." 서유언: "심부재기소재, 재기소애." 이애재, 이심기이심? 정재심이.</li><li class="read"><strong>현토</strong>: 聖亞吾斯丁曰 絶財者는 所得則己라 若心溺於聚財之務면 則己非己라 하니라. 西有諺 心不在其所在라 在其所愛라 하니라. 爾愛財면 爾心豈爾心이리오? 正財心耳라.</li><li class="trans"><strong>직역</strong>: 성 아우구스티노가 말하였다. "재물을 끊은 이는 얻는 것이 곧 자기이다. 만일 마음이 재물 모으는 일에 빠지면 자기가 자기가 아니다." 서양에 속담이 있다. "마음은 그가 있는 곳에 있지 않고 그가 사랑하는 곳에 있다." 네가 재물을 사랑하면 네 마음이 어찌 네 마음이겠는가? 바로 재물의 마음일 뿐이다.</li><li class="trans"><strong>의역</strong>: 재물에 빠지면 자기를 잃는다. 마음은 사랑하는 곳에 있다.</li><li class="gram"><strong>구문</strong><ul><li><code>A者, 所得則己</code>: "A한 이는 얻는 것이 곧 자기이다".</li><li><code>心不在其所在, 在其所愛</code>: "마음은 있는 곳에 있지 않고 사랑하는 곳에 있다".</li><li><code>爾心豈爾心</code>: "네 마음이 어찌 네 마음이겠는가". 반어.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>絶</td><td>절</td><td>끊다</td></tr><tr><td>溺</td><td>익</td><td>빠지다</td></tr><tr><td>諺</td><td>언</td><td>속담</td></tr><tr><td>愛</td><td>애</td><td>사랑하다</td></tr><tr><td>正</td><td>정</td><td>바로</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>222~226</h3>
+<blockquote><strong>西有一人富而貪. 身殁將殮, 有聖人闇多泥, 借以勸衆, 令輕世富, 重天德也. 向死者曰: “是人生則大富. 今死, 其靈神遽墮地獄, 爲邪魔徒. 其形心亦不在身中, 乃在銀籝中.”</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 서유일인부이탐. 신몰장렴, 유성인암다니, 차이권중, 령경세부, 중천덕야. 향사자왈: "시인생즉대부. 금사, 기영신거타지옥, 위사마도. 기형심역부재신중, 내재은영중."</li><li class="read"><strong>현토</strong>: 西有一人富而貪이라. 身殁將殮에 有聖人闇多泥借以勸衆하여 令輕世富하고 重天德也라. 向死者曰 是人生則大富라 今死에 其靈神遽墮地獄하여 爲邪魔徒라 其形心亦不在身中하고 乃在銀籝中이라 하니라.</li><li class="trans"><strong>직역</strong>: 서양에 한 사람이 부유하면서 탐욕스러웠다. 그가 죽어 염을 하려 할 때 성인 암다니(闇多泥)가 그를 빌려 사람들을 권하여 세상의 부를 가볍게 여기고 하늘의 덕을 소중히 여기게 하였다. 죽은 이를 향하여 말하였다. "이 사람은 살아서 큰 부자였다. 이제 죽자 그 영혼은 곧바로 지옥에 떨어져 마귀의 무리가 되었다. 그의 몸과 마음도 몸 안에 있지 않고 은 궤짝 안에 있다."</li><li class="trans"><strong>의역</strong>: 성인이 죽은 부자의 시신을 앞에 두고 영혼은 지옥에, 몸과 마음은 은 궤짝에 있다고 말하여 사람들을 깨우친다.</li><li class="gram"><strong>구문</strong><ul><li><code>借以勸衆</code>: "그것(시신)을 빌려 사람들을 권하다".</li><li><code>令輕A, 重B</code>: "A를 가볍게 하고 B를 중히 여기게 하다".</li><li><code>形心</code>: "몸과 마음". ⚠ 앞 문단 "마음은 사랑하는 곳에 있다"와 이어집니다. <code>闇多泥</code>는 기준본에 괄호 주가 없어 음대로 "암다니"로 두었습니다(안토니오 등 어느 성인인지 미확정, 사전 참조).</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>殮</td><td>렴</td><td>염하다</td></tr><tr><td>闇</td><td>암</td><td>어둡다(음역)</td></tr><tr><td>泥</td><td>니</td><td>진흙(음역)</td></tr><tr><td>墮</td><td>타</td><td>떨어지다</td></tr><tr><td>籝</td><td>영</td><td>궤짝</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>영혼을 돌보는 것이 참된 자기 돌봄이고, 몸은 자기의 물건, 재물은 자기와 관계없는 물건입니다. 모든 것을 잃고도 잃은 것이 없다고 한 이야기와 아우구스티노의 말, 서양 속담("마음은 사랑하는 곳에 있다")이 이어지며, 죽은 부자의 시신 앞에서 성인이 영혼은 지옥에 몸과 마음은 은 궤짝에 있다고 말합니다.</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>A者, 爲B</td><td>A하는 것은 B이다</td><td>207</td></tr><tr><td>爲A所B</td><td>A에게 B를 당하다</td><td>212</td></tr><tr><td>心不在A, 在B</td><td>마음은 A에 있지 않고 B에 있다</td><td>219</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li>재물을 돌보는 것은 무엇을 돌보는 일이라고 했습니까?</li><li>서양 속담에서 마음이 있는 곳은?</li></ol>
+<h2 id="s12">3.15~3.16 부는 꿈이고 짐이다</h2>
+<div class="card"><h3>227~230</h3>
+<blockquote><strong>世富如夢焉. 謂富者非眞, 惟夢耳. 饑渴者, 寐則夢食飲珍味旨酒. 醒焉饑渴如初.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 세부여몽언. 위부자비진, 유몽이. 기갈자, 매즉몽식음진미지주. 성언기갈여초.</li><li class="read"><strong>현토</strong>: 世富如夢焉이라. 謂富者非眞이요 惟夢耳라. 饑渴者는 寐則夢食飲珍味旨酒라가 醒焉饑渴如初라.</li><li class="trans"><strong>직역</strong>: 세상의 부는 꿈과 같다. 부가 참되지 않고 오직 꿈일 뿐이라는 말이다. 굶주리고 목마른 이는 잠들면 진귀한 음식과 맛 좋은 술을 먹고 마시는 꿈을 꾸다가 깨면 굶주림과 목마름이 처음과 같다.</li><li class="trans"><strong>의역</strong>: 배고픈 이가 꿈에서 먹어도 깨면 배고프듯 부도 깨어나면 사라지는 꿈이다.</li><li class="gram"><strong>구문</strong><ul><li><code>謂富者非眞, 惟夢耳</code>: "부가 참되지 않고 오직 꿈일 뿐임을 말한다".</li><li><code>寐則…, 醒焉…如初</code>: "자면 …, 깨면 처음과 같다".</li><li><code>饑渴</code>: 굶주림과 목마름. 뒤에서 <code>貨財之饑渴</code>으로 이어집니다.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>夢</td><td>몽</td><td>꿈</td></tr><tr><td>寐</td><td>매</td><td>잠들다</td></tr><tr><td>醒</td><td>성</td><td>깨다</td></tr><tr><td>旨</td><td>지</td><td>맛있다</td></tr><tr><td>饑</td><td>기</td><td>굶주리다</td></tr><tr><td>渴</td><td>갈</td><td>목마르다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>231~234</h3>
+<blockquote><strong>富者得財, 殷賑自樂. 頃焉貨財之饑渴如初. 夢飽食者, 當其夢也, 莫能使覺知其非眞飽也. 樂財者亦莫能使覺知今所得財之果虛物也.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 부자득재, 은진자락. 경언화재지기갈여초. 몽포식자, 당기몽야, 막능사각지기비진포야. 낙재자역막능사각지금소득재지과허물야.</li><li class="read"><strong>현토</strong>: 富者得財하여 殷賑自樂이라. 頃焉貨財之饑渴如初라. 夢飽食者는 當其夢也에 莫能使覺知其非眞飽也라. 樂財者亦莫能使覺知今所得財之果虛物也라.</li><li class="trans"><strong>직역</strong>: 부자는 재물을 얻어 넉넉하고 풍성하여 스스로 즐거워한다. 잠시 뒤에는 재물의 굶주림과 목마름이 처음과 같다. 꿈에 배불리 먹은 이는 꿈을 꾸는 동안에는 그것이 참으로 배부른 것이 아님을 깨닫게 할 수 없다. 재물을 즐기는 이도 지금 얻은 재물이 과연 헛된 물건임을 깨닫게 할 수 없다.</li><li class="trans"><strong>의역</strong>: 꿈속의 포만처럼 재물의 즐거움도 곧 다시 굶주리고, 꿈꾸는 동안은 깨닫지 못한다.</li><li class="gram"><strong>구문</strong><ul><li><code>頃焉…如初</code>: "잠시 뒤 …이 처음과 같다".</li><li><code>莫能使覺知…</code>: "…을 깨닫게 할 수 없다".</li><li><code>A者亦莫能…</code>: "A하는 이도 …할 수 없다". 꿈의 비유에서 본뜻으로.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>殷</td><td>은</td><td>넉넉하다</td></tr><tr><td>賑</td><td>진</td><td>풍성하다</td></tr><tr><td>貨</td><td>화</td><td>재물</td></tr><tr><td>飽</td><td>포</td><td>배부르다</td></tr><tr><td>覺</td><td>각</td><td>깨닫다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>235~238</h3>
+<blockquote><strong>死期既至, 夢訖乃覺矣. 惜乎晚矣! 此時輕財, 非德也, 不獲已耳. 非己遺財, 乃財遺己矣.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 사기기지, 몽흘내각의. 석호만의! 차시경재, 비덕야, 불획이이. 비기유재, 내재유기의.</li><li class="read"><strong>현토</strong>: 死期既至하면 夢訖乃覺矣라. 惜乎晚矣라. 此時輕財는 非德也요 不獲已耳라. 非己遺財요 乃財遺己矣라.</li><li class="trans"><strong>직역</strong>: 죽을 때가 이르면 꿈이 끝나고서야 깨닫는다. 애석하다, 늦었구나. 이때 재물을 가볍게 여기는 것은 덕이 아니라 어쩔 수 없을 뿐이다. 내가 재물을 버리는 것이 아니라 재물이 나를 버리는 것이다.</li><li class="trans"><strong>의역</strong>: 죽을 때 비로소 깨닫지만 너무 늦다. 이때의 가벼움은 덕이 아니라 어쩔 수 없음이다.</li><li class="gram"><strong>구문</strong><ul><li><code>夢訖乃覺</code>: "꿈이 끝나서야 비로소 깨닫다".</li><li><code>惜乎晚矣</code>: "애석하다, 늦었다".</li><li><code>非A, 乃B</code>: "A가 아니라 B". <code>非己遺財, 乃財遺己</code>.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>訖</td><td>흘</td><td>마치다</td></tr><tr><td>惜</td><td>석</td><td>애석하다</td></tr><tr><td>晚</td><td>만</td><td>늦다</td></tr><tr><td>獲</td><td>획</td><td>얻다</td></tr><tr><td>遺</td><td>유</td><td>버리다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>239~243</h3>
+<blockquote><strong>路之末, 有嚴關, 無論大小, 物悉奪之, 勿聽攜. 行路者檢其資, 非甚不可免, 必棄弗攜矣. 世路之末, 有死關焉, 必過之. 大小物悉不聽携. 經曰: “入世無所納, 出世必無所携矣.”</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 로지말, 유엄관, 무론대소, 물실탈지, 물청휴. 행로자검기자, 비심불가면, 필기불휴의. 세로지말, 유사관언, 필과지. 대소물실불청휴. 경왈: "입세무소납, 출세필무소휴의."</li><li class="read"><strong>현토</strong>: 路之末에 有嚴關하여 無論大小히 物悉奪之하고 勿聽攜라. 行路者檢其資하여 非甚不可免이면 必棄弗攜矣라. 世路之末에 有死關焉하니 必過之라. 大小物悉不聽携라. 經曰 入世無所納이요 出世必無所携矣라 하니라.</li><li class="trans"><strong>직역</strong>: 길의 끝에 엄한 관문이 있어 크든 작든 물건을 모두 빼앗고 지니지 못하게 한다. 길을 가는 이는 자기 노자를 점검하여 심히 면할 수 없는 것이 아니면 반드시 버리고 지니지 않는다. 세상 길의 끝에 죽음의 관문이 있어 반드시 지나야 한다. 크든 작든 물건은 모두 지니지 못한다. 성경에 말하였다. "세상에 들어올 때 가져온 것이 없으니 세상에서 나갈 때도 반드시 가져갈 것이 없다."</li><li class="trans"><strong>의역</strong>: 길 끝의 관문은 모든 짐을 빼앗는다. 죽음의 관문도 그렇다. (디모테오 전서 6장 7절)</li><li class="gram"><strong>구문</strong><ul><li><code>無論大小</code>: "크든 작든 가리지 않고".</li><li><code>非甚不可免, 必棄弗攜</code>: "심히 면할 수 없는 것이 아니면 반드시 버리고 지니지 않는다".</li><li><code>入世無所納, 出世必無所携</code>: 대구.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>嚴</td><td>엄</td><td>엄하다</td></tr><tr><td>關</td><td>관</td><td>관문</td></tr><tr><td>資</td><td>자</td><td>노자</td></tr><tr><td>檢</td><td>검</td><td>점검하다</td></tr><tr><td>携</td><td>휴</td><td>지니다</td></tr><tr><td>納</td><td>납</td><td>들이다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>244~245</h3>
+<blockquote><strong>路資特携僅足者, 大智矣. 多携者, 既當長途負重之勞, 路竟又受全奪之憂.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 로자특휴근족자, 대지의. 다휴자, 기당장도부중지로, 노경우수전탈지우.</li><li class="read"><strong>현토</strong>: 路資特携僅足者는 大智矣라. 多携者는 既當長途負重之勞하고 路竟又受全奪之憂라.</li><li class="trans"><strong>직역</strong>: 노자를 겨우 족할 만큼만 지니는 이는 크게 지혜롭다. 많이 지닌 이는 먼 길에서 무거운 짐을 지는 수고를 당하고 길 끝에서는 또 모두 빼앗기는 근심을 받는다.</li><li class="trans"><strong>의역</strong>: 노자는 필요한 만큼만 지니는 것이 지혜이다. 많이 지니면 짐의 수고와 빼앗길 근심이 겹친다.</li><li class="gram"><strong>구문</strong><ul><li><code>僅足</code>: "겨우 충분할 만큼".</li><li><code>既A, 又B</code>: "이미 A하고 또 B한다".</li><li><code>路竟</code>: "길 끝에".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>資</td><td>자</td><td>노자</td></tr><tr><td>僅</td><td>근</td><td>겨우</td></tr><tr><td>當</td><td>당</td><td>당하다</td></tr><tr><td>負</td><td>부</td><td>지다</td></tr><tr><td>勞</td><td>로</td><td>수고</td></tr><tr><td>憂</td><td>우</td><td>근심</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>246~248</h3>
+<blockquote><strong>人未有欲升高山, 而自負重任者. 負者, 明徵不願升高山也. 天高甚矣, 爾以重富任己, 明徵不願升天也.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 인미유욕승고산, 이자부중임자. 부자, 명징불원승고산야. 천고심의, 이이중부임기, 명징불원승천야.</li><li class="read"><strong>현토</strong>: 人未有欲升高山하되 而自負重任者라. 負者는 明徵不願升高山也라. 天高甚矣어늘 爾以重富任己하니 明徵不願升天也라.</li><li class="trans"><strong>직역</strong>: 높은 산에 오르려 하면서 스스로 무거운 짐을 지는 사람은 없다. 짐을 지는 이는 높은 산에 오르기를 원하지 않는다는 분명한 증거이다. 하늘은 몹시 높은데 네가 무거운 재물을 자기에게 지우니 하늘에 오르기를 원하지 않는다는 분명한 증거이다.</li><li class="trans"><strong>의역</strong>: 산에 오르려는 사람은 짐을 지지 않는다. 재물을 짊어진 사람은 천국에 오르기를 원하지 않는 것이다.</li><li class="gram"><strong>구문</strong><ul><li><code>A者, 明徵B</code>: "A하는 이는 B의 분명한 증거이다".</li><li><code>以重富任己</code>: "무거운 부로 자기에게 지우다".</li><li><code>人未有A而B者</code>: "A하면서 B하는 사람은 없다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>升</td><td>승</td><td>오르다</td></tr><tr><td>負</td><td>부</td><td>지다</td></tr><tr><td>任</td><td>임</td><td>맡다</td></tr><tr><td>徵</td><td>징</td><td>증거</td></tr><tr><td>願</td><td>원</td><td>원하다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>249~254</h3>
+<blockquote><strong>有人自伐己富, 聖亞吾斯丁聞之曰: “爾伐何也? 伐己任大乎? 美己負重乎? 減爾富, 消爾任, 分施於貧伴. 貧伴已救, 己任又減. 兩便矣.”</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 유인자벌기부, 성아오사정문지왈: "이벌하야? 벌기임대호? 미기부중호? 감이부, 소이임, 분시어빈반. 빈반이구, 기임우감. 양편의."</li><li class="read"><strong>현토</strong>: 有人自伐己富러니 聖亞吾斯丁聞之曰 爾伐何也오? 伐己任大乎아? 美己負重乎아? 減爾富하고 消爾任하여 分施於貧伴하라. 貧伴已救하고 己任又減하니 兩便矣라 하니라.</li><li class="trans"><strong>직역</strong>: 어떤 사람이 자기의 부를 자랑하자 성 아우구스티노가 듣고 말하였다. "너는 무엇을 자랑하는가? 자기가 맡은 것이 큰 것을 자랑하는가? 자기가 진 짐이 무거운 것을 아름답게 여기는가? 네 부를 줄이고 네 짐을 없애며 가난한 동무들에게 나누어 주어라. 가난한 동무는 이미 구했고 자기 짐은 또 줄었으니 둘 다 편하다."</li><li class="trans"><strong>의역</strong>: 부를 자랑하는 것은 무거운 짐을 자랑하는 것이다. 나누면 가난한 이를 돕고 내 짐도 덜어진다.</li><li class="gram"><strong>구문</strong><ul><li><code>伐己任大乎, 美己負重乎</code>: 두 반문으로 부를 "짐"으로 바꿔 놀립니다.</li><li><code>分施於貧伴</code>: "가난한 동무에게 나누어 베풀다".</li><li><code>兩便</code>: "둘 다 편하다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>伐</td><td>벌</td><td>자랑하다</td></tr><tr><td>減</td><td>감</td><td>줄이다</td></tr><tr><td>消</td><td>소</td><td>없애다</td></tr><tr><td>伴</td><td>반</td><td>동무</td></tr><tr><td>便</td><td>편</td><td>편하다</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>부는 꿈과 같아서 꿈꾸는 동안은 참인 줄 알다가 죽을 때에야 깨닫지만 이미 늦습니다. 길 끝의 관문은 모든 짐을 빼앗듯 죽음의 관문도 재물을 가져가지 못하므로 노자는 겨우 족한 만큼만 지니는 것이 지혜입니다. 부를 자랑하는 것은 짐을 자랑하는 것이며, 나누면 두 가지가 편해집니다.</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>夢訖乃覺</td><td>꿈이 끝나서야 깨닫다</td><td>235</td></tr><tr><td>無論A</td><td>A를 가리지 않고</td><td>239</td></tr><tr><td>人未有A而B者</td><td>A하면서 B하는 사람은 없다</td><td>246</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li>부를 꿈에 비유한 까닭은?</li><li>아우구스티노가 부 자랑하는 이에게 권한 것은?</li></ol>
+<h2 id="s13">3.17~3.18 모자람은 재물이 아니라 탐욕에서 온다</h2>
+<div class="card"><h3>255~257</h3>
+<blockquote><strong>大約人之匱貧, 非因財乏, 乃因財貪. 假令爾有衣足御寒, 有食足飽腹, 有室安居, 足蔽風雨, 是亦不易得也. 人多望之, 幸得之, 必以爲大福大富矣.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 대약인지궤빈, 비인재핍, 내인재탐. 가령이유의족어한, 유식족포복, 유실안거, 족폐풍우, 시역불이득야. 인다망지, 행득지, 필이위대복대부의.</li><li class="read"><strong>현토</strong>: 大約人之匱貧은 非因財乏이요 乃因財貪이라. 假令爾有衣足御寒하고 有食足飽腹하고 有室安居하여 足蔽風雨면 是亦不易得也라. 人多望之하고 幸得之면 必以爲大福大富矣라.</li><li class="trans"><strong>직역</strong>: 대체로 사람이 궁핍하고 가난한 것은 재물이 모자라서가 아니라 재물을 탐하기 때문이다. 가령 네게 추위를 막기에 족한 옷이 있고, 배를 채우기에 족한 음식이 있고, 편안히 살 집이 있어 비바람을 가리기에 족하다면 이것도 쉽게 얻을 수 없는 것이다. 사람들이 많이 바라고 다행히 얻으면 반드시 큰 복과 큰 부라고 여길 것이다.</li><li class="trans"><strong>의역</strong>: 가난은 재물이 없어서가 아니라 탐욕 때문이다. 옷·음식·집이 있다면 큰 복이다.</li><li class="gram"><strong>구문</strong><ul><li><code>非因A, 乃因B</code>: "A 때문이 아니라 B 때문".</li><li><code>假令A, 是亦不易得</code>: "가령 A라면 이것도 쉽게 얻을 수 없다".</li><li><code>幸得之, 必以爲大福大富</code>: "다행히 얻으면 반드시 큰 복과 큰 부라 여긴다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>匱</td><td>궤</td><td>궁핍하다</td></tr><tr><td>乏</td><td>핍</td><td>모자라다</td></tr><tr><td>御</td><td>어</td><td>막다</td></tr><tr><td>蔽</td><td>폐</td><td>가리다</td></tr><tr><td>幸</td><td>행</td><td>다행히</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>258~260</h3>
+<blockquote><strong>爾得之而尙自視甚貧無福, 此爲乏所須乎, 爲乏所嗜乎? 故曰: “循性不貧, 狥欲不富.” 吝貪之情, 使人于富中貧乏, 其所犯受罰之正義也.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 이득지이상자시심빈무복, 차위핍소수호, 위핍소기호? 고왈: "순성불빈, 순욕불부." 인탐지정, 사인우부중빈핍, 기소범수벌지정의야.</li><li class="read"><strong>현토</strong>: 爾得之而尙自視甚貧無福하니 此爲乏所須乎아 爲乏所嗜乎아? 故曰 循性不貧하고 狥欲不富라 하니라. 吝貪之情이 使人于富中貧乏이니 其所犯受罰之正義也라.</li><li class="trans"><strong>직역</strong>: 네가 그것을 얻고도 오히려 스스로 매우 가난하고 복이 없다고 여긴다면, 이것이 필요한 것이 모자라서인가, 즐기는 것이 모자라서인가? 그러므로 말한다. "본성을 따르면 가난하지 않고 욕심을 따르면 부유하지 않다." 인색하고 탐하는 마음은 사람을 부유한 가운데에서 모자라게 하니 이것이 범한 죄에 대해 받는 벌의 정의이다.</li><li class="trans"><strong>의역</strong>: 필요한 것이 아니라 즐기는 것이 모자란 것이다. 본성을 따르면 가난하지 않고 욕심을 따르면 부유하지 않다.</li><li class="gram"><strong>구문</strong><ul><li><code>爲乏所須乎, 爲乏所嗜乎</code>: "필요한 것이 모자란 것인가, 즐기는 것이 모자란 것인가". 선택 의문.</li><li><code>循性不貧, 狥欲不富</code>: 본성과 욕심의 대구. <code>狥</code>은 <code>徇</code>("따르다").</li><li><code>其所犯受罰之正義也</code>: "그가 범한 것에 벌을 받는 정의이다".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>須</td><td>수</td><td>필요</td></tr><tr><td>嗜</td><td>기</td><td>즐기다</td></tr><tr><td>循</td><td>순</td><td>따르다</td></tr><tr><td>狥</td><td>순</td><td>따르다</td></tr><tr><td>乏</td><td>핍</td><td>모자라다</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>261~263</h3>
+<blockquote><strong>使人愈食腹愈寬, 何能飽乎? 貪吝者有新金, 旋制新籯也. 有新穀, 旋造新廩也.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 사인유식복유관, 하능포호? 탐린자유신금, 선제신영야. 유신곡, 선조신름야.</li><li class="read"><strong>현토</strong>: 使人愈食腹愈寬이면 何能飽乎아? 貪吝者有新金이면 旋制新籯也라. 有新穀이면 旋造新廩也라.</li><li class="trans"><strong>직역</strong>: 사람이 먹을수록 배가 더 넓어진다면 어떻게 배부르겠는가? 탐내고 인색한 이는 새 금이 생기면 곧 새 궤짝을 만든다. 새 곡식이 생기면 곧 새 곳간을 짓는다.</li><li class="trans"><strong>의역</strong>: 먹을수록 배가 늘어나는 사람은 배부를 수 없다. 탐욕은 새 재물이 생기면 새 그릇을 만든다.</li><li class="gram"><strong>구문</strong><ul><li><code>愈A愈B</code>: "A할수록 B하다".</li><li><code>旋A</code>: "곧 A하다".</li><li><code>使A, 何能B乎</code>: "A하게 한다면 어찌 B할 수 있겠는가".</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>寬</td><td>관</td><td>넓다</td></tr><tr><td>飽</td><td>포</td><td>배부르다</td></tr><tr><td>制</td><td>제</td><td>만들다</td></tr><tr><td>籯</td><td>영</td><td>궤짝</td></tr><tr><td>廩</td><td>름</td><td>곳간</td></tr></tbody></table></div>
+</div>
+<div class="card"><h3>264~267</h3>
+<blockquote><strong>先有金穀, 患無籯廩容之. 後有籯廩, 患無金穀實之. 先思容物之所, 後思實所之物, 一貪未終, 一貪續之, 故貪心如大道矣. 來往之跡, 相繼不絶, 無時可靜.</strong></blockquote>
+<ul><li class="read"><strong>독음</strong>: 선유금곡, 환무영름용지. 후유영름, 환무금곡실지. 선사용물지소, 후사실소지물, 일탐미종, 일탐속지, 고탐심여대도의. 내왕지적, 상계부절, 무시가정.</li><li class="read"><strong>현토</strong>: 先有金穀이면 患無籯廩容之라. 後有籯廩이면 患無金穀實之라. 先思容物之所하고 後思實所之物하니 一貪未終에 一貪續之라 故貪心如大道矣라. 來往之跡이 相繼不絶하여 無時可靜이라.</li><li class="trans"><strong>직역</strong>: 먼저 금과 곡식이 있으면 그것을 담을 궤짝과 곳간이 없을까 근심한다. 나중에 궤짝과 곳간이 있으면 그것을 채울 금과 곡식이 없을까 근심한다. 먼저 물건을 담을 곳을 생각하고 나중에 그곳을 채울 물건을 생각하니 한 탐욕이 끝나기도 전에 또 한 탐욕이 이어진다. 그래서 탐욕스러운 마음은 큰길과 같다. 오가는 발자취가 서로 이어져 끊이지 않아 고요할 때가 없다.</li><li class="trans"><strong>의역</strong>: 그릇이 먼저인지 물건이 먼저인지 모르고 번갈아 근심하니 탐욕은 끝없이 이어지는 큰길이다.</li><li class="gram"><strong>구문</strong><ul><li><code>先A, 患無B容之. 後C, 患無D實之</code>: 순서를 뒤집은 두 근심의 대구.</li><li><code>一貪未終, 一貪續之</code>: "한 탐욕이 끝나지 않았는데 또 한 탐욕이 이어진다".</li><li><code>貪心如大道</code>: "탐욕은 큰길과 같다". 오가는 사람이 끊이지 않는 모양.</li></ul></li></ul>
+<div class="scroll"><table class="voca"><thead><tr><th>한자</th><th>음</th><th>뜻</th></tr></thead><tbody><tr><td>穀</td><td>곡</td><td>곡식</td></tr><tr><td>廩</td><td>름</td><td>곳간</td></tr><tr><td>容</td><td>용</td><td>담다</td></tr><tr><td>實</td><td>실</td><td>채우다</td></tr><tr><td>繼</td><td>계</td><td>잇다</td></tr><tr><td>靜</td><td>정</td><td>고요하다</td></tr></tbody></table></div>
+</div>
+<p><strong>흐름 정리</strong></p>
+<p>궁핍은 재물이 모자라서가 아니라 탐욕 때문이며, 옷·음식·집만 있어도 큰 복이라고 합니다. 본성을 따르면 가난하지 않고 욕심을 따르면 부유하지 않으며, 탐욕은 그릇과 물건을 번갈아 걱정하는 끝없는 큰길과 같습니다.</p>
+<div class="scroll"><table><thead><tr><th>허사·틀</th><th>쓰임</th><th>문장</th></tr></thead><tbody><tr><td>非因A, 乃因B</td><td>A 때문이 아니라 B 때문</td><td>255</td></tr><tr><td>愈A愈B</td><td>A할수록 B하다</td><td>261</td></tr><tr><td>旋A</td><td>곧 A하다</td><td>262</td></tr></tbody></table></div>
+<p><strong>확인 문제</strong></p>
+<ol><li>사람이 궁핍한 진짜 까닭은?</li><li>탐욕을 큰길에 비유한 까닭은?</li></ol>
+<details id="answers"><summary>정답 보기</summary>
+<p><strong>편머리와 解貪小序 (최창의 서문)</strong></p>
+<ol><li>병(貪)은 움켜쥔 주먹, 약(惠)은 베풂으로 푼다.</li><li>이 세상의 빈천을 받으면 만 세상의 부귀를 누리고, 이 세상의 부귀를 탐하면 만 세상의 빈천을 받는다.</li></ol>
+<p><strong>吳歷의 시</strong></p>
+<ol><li>힘써 스스로를 이기고 마음으로 베풀어 인색의 빗장을 깨뜨리는 것.</li><li>베풀 때는 찡그리고 받을 때는 환해지는 인색한 사람의 모습.</li></ol>
+<p><strong>3.1 탐욕은 모든 악의 뿌리</strong></p>
+<ol><li>분노·속임·도둑질 등 모든 악이 재물에서 길러지기 때문이다.</li><li>재물을 사랑하는 마음. 메말라서 선한 생각과 덕이 자라지 못한다.</li></ol>
+<p><strong>3.2 인색은 지옥으로 가는 수레</strong></p>
+<ol><li>탐욕(貪婪).</li><li>신발. 아내·옷·신은 좋은 것을 구하면서 마음은 신발처럼 소홀히 한다는 것.</li></ol>
+<p><strong>3.3~3.5 재물은 사람을 약하게 하고 은혜를 잊게 한다</strong></p>
+<ol><li>군사가 재물로 부유해져 기세를 잃었기 때문이다.</li><li>짐승은 은혜를 잊지 않고 갚지만, 탐하는 이는 받은 것과 준 이를 잊는다.</li></ol>
+<p><strong>3.6 부자에게는 참된 벗이 없다</strong></p>
+<ol><li>자기를 사랑하는 것인지 재물을 사랑하는 것인지 알 수 없기 때문이다.</li><li>재물을 사랑한 거짓 벗과 자기를 사랑한 참벗.</li></ol>
+<p><strong>3.7 재물은 가시나무와 같다 (1)</strong></p>
+<ol><li>둘 다 선의 싹을 누르고 쥘수록 상처가 깊어진다.</li><li>사람을 끌어 악을 하게 하고 거리낌이 없게 하는 것.</li></ol>
+<p><strong>3.7 재물은 가시나무와 같다 (2)</strong></p>
+<ol><li>꽃 속에 가시를 숨긴 아이들의 장난. 마귀가 아름다운 빛만 보이고 가시는 숨긴다.</li><li>얻기 전에는 선을 행하게 도와주겠다고 약속하고, 얻은 뒤에는 악으로 꾀어 남을 해치게 한다.</li></ol>
+<p><strong>3.8~3.9 부는 덕을 해치고 참복이 되지 못한다</strong></p>
+<ol><li>천주께 그의 재물을 거두어 달라고 빌었다.</li><li>참복은 몸과 마음이 지니는 것인데 부의 복은 쓰고 흩어 나에게서 떠나는 데 있기 때문이다.</li></ol>
+<p><strong>3.10~3.11 금의 값과 부의 좁은 길</strong></p>
+<ol><li>부의 길은 좁아 남이 물러나야 내가 나아가지만, 덕의 길은 넓어 모두가 가도 부딪치지 않는다.</li><li>금은 사람의 뜻에 따라 값이 달라지고 덕은 스스로 지닌 값이 있어 평가와 무관하다.</li></ol>
+<p><strong>3.12~3.13 재물은 거짓 벗이자 흐르는 물</strong></p>
+<ol><li>탐욕과 인색이 그치고 죽음이 가장 편안해졌다.</li><li>죽을 때 재물이 나를 따르지 않으므로 재물은 내 것이 아니라 세상의 것이라는 점.</li></ol>
+<p><strong>3.14 참으로 돌볼 것은 영혼이다</strong></p>
+<ol><li>자기와 서로 관계없는 물건을 돌보는 일.</li><li>그가 있는 곳이 아니라 그가 사랑하는 곳.</li></ol>
+<p><strong>3.15~3.16 부는 꿈이고 짐이다</strong></p>
+<ol><li>꿈속의 포만처럼 깨면 사라지고 꿈꾸는 동안에는 참인 줄 알기 때문이다.</li><li>부를 줄여 가난한 동무에게 나누어 주는 것. 그러면 가난한 이를 구하고 자기 짐도 덜어진다.</li></ol>
+<p><strong>3.17~3.18 모자람은 재물이 아니라 탐욕에서 온다</strong></p>
+<ol><li>재물이 모자라서가 아니라 재물을 탐하기 때문이다.</li><li>한 탐욕이 끝나기 전에 또 한 탐욕이 이어져 발자취가 끊이지 않고 고요할 때가 없기 때문이다.</li></ol>
+</details>
+</main>
+<script>
+document.querySelectorAll('[data-hide]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var off=document.body.classList.toggle('no-'+b.dataset.hide);
+    b.setAttribute('aria-pressed',String(off));
+    document.querySelectorAll('.card.open').forEach(function(c){c.classList.remove('open')});
+  });
+});
+var scale=1;
+document.querySelectorAll('[data-size]').forEach(function(b){
+  b.addEventListener('click',function(){
+    scale=Math.min(1.6,Math.max(0.8,scale+Number(b.dataset.size)));
+    document.documentElement.style.setProperty('--scale',scale);
+  });
+});
+document.querySelectorAll('.card blockquote').forEach(function(q){
+  q.addEventListener('click',function(){q.parentElement.classList.toggle('open')});
+});
+</script>
+</body>
+</html>
