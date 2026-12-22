@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>《七克》 한문 구문 길잡이</title>
+<style>
+:root{--bg:#faf8f3;--card:#fff;--ink:#222;--sub:#6b6458;--line:#e4ddcf;--accent:#8a3b2e;--soft:#f3eee2;--scale:1}
+@media (prefers-color-scheme:dark){:root{--bg:#171614;--card:#201e1b;--ink:#e8e4da;--sub:#a49d8f;--line:#37332c;--accent:#e0937f;--soft:#2a2722}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard","Malgun Gothic","Apple SD Gothic Neo",sans-serif;line-height:1.75;font-size:calc(16px * var(--scale))}
+nav{position:fixed;inset:0 auto 0 0;width:270px;overflow:auto;padding:20px 16px;border-right:1px solid var(--line);background:var(--card);font-size:14px}
+nav a{display:block;color:var(--ink);text-decoration:none;padding:4px 8px;border-radius:6px}
+nav a:hover{background:var(--soft)}
+nav .other{color:var(--accent);margin-bottom:10px;font-weight:600}
+main{margin-left:270px;padding:76px 24px 80px;max-width:calc(270px + 820px)}
+.bar{position:fixed;top:0;left:270px;right:0;display:flex;flex-wrap:wrap;gap:8px;padding:10px 24px;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+button{font:inherit;font-size:14px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);cursor:pointer}
+button[aria-pressed="true"]{background:var(--accent);color:var(--card);border-color:var(--accent)}
+h1{color:var(--accent);margin:0 0 12px}
+h2{margin:48px 0 16px;padding-bottom:8px;border-bottom:2px solid var(--accent);scroll-margin-top:70px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin:18px 0}
+.card h3{margin:0;font-size:13px;color:var(--sub);font-weight:600}
+blockquote{margin:8px 0 12px;padding:6px 0 6px 16px;border-left:4px solid var(--accent);font-family:"Batang","Noto Serif CJK KR","Source Han Serif",serif;font-size:1.5em;line-height:1.9;word-break:keep-all;overflow-wrap:anywhere}
+.card blockquote strong{font-weight:500}
+ul{padding-left:20px;margin:6px 0}
+li.trans,li.read{list-style:none;margin-left:-20px}
+code{background:var(--soft);padding:1px 5px;border-radius:4px;font-family:"Batang","Noto Serif CJK KR",serif;font-size:1.05em}
+pre{background:var(--soft);padding:14px;border-radius:8px;overflow:auto}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;margin:10px 0;min-width:60%}
+th,td{border:1px solid var(--line);padding:4px 12px;text-align:left;word-break:keep-all}
+th{background:var(--soft)}
+a{color:var(--accent)}
+hr{display:none}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 20px;margin-top:40px}
+summary{cursor:pointer;font-weight:700}
+body.no-read li.read,body.no-trans li.trans,body.no-gram .gram,body.no-voca table.voca{display:none}
+.card.open li.read,.card.open li.trans{display:list-item!important}
+.card.open .gram{display:list-item!important}
+.card.open table.voca{display:table!important}
+.hint{display:none;font-size:13px;color:var(--sub)}
+body[class*="no-"] .hint{display:block}
+@media (max-width:860px){nav{position:static;width:auto;max-height:230px;border-right:0;border-bottom:1px solid var(--line)}main{margin-left:0;padding:16px 14px 60px}.bar{position:sticky;left:0;margin:0 -14px;padding:8px 14px}}
+@media print{nav,.bar,.hint{display:none!important}main{margin:0;padding:0;max-width:none}.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<nav><a class="other" href="index.html">← 처음으로</a><a class="other" href="伏傲_강독.html">→ 伏傲 강독</a><a class="other" href="自序_강독.html">→ 自序 강독</a><a class="other" href="평투_강독.html">→ 평투 강독</a><a class="other" href="해탐_강독.html">→ 해탐 강독</a><a class="other" href="식분_강독.html">→ 식분 강독</a><a class="other" href="색도_강독.html">→ 색도 강독</a><a class="other" href="방음_강독.html">→ 방음 강독</a><a class="other" href="책태_강독.html">→ 책태 강독</a><a class="other" href="서문과발문_강독.html">→ 서문과발문 강독</a><a class="other" href="고유명사_사전.html">→ 고유명사 사전</a><a href="#g0">0. 이 길잡이를 쓰는 법</a><a href="#g1">1. 문장의 뼈대가 되는 다섯 글자 (1,000회 안팎 이상)</a><a href="#g2">2. 지시어·접속어·조동사 (100~1,100회)</a><a href="#g3">3. 부정의 층위</a><a href="#g4">4. 의문·반문 (한 글자씩 익히기)</a><a href="#g5">5. 피동과 사동</a><a href="#g6">6. 가정·양보·점층</a><a href="#g7">7. 문말 어기사의 겹침</a><a href="#g8">8. 《七克》에서 자주 나오는 필수 패턴</a><a href="#g9">9. 《七克》만의 읽기 요령</a><a href="#g10">10. 문장을 만났을 때 읽는 순서</a><a href="#g11">11. 연습</a><a href="#answers">정답</a></nav>
+<main>
+<h1>《七克》 한문 구문 길잡이</h1>
+<p>강독을 읽기 전에 미리 알아 두면 좋은 글자와 구문을, 기준본에서 나오는 횟수가 많은 순서로 정리했습니다.</p>
+<h2 id="g0">0. 이 길잡이를 쓰는 법</h2><div class="card"><ul>
+<li>기준본 전체(《自序》~《策怠》와 서문·발문, 한자 약 87,100자)에서 글자와 구문이 나오는 횟수를 세어 <strong>많이 나오는 순서</strong>로 정리했습니다.</li>
+<li>횟수는 글자 단위로 센 값이라 한 글자의 여러 용법이 섞여 있습니다. 순서를 잡는 참고로만 보세요.</li>
+<li>예문은 모두 기준본에서 가져왔고 독음·풀이는 AI(Claude)가 작성했으며 전문가 감수를 받지 않았습니다.</li>
+<li>7극 파일은 OCR 전사본이라 횟수 계산에는 쓰지 않았습니다.</li></ul></div>
+<h2 id="g1">1. 문장의 뼈대가 되는 다섯 글자 (1,000회 안팎 이상)</h2><div class="scroll"><table><thead><tr><th>글자</th><th>횟수</th><th>핵심 용법</th><th>예문</th></tr></thead><tbody><tr><td>之</td><td>3,397</td><td>① 의 ② 그것(목적어) ③ 가다 ④ 주어와 서술어 사이에 끼는 글자</td><td><code>知天之人</code> 하늘을 아는 사람<br><code>持所聞質之</code> 들은 바를 가지고 그에게 물었다</td></tr><tr><td>不</td><td>1,999</td><td>부정. 뒤에 동사·형용사. 不能·不可·不得처럼 조동사 앞에도 옴</td><td><code>不能安靖</code> 편안할 수 없다</td></tr><tr><td>者</td><td>1,464</td><td>① ~하는 사람·것 ② 주어 뒤에서 쉬며 "A者, B也"의 판단문을 만듦</td><td><code>知人者, 知其性也</code> 사람을 안다는 것은 그 성을 아는 것이다</td></tr><tr><td>也</td><td>1,173</td><td>문말 단정("~이다"), 문중에서 휴지</td><td><code>其性同也</code> 그 성이 같기 때문이다</td></tr><tr><td>以</td><td>1,170</td><td>① ~로써 ② ~때문에 ③ 以A爲B ④ 동사를 잇는 而의 대용</td><td><code>以事天地之主爲主</code> 천지의 주인을 섬기는 것을 주(主)로 삼는다</td></tr></tbody></table></div>
+<h2 id="g2">2. 지시어·접속어·조동사 (100~1,100회)</h2><div class="scroll"><table><thead><tr><th>글자</th><th>횟수</th><th>쓰임</th><th>예문</th></tr></thead><tbody><tr><td>其</td><td>1,117</td><td>그(의). 소유·지시</td><td><code>其伸於萬物之上者</code></td></tr><tr><td>爲</td><td>980</td><td>① 하다·되다 ② 위하여 ③ 以A爲B ④ 爲A所B(피동)</td><td><code>爲之解頤</code> 그것 때문에 턱이 풀리게 웃다</td></tr><tr><td>而</td><td>971</td><td>순접·역접 접속(그리고·그러나·~하여)</td><td><code>諱疾而忌醫</code> 병을 숨기고 의원을 꺼리다</td></tr><tr><td>我·爾·吾·余</td><td>887·766·85·85</td><td>1·2인칭. 설교체라 爾(당신·그대)가 많음</td><td><code>爾造我心于爾</code> 당신은 내 마음을 당신께 향해 지으셨다</td></tr><tr><td>曰·云</td><td>821·124</td><td>인용 표지. 따옴표 범위를 먼저 잡을 것</td><td><code>孔子曰: “克己復禮爲仁.”</code></td></tr><tr><td>有·無</td><td>784·668</td><td>있다·없다. 有A者, 有A可B 꼴이 잦음</td><td><code>有味乎利子之書</code></td></tr><tr><td>於</td><td>726</td><td>~에·~에서·~에게·~보다</td><td><code>索序於余</code> 나에게 서문을 청하다</td></tr><tr><td>所</td><td>716</td><td>所+동사 = ~하는 바(것). 所以, 爲A所B</td><td><code>情之所流</code> 정(情)이 흘러가는 바</td></tr><tr><td>矣</td><td>614</td><td>완료·변화의 문말 어기사</td><td><code>學莫要於知天矣</code></td></tr><tr><td>能·得·可·足·欲·當·須·宜·願</td><td>각 90~610</td><td>조동사. 뒤 동사가 진짜 서술어</td><td><code>欲身之不困</code> 몸이 괴롭지 않기를 바란다</td></tr><tr><td>故·則·乃·因·是以</td><td>540·442·195·114·38</td><td>결과·귀결·순서를 잇는 접속어</td><td><code>夫疾不瘳, 則身將斃</code> 병이 낫지 않으면 몸이 곧 죽는다<br><code>是以孔孟下學</code> 이 때문에 공자·맹자의 하학은</td></tr><tr><td>自·如·此·必·乎·非·焉·何·是·與·亦</td><td>각 300~520</td><td>출처, 같음, 지시, 강조 등 기본어</td><td><code>自盡其性而已矣</code></td></tr></tbody></table></div>
+<h2 id="g3">3. 부정의 층위</h2><div class="scroll"><table><thead><tr><th>글자</th><th>뜻</th><th>예문</th></tr></thead><tbody><tr><td>不</td><td>~하지 않다(일반)</td><td><code>不能改</code></td></tr><tr><td>無</td><td>없다 / ~하지 말라</td><td><code>無事可成</code></td></tr><tr><td>非</td><td>~이 아니다(명사 부정)</td><td><code>非克不爲功</code></td></tr><tr><td>未</td><td>아직 ~하지 않다</td><td><code>未肯任其流者</code> 그 흐름에 맡기려 하지 않는 이</td></tr><tr><td>勿·毋</td><td>~하지 말라(금지)</td><td><code>毋以歐邏巴生遠近想</code></td></tr><tr><td>莫</td><td>~한 이가 없다</td><td><code>學莫要於知天矣</code> 학문은 하늘을 아는 것보다 중요한 것이 없다</td></tr></tbody></table></div><div class="card"><h3>이중부정 = 강한 긍정</h3><ul><li><code>非A不B</code>(55회) &quot;A가 아니면 B하지 못한다&quot;: <code>要非克不爲功</code></li><li><code>無不A</code>·<code>靡不A</code>(39회) &quot;A하지 않는 이가 없다&quot;: <code>靡不均當佩服</code> 마땅히 새기지 않는 이가 없다</li><li><code>未有不A</code>: <code>鮮有不憬然悟者</code> 깨닫지 않는 이가 드물다</li></ul></div>
+<h2 id="g4">4. 의문·반문 (한 글자씩 익히기)</h2><div class="scroll"><table><thead><tr><th>구분</th><th>글자와 횟수</th><th>뜻과 예문</th></tr></thead><tbody><tr><td>문말 어기사</td><td>乎 368 · 哉 212 · 焉 340 · 耶 76 · 歟 20</td><td>끝에 오면 의문·감탄·반문. 焉은 "그곳에서·그것에"라는 대명사로도 씁니다.</td></tr><tr><td>의문사</td><td>何 335 · 孰 65 · 誰 35 · 烏·安 185 · 曷 44 · 奚 14</td><td>무엇·어찌·누구. <code>何由全得圓滿</code> 어떻게 온전한 원만함을 얻겠는가</td></tr><tr><td>반문 豈A哉</td><td>豈 120</td><td>"어찌 A하겠는가" = 사실상 "A가 아니다". <code>豈天之降性爾殊哉</code> 어찌 하늘이 내린 성이 이처럼 다르겠는가</td></tr><tr><td>焉能A乎</td><td>焉·能·乎</td><td>"어찌 A할 수 있겠는가". <code>焉能求治乎</code> 어찌 치료를 구할 수 있겠는가</td></tr><tr><td>奈之何</td><td>奈</td><td>"어찌하랴". <code>奈之何其諱言報也</code> 어찌 보답을 말하기 꺼리겠는가</td></tr></tbody></table></div><div class="card"><h3>읽기 요령</h3><ul><li>문장이 乎哉·耶·歟로 끝나면 먼저 질문인지 반문인지 정하세요. 설교의 논증은 대개 반문으로 맺습니다.</li><li>豈···乎(哉)는 번역할 때 &quot;어찌 ~하겠는가&quot;로 두면 안전합니다.</li></ul></div>
+<h2 id="g5">5. 피동과 사동</h2><div class="scroll"><table><thead><tr><th>구분</th><th>틀</th><th>뜻</th><th>예문</th></tr></thead><tbody><tr><td>피동</td><td>見A · 被 · 爲A所B</td><td>~당하다. 見과 爲A所B는 28~222회로 용법이 섞임</td><td><code>爲A所B</code> "A에게 B되다"</td></tr><tr><td>사동</td><td>使A+동사 (122) · 令A (165) · 俾 (9)</td><td>A로 하여금 ~하게 하다</td><td><code>使讀者一目了然</code> 읽는 이로 하여금 한눈에 분명하게 하다<br><code>使誦者棄媸投妍</code> 읽는 이로 하여금 추한 것을 버리고 고운 것에 나아가게 하다</td></tr></tbody></table></div>
+<h2 id="g6">6. 가정·양보·점층</h2><div class="scroll"><table><thead><tr><th>틀</th><th>뜻</th><th>예문</th></tr></thead><tbody><tr><td>若·如·苟(22)·倘</td><td>만약 ~라면</td><td><code>苟欲身之不困</code> 진실로 몸이 괴롭지 않기를 바란다면</td></tr><tr><td>雖(116)·縱(39)</td><td>비록 ~이나 / 설령 ~해도</td><td><code>雖六合之外, 復有天地</code> 비록 육합의 바깥에 또 천지가 있다 해도</td></tr><tr><td>既(156)</td><td>이미 ~했으니</td><td><code>既已該備無餘</code></td></tr><tr><td>且(150)·況·而况</td><td>또한 / 하물며</td><td><code>而况齊家治國之道</code> 하물며 집안을 가지런히 하고 나라를 다스리는 도는</td></tr><tr><td>不惟A, 實B</td><td>A뿐 아니라 실로 B</td><td><code>不惟燭我教中</code></td></tr></tbody></table></div><div class="card"><ul><li>양보절(雖···)은 앞에서 물러서고 <strong>뒤 절이 결론</strong>입니다.</li></ul></div>
+<h2 id="g7">7. 문말 어기사의 겹침</h2><div class="scroll"><table><thead><tr><th>틀</th><th>횟수</th><th>뜻과 예문</th></tr></thead><tbody><tr><td>而已(矣)</td><td>54</td><td>~할 뿐이다. <code>自盡其性而已矣</code></td></tr><tr><td>耳</td><td>154</td><td>~일 뿐(而已와 같음). <code>覺莊生人間世爲淺耳</code></td></tr><tr><td>也哉 · 也乎 · 乎哉</td><td>1~4</td><td>감탄·반문의 강조</td></tr><tr><td>者也</td><td>21</td><td>판단 어기를 강조. <code>A者, B也</code>와 구별</td></tr></tbody></table></div>
+<h2 id="g8">8. 《七克》에서 자주 나오는 필수 패턴</h2><div class="card"><ol>
+<li><code>A者, B也</code> <small>(약 209회)</small> A란 B이다. 주어를 者로 받아 판단문으로 끝냅니다.<br><code>所述者, 天主之言</code></li>
+<li><code>以A爲B</code> <small>(71회)</small> A를 B로 삼다.<br><code>以事天地之主爲主</code></li>
+<li><code>A而B</code> A하여 B하다. 앞뒤의 논리(순접·역접)는 문맥으로 정합니다.<br><code>諱疾而忌醫</code></li>
+<li><code>有A可B / 有A者</code> B할 수 있는 A가 있다. 해탐·책태에서 5~6번 반복되는 나열 틀입니다.</li>
+<li><code>A則B</code> A면 B. 두 항을 대비하는 데에도 씁니다.<br><code>疾不瘳, 則身將斃. 罪不去, 則靈何甦</code></li>
+<li><code>所+동사+者</code> ~하는 것. <code>其有益於人之身心性命者</code></li>
+<li><code>曰·云 + 인용문</code> 성인과 경전의 말이 이어지며 인용 안에 또 인용이 들어갑니다. <code>孔子曰: “克己復禮爲仁.”</code></li>
+<li><code>4자구 대구</code> 짝을 이루는 구가 많습니다. 한쪽이 어려우면 다른 쪽에서 뜻을 추정합니다.<br><code>七罪屬肉情, 七德屬靈性</code></li>
+<li><code>A然</code> 형용사 어미("~한 모양"): <code>憬然</code>·<code>厭然</code>·<code>快然</code>·<code>泰然</code></li>
+<li><code>譬A, 猶B</code> 비유. 비유가 끝나는 곳에서 본론으로 돌아옵니다. <code>譬泛舟洪洋, 而失其舵也</code></li>
+</ol></div>
+<h2 id="g9">9. 《七克》만의 읽기 요령</h2><div class="card"><ul>
+<li><strong>음역 고유명사</strong> 소리를 한자로 옮긴 이름은 뜻으로 읽지 마세요. 같은 사람이 여러 표기로 나옵니다(예: 亞立山·歷山). <a href="고유명사_사전.html">고유명사 사전</a>에서 확인하세요.</li>
+<li><strong>서양 개념 용어</strong> 天主(하느님), 靈神(영혼), 明悟·愛欲(이성·의지), 七罪·七德, 天域·天堂은 중국 고전과 뜻이 다르니 사전의 정의를 먼저 보세요.</li>
+<li><strong>설교체</strong> 我·爾 같은 인칭대명사가 많고, 비유와 반문이 논증의 중심입니다.</li>
+<li><strong>문말 마무리</strong> 단락이 乎哉·矣·也 중 무엇으로 끝나는지 보면 질문인지 주장인지 구분됩니다.</li></ul></div>
+<h2 id="g10">10. 문장을 만났을 때 읽는 순서</h2><div class="card"><ol>
+<li>따옴표와 曰로 인용 범위를 먼저 자릅니다.</li>
+<li>문말 어기사(也·矣·乎·哉·耶·焉)로 문장의 종류를 정합니다.</li>
+<li>者·所·以·而·則 같은 짝 글자를 표시해 뼈대를 만듭니다.</li>
+<li>부정사(不·無·非·未)가 어디까지 영향을 주는지 확인합니다.</li>
+<li>4자구 대구를 맞춰 보고 모르는 글자는 짝에서 추정합니다.</li>
+<li>음역 이름과 서양 용어는 사전에서 확인합니다.</li></ol></div>
+<h2 id="g11">11. 연습</h2><div class="card"><ol>
+<li><code>夫疾不瘳, 則身將斃.</code></li>
+<li><code>豈天之降性爾殊哉?</code></li>
+<li><code>要非克不爲功.</code></li>
+<li><code>使誦者棄媸投妍, 終至聖賢之位也.</code></li></ol></div>
+<details id="answers"><summary>정답과 풀이</summary><ol>
+<li>병이 낫지 않으면 몸이 곧 죽을 것이다. 夫는 발어사, 不은 부정, 則이 앞의 조건을 결과로 잇습니다.</li>
+<li>어찌 하늘이 내린 성이 이처럼 다르겠는가. 豈A哉 반문이며 爾는 "이처럼"입니다.</li>
+<li>요컨대 극(克)이 아니면 공을 이루지 못한다. 非A不B의 이중부정이며 要는 "요컨대"입니다.</li>
+<li>읽는 이로 하여금 추한 것을 버리고 고운 것에 나아가게 하여 마침내 성현의 자리에 이르게 한다. 使A+동사의 사동입니다.</li></ol></details>
+</main>
+</body>
+</html>
